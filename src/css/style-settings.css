@@ -47,6 +47,15 @@ settings:
             -
                 label: Rosé Pine
                 value: palette-rosepine
+            -
+                label: Flexoki
+                value: palette-flexoki
+            -
+                label: Kanagawa · Sakura
+                value: palette-kanagawa-sakura
+            -
+                label: Kanagawa · Crystal
+                value: palette-kanagawa-crystal
     -
         id: palette-accent
         title: Use Palette Accent

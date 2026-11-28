@@ -28,6 +28,24 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CLASSIC = fs.readFileSync(path.join(ROOT, 'src/scss/10_foundations/palettes/_classic-original.scss'), 'utf8');
 const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
 
+/*  Kanagawa (rebelot/kanagawa.nvim): Lotus for light, Wave for dark. Shared
+    by the two Kanagawa entries, which differ only in their accent. Lotus has
+    nothing lighter than its background, so s0 is a slightly lighter Lotus
+    paper; fg0 in Wave is a slightly brighter fujiWhite. */
+const KANAGAWA = {
+    light: { s0: '#f6f1c8', bg: '#f2ecbc', fg: '#545464', fg0: '#43436c',
+             red: '#c84053', orange: '#cc6d00', yellow: '#de9800', green: '#6f894e',
+             cyan: '#597b75', blue: '#4d699b', purple: '#624c83', pink: '#b35b79' },
+    dark:  { s0: '#16161d', bg: '#1f1f28', fg: '#dcd7ba', fg0: '#ebe6ca',
+             red: '#e46876', orange: '#ffa066', yellow: '#e6c384', green: '#98bb6c',
+             cyan: '#7aa89f', blue: '#7e9cd8', purple: '#957fb8', pink: '#d27e99' },
+};
+const kanagawa = (label, light, dark) => ({
+    label,
+    light: { ...KANAGAWA.light, accent: light },
+    dark:  { ...KANAGAWA.dark,  accent: dark },
+});
+
 /*  Palette definitions. Per mode:
       s0   lightest surface (light) / darkest surface (dark), e.g. cards, tables
       bg   main background
@@ -61,6 +79,22 @@ export const PALETTES = {
                  cyan: '#9ccfd8', blue: '#9ccfd8', purple: '#c4a7e7', pink: '#ebbcba',
                  accent: '#c4a7e7' },
     },
+    flexoki: {
+        label: 'Flexoki',
+        // Flexoki's own scheme: paper and ink, 600 colours in light mode and
+        // 400 in dark. Paper is the note background, so s0 is a touch lighter;
+        // dark uses Flexoki's black as the background. Accent: magenta.
+        light: { s0: '#fffef8', bg: '#fffcf0', fg: '#1c1b1a', fg0: '#100f0f',
+                 red: '#af3029', orange: '#bc5215', yellow: '#ad8301', green: '#66800b',
+                 cyan: '#24837b', blue: '#205ea6', purple: '#5e409d', pink: '#a02f6f',
+                 accent: '#a02f6f' },
+        dark:  { s0: '#0b0a0a', bg: '#100f0f', fg: '#cecdc3', fg0: '#e6e4d9',
+                 red: '#d14d41', orange: '#da702c', yellow: '#d0a215', green: '#879a39',
+                 cyan: '#3aa99f', blue: '#4385be', purple: '#8b7ec8', pink: '#ce5d97',
+                 accent: '#ce5d97' },
+    },
+    'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99'),
+    'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8'),
 };
 
 /*────────── colour maths ──────────*/
