@@ -29,19 +29,21 @@ const CLASSIC = fs.readFileSync(path.join(ROOT, 'src/scss/10_foundations/palette
 const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
 
 /*  Kanagawa (rebelot/kanagawa.nvim): Lotus for light, Wave for dark. Shared
-    by the two Kanagawa entries, which differ only in their accent. Lotus has
-    nothing lighter than its background, so s0 is a slightly lighter Lotus
-    paper; fg0 in Wave is a slightly brighter fujiWhite. */
+    by the two Kanagawa entries, which differ only in their accent and tab
+    colours. Lotus paper (#f2ecbc) is toned down to about half its yellow and
+    slightly lightened, since full Lotus reads very yellow across a whole
+    window; s0 is a lighter version of the same paper. fg0 in Wave is a
+    slightly brighter fujiWhite. */
 const KANAGAWA = {
-    light: { s0: '#f6f1c8', bg: '#f2ecbc', fg: '#545464', fg0: '#43436c',
+    light: { s0: '#f7f5e3', bg: '#f1efda', fg: '#545464', fg0: '#43436c',
              red: '#c84053', orange: '#cc6d00', yellow: '#de9800', green: '#6f894e',
              cyan: '#597b75', blue: '#4d699b', purple: '#624c83', pink: '#b35b79' },
     dark:  { s0: '#16161d', bg: '#1f1f28', fg: '#dcd7ba', fg0: '#ebe6ca',
              red: '#e46876', orange: '#ffa066', yellow: '#e6c384', green: '#98bb6c',
              cyan: '#7aa89f', blue: '#7e9cd8', purple: '#957fb8', pink: '#d27e99' },
 };
-const kanagawa = (label, light, dark) => ({
-    label,
+const kanagawa = (label, light, dark, tabs) => ({
+    label, tabs,
     light: { ...KANAGAWA.light, accent: light },
     dark:  { ...KANAGAWA.dark,  accent: dark },
 });
@@ -52,10 +54,15 @@ const kanagawa = (label, light, dark) => ({
       fg   normal text
       fg0  strongest text (headings)
       red orange yellow green cyan blue purple pink
-      accent   button colour                                              */
+      accent   button colour
+    Per palette:
+      tabs     the three colours active tabs rotate through (Primary Classic:
+               yellow, red, blue), picked from the palette's signature
+               colours, accent first                                       */
 export const PALETTES = {
     everforest: {
         label: 'Everforest',
+        tabs: ['green', 'orange', 'blue'],
         light: { s0: '#fffbef', bg: '#fdf6e3', fg: '#5c6a72', fg0: '#384148',
                  red: '#f85552', orange: '#f57d26', yellow: '#dfa000', green: '#8da101',
                  cyan: '#35a77c', blue: '#3a94c5', purple: '#df69ba', pink: '#df69ba',
@@ -67,6 +74,7 @@ export const PALETTES = {
     },
     rosepine: {
         label: 'Rosé Pine',
+        tabs: ['purple', 'pink', 'cyan'],     // iris, rose, foam
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
@@ -81,6 +89,7 @@ export const PALETTES = {
     },
     flexoki: {
         label: 'Flexoki',
+        tabs: ['pink', 'orange', 'cyan'],     // magenta, orange, cyan
         // Flexoki's own scheme: paper and ink, 600 colours in light mode and
         // 400 in dark. Paper is the note background, so s0 is a touch lighter;
         // dark uses Flexoki's black as the background. Accent: magenta.
@@ -93,8 +102,8 @@ export const PALETTES = {
                  cyan: '#3aa99f', blue: '#4385be', purple: '#8b7ec8', pink: '#ce5d97',
                  accent: '#ce5d97' },
     },
-    'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99'),
-    'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8'),
+    'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue']),
+    'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow']),
 };
 
 /*────────── colour maths ──────────*/
@@ -196,6 +205,16 @@ function build(pal, mode, opts = {}) {
     }
     main.cyan = lab2rgb(readable(A.cyan));
     main.pink = lab2rgb(readable(A.pink));
+
+    // Active tab colours (and the ribbon/file/modal touches that share them):
+    // Primary uses step 30 of each colour, step 40 on hover. Cyan and pink
+    // have no scale of their own, so they borrow the red scale's offsets.
+    const tabs = opts.tabs || ['yellow', 'red', 'blue'];
+    tabs.forEach((h, i) => {
+        const X = readable(A[h]), cl = CLASSIC_L[mode][HUES.includes(h) ? h : 'red'], Lm = cl[MAIN_STEP[mode]];
+        out[`--alternating-color-${i + 1}`] = hsla(lab2rgb([X[0] + (cl[30] - Lm), X[1], X[2]]));
+        out[`--alternating-color-${i + 1}-hover-active`] = hsla(lab2rgb([X[0] + (cl[40] - Lm), X[1], X[2]]));
+    });
     main.gray = grey[mode === 'l' ? 80 : 50];
 
     // Obsidian's standard colours (callouts fall back to these, canvas, graph)
