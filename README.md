@@ -31,6 +31,7 @@
 > - Bases cards now show hover (lift + shadow) on iPad with a trackpad or mouse
 > - New palettes: **Flexoki** (magenta accent) and **Kanagawa** (Lotus light, Wave dark) in two accents, **Kanagawa · Sakura** (pink) and **Kanagawa · Crystal** (blue)
 > - Kanagawa light is a paler, less yellow paper; active tabs rotate through each palette's own signature colours (e.g. Flexoki magenta / orange / cyan, Kanagawa · Sakura pink / gold / blue)
+> - Dataview support (upstream #263): tables are a raised card like Bases cards (tinted header, soft row dividers, hover highlight), the result count is a small pill, inline fields are two-part pills; LIST and TASK results stay plain lists with a softer task hover
 
 ![Primary for Obsidian Overview](https://github.com/primary-theme/obsidian/blob/main/assets/obsidian-overview-header.png)
 <h1 align="center">Primary for <a href="https://obsidian.md">Obsidian</a></h1>

@@ -1,0 +1,120 @@
+/*────────── Dataview ──────────*/
+
+/*  Dataview (blacksmithgu) ships its own table look: oversized headers with a
+    heavy underline, a "(7)" result count and monospace inline fields. These
+    rules give it Primary's style instead (upstream #263):
+
+    - tables are a raised card, like Bases cards: tinted header, soft row
+      dividers, a row highlight on hover
+    - the result count is a small pill, like the Kanban lane count
+    - inline fields ([key:: value]) are a two-part pill
+    - LIST and TASK results stay plain lists, like Primary's own lists
+
+    Selectors start with .markdown-rendered table so they beat Primary's and
+    Obsidian's markdown table rules (e.g. alternating column colours). This
+    covers reading view, live preview and DataviewJS tables. */
+
+/* Room for the card's shadow: Dataview makes the block scroll (overflow-y:
+   auto), which would clip it. */
+:is(.block-language-dataview, .block-language-dataviewjs):has(.table-view-table) {
+    padding: 3px;
+    margin-inline: -3px;
+}
+
+.markdown-rendered table.table-view-table {
+    margin-block: var(--size-4-2);
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: var(--radius-m);
+    overflow: hidden;
+    background: var(--kanban-item-bg);
+    box-shadow: var(--kanban-item-shadow);
+
+    > thead > tr > th {
+        font-size: inherit;
+        font-weight: var(--font-semibold);
+        color: var(--text-normal);
+        background: var(--table-header-background);
+        border: none;
+        border-bottom: 1px solid var(--table-border-color);
+        padding: var(--size-4-2) var(--size-4-3);
+    }
+
+    > tbody > tr > td {
+        background: none;
+        border: none;
+        border-bottom: 1px solid color-mix(in srgb, var(--table-border-color) 50%, transparent);
+        padding: var(--size-2-3) var(--size-4-3);
+    }
+
+    > tbody > tr:last-child > td {
+        border-bottom: none;
+    }
+
+    > tbody > tr:hover {
+        background: var(--background-modifier-hover);
+    }
+
+    /* Result count: "(7)" becomes a pill */
+    th .dataview.small-text {
+        font-size: 0.72em;
+        font-weight: var(--font-semibold);
+        color: var(--kanban-title-count-color);
+        background: var(--kanban-title-count-bg);
+        padding: 1px 7px;
+        border-radius: var(--kanban-title-count-radius);
+        margin-inline-start: 6px;
+        vertical-align: 1px;
+
+        &::before,
+        &::after {
+            content: none;
+        }
+    }
+}
+
+/* Inline fields: name on a tinted half, value on a light half */
+.dataview:is(.inline-field-key, .inline-field-value, .inline-field-standalone-value) {
+    font-family: inherit;
+    font-size: 0.85em;
+    padding: 1px 8px;
+    box-shadow: inset 0 0 0 1px var(--tag-border-color);
+}
+
+.dataview.inline-field-key {
+    color: var(--text-muted);
+    font-weight: var(--font-semibold);
+    background: var(--table-header-background);
+    border-radius: var(--radius-l) 0 0 var(--radius-l);
+}
+
+.dataview:is(.inline-field-value, .inline-field-standalone-value) {
+    color: var(--text-normal);
+    background: var(--table-background);
+    border-radius: 0 var(--radius-l) var(--radius-l) 0;
+}
+
+.dataview.inline-field-value {
+    margin-inline-start: -1px;
+}
+
+.dataview.inline-field-standalone-value {
+    border-radius: var(--radius-l);
+}
+
+/* [:: value] has no name: drop the empty half, round the value fully */
+.dataview.inline-field-key:empty {
+    display: none;
+
+    + .inline-field-value {
+        margin-inline-start: 0;
+        border-radius: var(--radius-l);
+    }
+}
+
+/* Task results: a soft hover instead of Dataview's selection-colour bar */
+.dataview:is(.task-list-item, .task-list-basic-item):hover {
+    background: var(--background-modifier-hover);
+    box-shadow: none;
+    border-radius: var(--radius-s);
+}
