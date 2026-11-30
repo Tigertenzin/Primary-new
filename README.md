@@ -13,7 +13,7 @@
 > - No more doubled × / repeated icons; red close button visible again on phones (upstream #285)
 > - Header icons no longer stay coloured after a tap on touch screens (upstream #285)
 > - Mobile sidebar properties: no stray boxes around names and dates (upstream #262)
-> - Clicking or arrowing below a Tasks query with `hide toolbar`/`hide task count` lands on the right line (upstream #294)
+> - Clicking or arrowing below a Tasks query with `hide toolbar`/`hide task count` lands on the right line, including the last line of the note (upstream #294, #251)
 > - Math blocks only show a scrollbar when the formula overflows (upstream PR #261)
 > - Link hover colours (and non-markdown link / collapsed list marker colours) in Style Settings now take effect (upstream #284, #289)
 > - New Style Settings switch to turn off Primary's alternative checkbox styling (upstream #255, PR #259)
