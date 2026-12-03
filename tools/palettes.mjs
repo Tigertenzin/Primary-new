@@ -32,7 +32,9 @@ const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
     by the two Kanagawa entries, which differ in their accent, tab colours
     and light paper: instead of Lotus's yellow paper (#f2ecbc), Sakura gets
     a pale blossom pink and Crystal a pale blue-white, each tinted towards
-    its accent (Crystal kept soft, with a lower tint); s0 is a lighter version of the same paper. fg0 in Wave is a
+    its accent (Crystal kept soft, with a lower tint). Dark mode follows the
+    same idea: Sakura a deep plum with pinkish text, Crystal a soft slate
+    blue instead of Wave's sumiInk; s0 is a lighter version of the same paper. fg0 in Wave is a
     slightly brighter fujiWhite. */
 const KANAGAWA = {
     light: { s0: '#fefcf0', bg: '#faf6df', fg: '#545464', fg0: '#43436c', tint: 0.7,
@@ -42,10 +44,10 @@ const KANAGAWA = {
              red: '#e46876', orange: '#ffa066', yellow: '#e6c384', green: '#98bb6c',
              cyan: '#7aa89f', blue: '#7e9cd8', purple: '#957fb8', pink: '#d27e99' },
 };
-const kanagawa = (label, light, dark, tabs, paper) => ({
+const kanagawa = (label, light, dark, tabs, paper, night) => ({
     label, tabs,
     light: { ...KANAGAWA.light, ...paper, accent: light },
-    dark:  { ...KANAGAWA.dark,  accent: dark },
+    dark:  { ...KANAGAWA.dark,  ...night, accent: dark },
 });
 
 /*  Palette definitions. Per mode:
@@ -55,7 +57,7 @@ const kanagawa = (label, light, dark, tabs, paper) => ({
       fg0  strongest text (headings)
       red orange yellow green cyan blue purple pink
       accent   button colour
-      tint     (light, optional) keep the paper's hue through the border and
+      tint     (optional) keep the background's hue through the border and
                icon greys instead of fading to grey; 1 = Primary Classic's
                build-up of colour with depth
       greys    (optional) extra fixed grey steps, { step: colour }
@@ -66,12 +68,13 @@ const kanagawa = (label, light, dark, tabs, paper) => ({
 export const PALETTES = {
     everforest: {
         label: 'Everforest',
+        // Paper: sage green in light mode, a deep green in dark
         tabs: ['green', 'orange', 'blue'],
         light: { s0: '#fafdf3', bg: '#f1f6e3', fg: '#5c6a72', fg0: '#384148', tint: 0.7,
                  red: '#f85552', orange: '#f57d26', yellow: '#dfa000', green: '#8da101',
                  cyan: '#35a77c', blue: '#3a94c5', purple: '#df69ba', pink: '#df69ba',
                  accent: '#8da101' },
-        dark:  { s0: '#232a2e', bg: '#2d353b', fg: '#d3c6aa', fg0: '#e7dcc4',
+        dark:  { s0: '#141c14', bg: '#222c22', tint: 0.7, fg: '#d3c6aa', fg0: '#e7dcc4',
                  red: '#e67e80', orange: '#e69875', yellow: '#dbbc7f', green: '#a7c080',
                  cyan: '#83c092', blue: '#7fbbb3', purple: '#d699b6', pink: '#d699b6',
                  accent: '#a7c080' },
@@ -82,11 +85,13 @@ export const PALETTES = {
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
+        // Paper: peach in light mode, a warm dark brown in dark (instead of
+        // Rosé Pine's purple base), with warm text to match
         light: { s0: '#fffaf6', bg: '#fdf0e7', fg: '#575279', fg0: '#464261', tint: 0.7,
                  red: '#b4637a', orange: '#d7827e', yellow: '#ea9d34', green: '#286983',
                  cyan: '#56949f', blue: '#56949f', purple: '#907aa9', pink: '#d7827e',
                  accent: '#907aa9' },
-        dark:  { s0: '#13111e', bg: '#191724', fg: '#e0def4', fg0: '#f2f0ff',
+        dark:  { s0: '#201711', bg: '#32261f', fg: '#e5d4c8', fg0: '#f5e8e0', tint: 0.7,
                  red: '#eb6f92', orange: '#ebbcba', yellow: '#f6c177', green: '#31748f',
                  cyan: '#9ccfd8', blue: '#9ccfd8', purple: '#c4a7e7', pink: '#ebbcba',
                  accent: '#c4a7e7' },
@@ -124,9 +129,11 @@ export const PALETTES = {
                  accent: '#0a84ff' },
     },
     'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue'],
-                                    { s0: '#fff8fa', bg: '#fbeef2' }),
+                                    { s0: '#fff8fa', bg: '#fbeef2' },
+                                    { s0: '#21161a', bg: '#332429', fg: '#e6d1d8', fg0: '#f6e6ec', tint: 0.7 }),
     'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow'],
-                                    { s0: '#fafbfd', bg: '#f1f3f7', tint: 0.5 }),
+                                    { s0: '#fafbfd', bg: '#f1f3f7', tint: 0.5 },
+                                    { s0: '#161a20', bg: '#242931', tint: 0.5 }),
 };
 
 /*────────── colour maths ──────────*/
@@ -184,7 +191,8 @@ function classicSteps(mode, f = lab => lab[0]) {
     return o;
 }
 const CLASSIC_L = { l: classicSteps('l'), d: classicSteps('d') };
-const CLASSIC_CHROMA = { l: classicSteps('l', ([, a, b]) => Math.hypot(a, b)).gray };
+const chroma = ([, a, b]) => Math.hypot(a, b);
+const CLASSIC_CHROMA = { l: classicSteps('l', chroma).gray, d: classicSteps('d', chroma).gray };
 
 const ANCHORS = { l: { 10: 's0', 20: 'bg', 130: 'fg', 140: 'fg0' },
                   d: { 140: 's0', 100: 'bg', 20: 'fg', 10: 'fg0' } };
@@ -207,10 +215,13 @@ function build(pal, mode, opts = {}) {
     // which washes a palette out. Instead keep the paper's hue for steps
     // 10–90 and let the chroma build up with depth the way Primary Classic's
     // does (scaled by pal.tint), then mix from there into the ink for text.
-    if (mode === 'l' && pal.tint) {
-        const cc = CLASSIC_CHROMA.l, [, ba, bb] = A.bg, bC = Math.hypot(ba, bb), hue = Math.atan2(bb, ba);
-        for (const s of [30, 40, 50, 60, 70, 80, 90]) {
-            const C = bC + (cc[s] - cc[20]) * pal.tint;
+    // In dark mode the same goes for steps 90–50 (borders, inactive tabs,
+    // icons, faint text), counted from the background at step 100.
+    if (pal.tint) {
+        const cc = CLASSIC_CHROMA[mode], [, ba, bb] = A.bg, bC = Math.hypot(ba, bb), hue = Math.atan2(bb, ba);
+        const [base, tinted] = mode === 'l' ? [20, [30, 40, 50, 60, 70, 80, 90]] : [100, [90, 80, 70, 60, 50]];
+        for (const s of tinted) {
+            const C = bC + (cc[s] - cc[base]) * pal.tint;
             anchors.push([s, [gl[s], C * Math.cos(hue), C * Math.sin(hue)]]);
         }
     }

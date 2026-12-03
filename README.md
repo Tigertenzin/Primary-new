@@ -36,6 +36,7 @@
 > - New **iOS** palette: Apple's system colours and greys, system-blue buttons; white page on grey sidebars in light mode, black and #1c1c1e in dark
 > - Light mode: Everforest's paper is a soft sage green, Rosé Pine's a soft peach
 > - Light mode: Kanagawa · Sakura's paper is a pale blossom pink, Kanagawa · Crystal's a soft grey-blue, instead of the shared yellow
+> - Dark mode follows suit: Everforest a deep green, Rosé Pine a warm dark brown with warm text, Kanagawa · Sakura a deep plum with pinkish text, Kanagawa · Crystal a soft slate blue; borders, inactive tabs and icons keep that tint instead of fading to grey
 
 ![Primary for Obsidian Overview](https://github.com/primary-theme/obsidian/blob/main/assets/obsidian-overview-header.png)
 <h1 align="center">Primary for <a href="https://obsidian.md">Obsidian</a></h1>
