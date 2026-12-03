@@ -2995,7 +2995,10 @@ body.is-mobile {
     Each palette replaces Primary Classic's base colours (greys, colour
     scales, accent, callout and checkbox colours); everything else in the
     theme is built from those, so it follows automatically. Switched on by
-    the Style Settings "Palette" option (body class palette-<name>). */
+    the Style Settings "Color Palette" option (body class palette-<name>).
+    The "Dark Mode Palette" option (body class dark-palette-<name>) picks a
+    different palette for dark mode; its default, dark-palette-same, keeps
+    the Color Palette. */
 /* Everforest, light */
 body.theme-light.palette-everforest {
   --color-l-gray-10: hsla(78, 71%, 97%, 1);
@@ -3130,7 +3133,8 @@ body.theme-light.palette-everforest {
 }
 
 /* Everforest, dark */
-body.theme-dark.palette-everforest {
+body.theme-dark.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-everforest {
   --color-d-gray-10: hsla(41, 42%, 84%, 1);
   --color-d-gray-20: hsla(41, 32%, 75%, 1);
   --color-d-gray-30: hsla(52, 20%, 68%, 1);
@@ -3396,7 +3400,8 @@ body.theme-light.palette-rosepine {
 }
 
 /* Rosé Pine, dark */
-body.theme-dark.palette-rosepine {
+body.theme-dark.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-rosepine {
   --color-d-gray-10: hsla(23, 51%, 92%, 1);
   --color-d-gray-20: hsla(25, 36%, 84%, 1);
   --color-d-gray-30: hsla(24, 28%, 76%, 1);
@@ -3662,7 +3667,8 @@ body.theme-light.palette-flexoki {
 }
 
 /* Flexoki, dark */
-body.theme-dark.palette-flexoki {
+body.theme-dark.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-flexoki {
   --color-d-gray-10: hsla(51, 21%, 88%, 1);
   --color-d-gray-20: hsla(55, 10%, 79%, 1);
   --color-d-gray-30: hsla(54, 7%, 71%, 1);
@@ -3928,7 +3934,8 @@ body.theme-light.palette-ios {
 }
 
 /* iOS, dark */
-body.theme-dark.palette-ios {
+body.theme-dark.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-ios {
   --color-d-gray-10: hsla(55, 100%, 100%, 1);
   --color-d-gray-20: hsla(240, 11%, 91%, 1);
   --color-d-gray-30: hsla(240, 5%, 79%, 1);
@@ -4194,7 +4201,8 @@ body.theme-light.palette-kanagawa-sakura {
 }
 
 /* Kanagawa · Sakura, dark */
-body.theme-dark.palette-kanagawa-sakura {
+body.theme-dark.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-kanagawa-sakura {
   --color-d-gray-10: hsla(338, 47%, 93%, 1);
   --color-d-gray-20: hsla(340, 30%, 86%, 1);
   --color-d-gray-30: hsla(340, 23%, 79%, 1);
@@ -4460,7 +4468,8 @@ body.theme-light.palette-kanagawa-crystal {
 }
 
 /* Kanagawa · Crystal, dark */
-body.theme-dark.palette-kanagawa-crystal {
+body.theme-dark.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-kanagawa-crystal {
   --color-d-gray-10: hsla(51, 45%, 86%, 1);
   --color-d-gray-20: hsla(51, 33%, 80%, 1);
   --color-d-gray-30: hsla(58, 13%, 73%, 1);
@@ -4658,7 +4667,8 @@ body.theme-dark.palette-accent {
 }
 
 /* Everforest, dark */
-body.theme-dark.palette-accent.palette-everforest {
+body.theme-dark.palette-accent.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-everforest {
   --accent-h: 83 !important;
   --accent-s: 34% !important;
   --accent-l: 33% !important;
@@ -4666,7 +4676,8 @@ body.theme-dark.palette-accent.palette-everforest {
 }
 
 /* Rosé Pine, dark */
-body.theme-dark.palette-accent.palette-rosepine {
+body.theme-dark.palette-accent.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-rosepine {
   --accent-h: 267 !important;
   --accent-s: 57% !important;
   --accent-l: 56% !important;
@@ -4674,7 +4685,8 @@ body.theme-dark.palette-accent.palette-rosepine {
 }
 
 /* Flexoki, dark */
-body.theme-dark.palette-accent.palette-flexoki {
+body.theme-dark.palette-accent.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-flexoki {
   --accent-h: 329 !important;
   --accent-s: 54% !important;
   --accent-l: 49% !important;
@@ -4682,7 +4694,8 @@ body.theme-dark.palette-accent.palette-flexoki {
 }
 
 /* iOS, dark */
-body.theme-dark.palette-accent.palette-ios {
+body.theme-dark.palette-accent.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-ios {
   --accent-h: 210 !important;
   --accent-s: 100% !important;
   --accent-l: 48% !important;
@@ -4690,7 +4703,8 @@ body.theme-dark.palette-accent.palette-ios {
 }
 
 /* Kanagawa · Sakura, dark */
-body.theme-dark.palette-accent.palette-kanagawa-sakura {
+body.theme-dark.palette-accent.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-kanagawa-sakura {
   --accent-h: 341 !important;
   --accent-s: 48% !important;
   --accent-l: 51% !important;
@@ -4698,7 +4712,8 @@ body.theme-dark.palette-accent.palette-kanagawa-sakura {
 }
 
 /* Kanagawa · Crystal, dark */
-body.theme-dark.palette-accent.palette-kanagawa-crystal {
+body.theme-dark.palette-accent.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-kanagawa-crystal {
   --accent-h: 220 !important;
   --accent-s: 54% !important;
   --accent-l: 50% !important;

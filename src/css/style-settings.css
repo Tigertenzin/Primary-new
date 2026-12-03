@@ -34,7 +34,7 @@ settings:
         id: color-palette
         type: class-select
         title: Color Palette
-        description: Swap Primary's colours for another palette. Buttons use the palette's accent colour. Your own colour changes in Style Settings still apply on top.
+        description: Swap Primary's colours for another palette, in light mode and (unless Dark Mode Palette below says otherwise) in dark mode. Buttons use the palette's accent colour. Your own colour changes in Style Settings still apply on top.
         allowEmpty: false
         default: palette-classic
         options:
@@ -59,6 +59,38 @@ settings:
             -
                 label: Kanagawa · Crystal
                 value: palette-kanagawa-crystal
+    -
+        id: dark-palette
+        type: class-select
+        title: Dark Mode Palette
+        description: Use a different palette in dark mode. "Same as Color Palette" uses the palette above in both modes.
+        allowEmpty: false
+        default: dark-palette-same
+        options:
+            -
+                label: Same as Color Palette
+                value: dark-palette-same
+            -
+                label: Primary Classic
+                value: dark-palette-classic
+            -
+                label: Everforest
+                value: dark-palette-everforest
+            -
+                label: Rosé Pine
+                value: dark-palette-rosepine
+            -
+                label: Flexoki
+                value: dark-palette-flexoki
+            -
+                label: iOS
+                value: dark-palette-ios
+            -
+                label: Kanagawa · Sakura
+                value: dark-palette-kanagawa-sakura
+            -
+                label: Kanagawa · Crystal
+                value: dark-palette-kanagawa-crystal
     -
         id: palette-accent
         title: Use Palette Accent

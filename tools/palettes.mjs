@@ -334,12 +334,23 @@ let scss = `/*────────── Alternative Palettes ────�
     Each palette replaces Primary Classic's base colours (greys, colour
     scales, accent, callout and checkbox colours); everything else in the
     theme is built from those, so it follows automatically. Switched on by
-    the Style Settings "Palette" option (body class palette-<name>). */
+    the Style Settings "Color Palette" option (body class palette-<name>).
+    The "Dark Mode Palette" option (body class dark-palette-<name>) picks a
+    different palette for dark mode; its default, dark-palette-same, keeps
+    the Color Palette. */
 `;
+/*  Selector for a palette in one mode. In dark mode, a dark-palette-<name>
+    class wins over the Color Palette: the palette-<name> rule only applies
+    while no dark palette is picked (dark-palette-classic means Primary
+    Classic's own .theme-dark colours, so it just switches the others off). */
+const DARK_PICKS = ['classic', ...Object.keys(PALETTES)].map(n => `:not(.dark-palette-${n})`).join('');
+const sel = (key, name, extra = '') => key === 'light'
+    ? `body.theme-light${extra}.palette-${name}`
+    : `body.theme-dark${extra}.palette-${name}${DARK_PICKS},\nbody.theme-dark${extra}.dark-palette-${name}`;
 for (const [name, p] of Object.entries(PALETTES)) {
     for (const [mode, key] of [['l', 'light'], ['d', 'dark']]) {
         const vars = build(p[key], mode, p);
-        scss += `\n/* ${p.label}, ${key} */\nbody.theme-${key}.palette-${name} {\n`;
+        scss += `\n/* ${p.label}, ${key} */\n${sel(key, name)} {\n`;
         scss += Object.entries(vars).map(([k, v]) => `    ${k}: ${v};`).join('\n') + '\n}\n';
     }
 }
@@ -362,7 +373,7 @@ for (const [mode, key] of [['l', 'light'], ['d', 'dark']]) {
     for (const [name, p] of Object.entries(PALETTES)) {
         const v = build(p[key], mode, p);
         const acc = { '--accent-h': v['--accent-h'], '--accent-s': v['--accent-s'], '--accent-l': v['--accent-l'] };
-        scss += `\n/* ${p.label}, ${key} */\n` + important(`body.theme-${key}.palette-accent.palette-${name}`, acc, mode);
+        scss += `\n/* ${p.label}, ${key} */\n` + important(sel(key, name, '.palette-accent'), acc, mode);
     }
 }
 
