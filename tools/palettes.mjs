@@ -29,10 +29,10 @@ const CLASSIC = fs.readFileSync(path.join(ROOT, 'src/scss/10_foundations/palette
 const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
 
 /*  Kanagawa (rebelot/kanagawa.nvim): Lotus for light, Wave for dark. Shared
-    by the two Kanagawa entries, which differ only in their accent and tab
-    colours. Lotus paper (#f2ecbc) is toned down to about half its yellow and
-    slightly lightened, since full Lotus reads very yellow across a whole
-    window; s0 is a lighter version of the same paper. fg0 in Wave is a
+    by the two Kanagawa entries, which differ in their accent, tab colours
+    and light paper: instead of Lotus's yellow paper (#f2ecbc), Sakura gets
+    a pale blossom pink and Crystal a pale blue-white, each tinted towards
+    its accent; s0 is a lighter version of the same paper. fg0 in Wave is a
     slightly brighter fujiWhite. */
 const KANAGAWA = {
     light: { s0: '#fefcf0', bg: '#faf6df', fg: '#545464', fg0: '#43436c', tint: 0.7,
@@ -42,9 +42,9 @@ const KANAGAWA = {
              red: '#e46876', orange: '#ffa066', yellow: '#e6c384', green: '#98bb6c',
              cyan: '#7aa89f', blue: '#7e9cd8', purple: '#957fb8', pink: '#d27e99' },
 };
-const kanagawa = (label, light, dark, tabs) => ({
+const kanagawa = (label, light, dark, tabs, paper) => ({
     label, tabs,
-    light: { ...KANAGAWA.light, accent: light },
+    light: { ...KANAGAWA.light, ...paper, accent: light },
     dark:  { ...KANAGAWA.dark,  accent: dark },
 });
 
@@ -123,8 +123,10 @@ export const PALETTES = {
                  cyan: '#40c8e0', blue: '#0a84ff', purple: '#bf5af2', pink: '#ff375f',
                  accent: '#0a84ff' },
     },
-    'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue']),
-    'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow']),
+    'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue'],
+                                    { s0: '#fff8fa', bg: '#fbeef2' }),
+    'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow'],
+                                    { s0: '#f8fbff', bg: '#edf2fa' }),
 };
 
 /*────────── colour maths ──────────*/
