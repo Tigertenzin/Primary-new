@@ -67,7 +67,7 @@ export const PALETTES = {
     everforest: {
         label: 'Everforest',
         tabs: ['green', 'orange', 'blue'],
-        light: { s0: '#fffdf4', bg: '#fdf7e1', fg: '#5c6a72', fg0: '#384148', tint: 0.7,
+        light: { s0: '#fafdf3', bg: '#f1f6e3', fg: '#5c6a72', fg0: '#384148', tint: 0.7,
                  red: '#f85552', orange: '#f57d26', yellow: '#dfa000', green: '#8da101',
                  cyan: '#35a77c', blue: '#3a94c5', purple: '#df69ba', pink: '#df69ba',
                  accent: '#8da101' },
@@ -82,7 +82,7 @@ export const PALETTES = {
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
-        light: { s0: '#fffbf6', bg: '#fdf3ea', fg: '#575279', fg0: '#464261', tint: 0.7,
+        light: { s0: '#fff8f8', bg: '#fcefef', fg: '#575279', fg0: '#464261', tint: 0.7,
                  red: '#b4637a', orange: '#d7827e', yellow: '#ea9d34', green: '#286983',
                  cyan: '#56949f', blue: '#56949f', purple: '#907aa9', pink: '#d7827e',
                  accent: '#907aa9' },
