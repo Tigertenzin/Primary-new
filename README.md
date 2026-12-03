@@ -34,8 +34,8 @@
 > - Dataview support (upstream #263): tables are a raised card like Bases cards (tinted header, soft row dividers, hover highlight), the result count is a small pill, inline fields are two-part pills; LIST and TASK results stay plain lists with a softer task hover
 > - Light mode: Everforest, Rosé Pine and Kanagawa have lighter, more vivid paper, and their sidebars, borders and icons keep the paper's tint instead of fading to grey (Flexoki unchanged)
 > - New **iOS** palette: Apple's system colours and greys, system-blue buttons; white page on grey sidebars in light mode, black and #1c1c1e in dark
-> - Light mode: Everforest's paper is a soft sage green, Rosé Pine's a soft pink
-> - Light mode: Kanagawa · Sakura's paper is a pale blossom pink, Kanagawa · Crystal's a pale blue-white, instead of the shared yellow
+> - Light mode: Everforest's paper is a soft sage green, Rosé Pine's a soft peach
+> - Light mode: Kanagawa · Sakura's paper is a soft, muted pink, Kanagawa · Crystal's a soft grey-blue, instead of the shared yellow
 
 ![Primary for Obsidian Overview](https://github.com/primary-theme/obsidian/blob/main/assets/obsidian-overview-header.png)
 <h1 align="center">Primary for <a href="https://obsidian.md">Obsidian</a></h1>

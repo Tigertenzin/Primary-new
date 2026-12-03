@@ -32,7 +32,7 @@ const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
     by the two Kanagawa entries, which differ in their accent, tab colours
     and light paper: instead of Lotus's yellow paper (#f2ecbc), Sakura gets
     a pale blossom pink and Crystal a pale blue-white, each tinted towards
-    its accent; s0 is a lighter version of the same paper. fg0 in Wave is a
+    its accent but kept soft (lower tint); s0 is a lighter version of the same paper. fg0 in Wave is a
     slightly brighter fujiWhite. */
 const KANAGAWA = {
     light: { s0: '#fefcf0', bg: '#faf6df', fg: '#545464', fg0: '#43436c', tint: 0.7,
@@ -82,7 +82,7 @@ export const PALETTES = {
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
-        light: { s0: '#fff8f8', bg: '#fcefef', fg: '#575279', fg0: '#464261', tint: 0.7,
+        light: { s0: '#fffaf6', bg: '#fdf0e7', fg: '#575279', fg0: '#464261', tint: 0.7,
                  red: '#b4637a', orange: '#d7827e', yellow: '#ea9d34', green: '#286983',
                  cyan: '#56949f', blue: '#56949f', purple: '#907aa9', pink: '#d7827e',
                  accent: '#907aa9' },
@@ -124,9 +124,9 @@ export const PALETTES = {
                  accent: '#0a84ff' },
     },
     'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue'],
-                                    { s0: '#fff8fa', bg: '#fbeef2' }),
+                                    { s0: '#fffafb', bg: '#faf1f3', tint: 0.5 }),
     'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow'],
-                                    { s0: '#f8fbff', bg: '#edf2fa' }),
+                                    { s0: '#fafbfd', bg: '#f1f3f7', tint: 0.5 }),
 };
 
 /*────────── colour maths ──────────*/
