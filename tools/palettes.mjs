@@ -35,7 +35,7 @@ const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
     window; s0 is a lighter version of the same paper. fg0 in Wave is a
     slightly brighter fujiWhite. */
 const KANAGAWA = {
-    light: { s0: '#f7f5e3', bg: '#f1efda', fg: '#545464', fg0: '#43436c',
+    light: { s0: '#fefcf0', bg: '#faf6df', fg: '#545464', fg0: '#43436c', tint: 0.7,
              red: '#c84053', orange: '#cc6d00', yellow: '#de9800', green: '#6f894e',
              cyan: '#597b75', blue: '#4d699b', purple: '#624c83', pink: '#b35b79' },
     dark:  { s0: '#16161d', bg: '#1f1f28', fg: '#dcd7ba', fg0: '#ebe6ca',
@@ -55,6 +55,10 @@ const kanagawa = (label, light, dark, tabs) => ({
       fg0  strongest text (headings)
       red orange yellow green cyan blue purple pink
       accent   button colour
+      tint     (light, optional) keep the paper's hue through the border and
+               icon greys instead of fading to grey; 1 = Primary Classic's
+               build-up of colour with depth
+      greys    (optional) extra fixed grey steps, { step: colour }
     Per palette:
       tabs     the three colours active tabs rotate through (Primary Classic:
                yellow, red, blue), picked from the palette's signature
@@ -63,7 +67,7 @@ export const PALETTES = {
     everforest: {
         label: 'Everforest',
         tabs: ['green', 'orange', 'blue'],
-        light: { s0: '#fffbef', bg: '#fdf6e3', fg: '#5c6a72', fg0: '#384148',
+        light: { s0: '#fffdf4', bg: '#fdf7e1', fg: '#5c6a72', fg0: '#384148', tint: 0.7,
                  red: '#f85552', orange: '#f57d26', yellow: '#dfa000', green: '#8da101',
                  cyan: '#35a77c', blue: '#3a94c5', purple: '#df69ba', pink: '#df69ba',
                  accent: '#8da101' },
@@ -78,7 +82,7 @@ export const PALETTES = {
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
-        light: { s0: '#fffaf3', bg: '#faf4ed', fg: '#575279', fg0: '#464261',
+        light: { s0: '#fffbf6', bg: '#fdf3ea', fg: '#575279', fg0: '#464261', tint: 0.7,
                  red: '#b4637a', orange: '#d7827e', yellow: '#ea9d34', green: '#286983',
                  cyan: '#56949f', blue: '#56949f', purple: '#907aa9', pink: '#d7827e',
                  accent: '#907aa9' },
@@ -101,6 +105,23 @@ export const PALETTES = {
                  red: '#d14d41', orange: '#da702c', yellow: '#d0a215', green: '#879a39',
                  cyan: '#3aa99f', blue: '#4385be', purple: '#8b7ec8', pink: '#ce5d97',
                  accent: '#ce5d97' },
+    },
+    ios: {
+        label: 'iOS',
+        tabs: ['blue', 'orange', 'green'],
+        // Apple's system colours and system greys (light: white page on
+        // grouped-grey sidebars; dark: true-black sidebars, #1c1c1e page).
+        // Cyan is teal; accent is system blue.
+        light: { s0: '#ffffff', bg: '#fafafc', fg: '#1c1c1e', fg0: '#000000',
+                 greys: { 40: '#f2f2f7', 60: '#d1d1d6', 70: '#c7c7cc', 80: '#aeaeb2', 90: '#8e8e93', 100: '#636366' },
+                 red: '#ff3b30', orange: '#ff9500', yellow: '#ffcc00', green: '#34c759',
+                 cyan: '#30b0c7', blue: '#007aff', purple: '#af52de', pink: '#ff2d55',
+                 accent: '#007aff' },
+        dark:  { s0: '#000000', bg: '#1c1c1e', fg: '#e5e5ea', fg0: '#ffffff',
+                 greys: { 80: '#2c2c2e', 70: '#3a3a3c', 60: '#48484a', 50: '#636366', 40: '#8e8e93' },
+                 red: '#ff453a', orange: '#ff9f0a', yellow: '#ffd60a', green: '#30d158',
+                 cyan: '#40c8e0', blue: '#0a84ff', purple: '#bf5af2', pink: '#ff375f',
+                 accent: '#0a84ff' },
     },
     'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue']),
     'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow']),
@@ -152,15 +173,16 @@ const lum = rgb => { const [r, g, b] = rgb.map(lin); return 0.2126 * r + 0.7152 
 const contrast = (x, y) => { const a = lum(x), b = lum(y); return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05); };
 
 /*────────── Primary Classic's own steps ──────────*/
-function classicSteps(mode) {
+function classicSteps(mode, f = lab => lab[0]) {
     const o = {};
     for (const m of CLASSIC.matchAll(new RegExp(`--color-${mode}-([a-z]+)-(\\d+): (hsla?\\([^)]*\\))`, 'g'))) {
         const [h, s, l] = m[3].match(/[\d.]+/g).map(Number);
-        (o[m[1]] ||= {})[m[2]] = rgb2lab(hsl2rgb([h, s, l]))[0];
+        (o[m[1]] ||= {})[m[2]] = f(rgb2lab(hsl2rgb([h, s, l])));
     }
     return o;
 }
 const CLASSIC_L = { l: classicSteps('l'), d: classicSteps('d') };
+const CLASSIC_CHROMA = { l: classicSteps('l', ([, a, b]) => Math.hypot(a, b)).gray };
 
 const ANCHORS = { l: { 10: 's0', 20: 'bg', 130: 'fg', 140: 'fg0' },
                   d: { 140: 's0', 100: 'bg', 20: 'fg', 10: 'fg0' } };
@@ -168,11 +190,29 @@ const MAIN_STEP = { l: 30, d: 20 };
 const HUES = ['red', 'orange', 'yellow', 'green', 'blue', 'purple'];
 
 function build(pal, mode, opts = {}) {
-    const A = Object.fromEntries(Object.entries(pal).map(([k, v]) => [k, rgb2lab(hex2rgb(v))]));
+    const A = Object.fromEntries(Object.entries(pal).filter(([, v]) => typeof v === 'string').map(([k, v]) => [k, rgb2lab(hex2rgb(v))]));
     const out = {};
     const gl = CLASSIC_L[mode].gray;
     const steps = Object.keys(gl).map(Number);
-    const anchors = Object.entries(ANCHORS[mode]).map(([s, n]) => [Number(s), n]).sort((a, b) => gl[a[0]] - gl[b[0]]);
+    // Anchor colours: [step, OKLab]. A palette may pin extra grey steps
+    // (pal.greys, e.g. iOS's system greys).
+    const anchors = [
+        ...Object.entries(ANCHORS[mode]).map(([s, n]) => [Number(s), A[n]]),
+        ...Object.entries(pal.greys || {}).map(([s, hex]) => [Number(s), rgb2lab(hex2rgb(hex))]),
+    ];
+    // Tinted light greys (pal.tint): a plain mix from a warm paper to a
+    // bluish ink passes through grey for the borders, sidebars and icons,
+    // which washes a palette out. Instead keep the paper's hue for steps
+    // 10–90 and let the chroma build up with depth the way Primary Classic's
+    // does (scaled by pal.tint), then mix from there into the ink for text.
+    if (mode === 'l' && pal.tint) {
+        const cc = CLASSIC_CHROMA.l, [, ba, bb] = A.bg, bC = Math.hypot(ba, bb), hue = Math.atan2(bb, ba);
+        for (const s of [30, 40, 50, 60, 70, 80, 90]) {
+            const C = bC + (cc[s] - cc[20]) * pal.tint;
+            anchors.push([s, [gl[s], C * Math.cos(hue), C * Math.sin(hue)]]);
+        }
+    }
+    anchors.sort((a, b) => gl[a[0]] - gl[b[0]]);
 
     // Greys
     const grey = {};
@@ -182,7 +222,7 @@ function build(pal, mode, opts = {}) {
         for (let i = 0; i < anchors.length - 1; i++)
             if (L >= gl[anchors[i][0]] && L <= gl[anchors[i + 1][0]]) { lo = anchors[i]; hi = anchors[i + 1]; }
         const t = Math.min(1, Math.max(0, (L - gl[lo[0]]) / ((gl[hi[0]] - gl[lo[0]]) || 1)));
-        grey[s] = lab2rgb(mix(A[lo[1]], A[hi[1]], t));
+        grey[s] = lab2rgb(mix(lo[1], hi[1], t));
         out[`--color-${mode}-gray-${s}`] = hsla(grey[s]);
     }
     const bg = grey[mode === 'l' ? 20 : 100];
