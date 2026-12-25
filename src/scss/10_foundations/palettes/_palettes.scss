@@ -1128,8 +1128,8 @@ body.theme-light.palette-keep {
     --color-l-alpha-purple: hsla(272, 89%, 61%, 0.2);
     --alternating-color-1: hsla(38, 100%, 32%, 1);
     --alternating-color-1-hover-active: hsla(34, 100%, 26%, 1);
-    --alternating-color-2: hsla(143, 100%, 27%, 1);
-    --alternating-color-2-hover-active: hsla(134, 100%, 22%, 1);
+    --alternating-color-2: hsla(4, 72%, 51%, 1);
+    --alternating-color-2-hover-active: hsla(0, 100%, 36%, 1);
     --alternating-color-3: hsla(217, 73%, 53%, 1);
     --alternating-color-3-hover-active: hsla(216, 100%, 35%, 1);
     --color-gray-rgb: 155, 151, 139;
@@ -1262,8 +1262,8 @@ body.theme-dark.dark-palette-keep {
     --color-d-alpha-purple: hsla(272, 90%, 76%, 0.2);
     --alternating-color-1: hsla(44, 100%, 46%, 1);
     --alternating-color-1-hover-active: hsla(42, 100%, 41%, 1);
-    --alternating-color-2: hsla(138, 28%, 51%, 1);
-    --alternating-color-2-hover-active: hsla(138, 31%, 45%, 1);
+    --alternating-color-2: hsla(5, 67%, 68%, 1);
+    --alternating-color-2-hover-active: hsla(4, 52%, 60%, 1);
     --alternating-color-3: hsla(217, 62%, 66%, 1);
     --alternating-color-3-hover-active: hsla(217, 43%, 53%, 1);
     --color-gray-rgb: 142, 124, 78;
@@ -2147,40 +2147,242 @@ body.theme-dark.dark-palette-kanagawa-crystal {
     --accent-l: 50%;
 }
 
+/* Everforest, light: details */
+.theme-light:where(.palette-everforest),
+.theme-light.is-mobile:where(.palette-everforest) {
+    --bold-color: var(--color-orange);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --link-color: var(--color-green);
+    --link-color-hover: color-mix(in srgb, var(--color-green) 85%, white);
+    --link-external-color: var(--color-purple);
+    --link-external-color-hover: color-mix(in srgb, var(--color-purple) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-green) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-green) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-orange) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-blue) 80%, black);
+    --text-highlight-bg-rgb: 223, 160, 0;
+    --text-highlight-bg: color-mix(in srgb, #dfa000 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #dfa000 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #dfa000 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
+/* Everforest, dark: details */
+.theme-dark:where(.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-everforest),
+.theme-dark.is-mobile:where(.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-everforest) {
+    --bold-color: var(--color-orange);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --link-color: var(--color-green);
+    --link-color-hover: color-mix(in srgb, var(--color-green) 85%, white);
+    --link-external-color: var(--color-purple);
+    --link-external-color-hover: color-mix(in srgb, var(--color-purple) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-green) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-color-1: var(--color-green);
+    --pill-tag-color-2: var(--color-orange);
+    --pill-tag-color-3: var(--color-blue);
+}
+
+/* Rosé Pine, light: details */
+.theme-light:where(.palette-rosepine),
+.theme-light.is-mobile:where(.palette-rosepine) {
+    --bold-color: var(--color-pink);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --italic-color: var(--color-cyan);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --link-color: var(--color-purple);
+    --link-color-hover: color-mix(in srgb, var(--color-purple) 85%, white);
+    --link-external-color: var(--color-yellow);
+    --link-external-color-hover: color-mix(in srgb, var(--color-yellow) 85%, white);
+    --tag-color: var(--color-cyan);
+    --tag-color-hover: color-mix(in srgb, var(--color-cyan) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-purple) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-purple) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-pink) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-cyan) 80%, black);
+    --text-highlight-bg-rgb: 234, 157, 52;
+    --text-highlight-bg: color-mix(in srgb, #ea9d34 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #ea9d34 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #ea9d34 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
+/* Rosé Pine, dark: details */
+.theme-dark:where(.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-rosepine),
+.theme-dark.is-mobile:where(.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-rosepine) {
+    --bold-color: var(--color-pink);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --italic-color: var(--color-cyan);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --link-color: var(--color-purple);
+    --link-color-hover: color-mix(in srgb, var(--color-purple) 85%, white);
+    --link-external-color: var(--color-yellow);
+    --link-external-color-hover: color-mix(in srgb, var(--color-yellow) 85%, white);
+    --tag-color: var(--color-cyan);
+    --tag-color-hover: color-mix(in srgb, var(--color-cyan) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-purple) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --pill-tag-color-1: var(--color-purple);
+    --pill-tag-color-2: var(--color-pink);
+    --pill-tag-color-3: var(--color-cyan);
+}
+
+/* Flexoki, light: details */
+.theme-light:where(.palette-flexoki),
+.theme-light.is-mobile:where(.palette-flexoki) {
+    --bold-color: var(--color-orange);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --italic-color: var(--color-cyan);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --link-color: var(--color-pink);
+    --link-color-hover: color-mix(in srgb, var(--color-pink) 85%, white);
+    --tag-color: var(--color-cyan);
+    --tag-color-hover: color-mix(in srgb, var(--color-cyan) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-pink) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-orange) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-cyan) 80%, black);
+    --text-highlight-bg-rgb: 208, 162, 21;
+    --text-highlight-bg: color-mix(in srgb, #d0a215 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #d0a215 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #d0a215 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
+/* Flexoki, dark: details */
+.theme-dark:where(.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-flexoki),
+.theme-dark.is-mobile:where(.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-flexoki) {
+    --bold-color: var(--color-orange);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --italic-color: var(--color-cyan);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --link-color: var(--color-pink);
+    --link-color-hover: color-mix(in srgb, var(--color-pink) 85%, white);
+    --tag-color: var(--color-cyan);
+    --tag-color-hover: color-mix(in srgb, var(--color-cyan) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-cyan) 20%, transparent);
+    --pill-tag-color-1: var(--color-pink);
+    --pill-tag-color-2: var(--color-orange);
+    --pill-tag-color-3: var(--color-cyan);
+}
+
+/* iOS, light: details */
+.theme-light:where(.palette-ios),
+.theme-light.is-mobile:where(.palette-ios) {
+    --bold-color: var(--color-orange);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --italic-color: var(--color-green);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-green) 20%, transparent);
+    --link-color: var(--color-blue);
+    --link-color-hover: color-mix(in srgb, var(--color-blue) 85%, white);
+    --link-external-color: var(--color-cyan);
+    --link-external-color-hover: color-mix(in srgb, var(--color-cyan) 85%, white);
+    --tag-color: var(--color-green);
+    --tag-color-hover: color-mix(in srgb, var(--color-green) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-green) 20%, transparent);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-blue) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-orange) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-green) 80%, black);
+    --text-highlight-bg-rgb: 255, 204, 0;
+    --text-highlight-bg: color-mix(in srgb, #ffcc00 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #ffcc00 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #ffcc00 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
+/* iOS, dark: details */
+.theme-dark:where(.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-ios),
+.theme-dark.is-mobile:where(.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-ios) {
+    --bold-color: var(--color-orange);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --italic-color: var(--color-green);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-green) 20%, transparent);
+    --link-color: var(--color-blue);
+    --link-color-hover: color-mix(in srgb, var(--color-blue) 85%, white);
+    --link-external-color: var(--color-cyan);
+    --link-external-color-hover: color-mix(in srgb, var(--color-cyan) 85%, white);
+    --tag-color: var(--color-green);
+    --tag-color-hover: color-mix(in srgb, var(--color-green) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-orange) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-green) 20%, transparent);
+    --pill-tag-color-1: var(--color-blue);
+    --pill-tag-color-2: var(--color-orange);
+    --pill-tag-color-3: var(--color-green);
+}
+
+/* Keep, light: details */
+.theme-light:where(.palette-keep),
+.theme-light.is-mobile:where(.palette-keep) {
+    --text-highlight-bg-rgb: 251, 188, 4;
+    --text-highlight-bg: color-mix(in srgb, #fbbc04 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #fbbc04 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #fbbc04 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
 /* Bear, light: details */
 .theme-light:where(.palette-bear),
 .theme-light.is-mobile:where(.palette-bear) {
+    --bold-color: var(--color-yellow);
+    --bold-highlight-bg: color-mix(in srgb, #e8c400 30%, transparent);
+    --link-color: var(--color-l-red-30);
+    --link-color-hover: var(--color-l-red-20);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-red) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
     --link-external-color: var(--link-color);
     --link-external-color-hover: var(--link-color-hover);
     --tag-border-color: transparent;
     --tag-border-color-hover: transparent;
     --tag-shadow: none;
     --tag-shadow-active: none;
-    --bold-color: var(--text-normal);
-    --italic-color: var(--text-normal);
-    --link-color: var(--color-l-red-30);
-    --link-color-hover: var(--color-l-red-20);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-red) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-yellow) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-blue) 80%, black);
+    --text-highlight-bg-rgb: 232, 196, 0;
+    --text-highlight-bg: color-mix(in srgb, #e8c400 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #e8c400 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #e8c400 30%, transparent);
+    --inline-code-color: #444444;
     --tag-color: #444444;
     --tag-color-hover: #2b2b2d;
     --tag-background: #e4e5e6;
     --tag-background-hover: #d9dadb;
-    --inline-code-color: #444444;
     --inline-code-bg: #f3f5f7;
 }
 
 /* Bear, dark: details */
 .theme-dark:where(.palette-bear:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-bear),
 .theme-dark.is-mobile:where(.palette-bear:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-bear) {
+    --bold-color: var(--color-yellow);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --link-color: var(--color-d-red-20);
+    --link-color-hover: var(--color-d-red-10);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-red) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
     --link-external-color: var(--link-color);
     --link-external-color-hover: var(--link-color-hover);
     --tag-border-color: transparent;
     --tag-border-color-hover: transparent;
     --tag-shadow: none;
     --tag-shadow-active: none;
-    --bold-color: var(--text-normal);
-    --italic-color: var(--text-normal);
-    --link-color: var(--color-d-red-20);
-    --link-color-hover: var(--color-d-red-10);
+    --pill-tag-color-1: var(--color-red);
+    --pill-tag-color-2: var(--color-yellow);
+    --pill-tag-color-3: var(--color-blue);
     --tag-color: #dfe0e0;
     --tag-color-hover: #ffffff;
     --tag-background: #454647;
@@ -2196,6 +2398,84 @@ body.theme-dark.dark-palette-kanagawa-crystal {
     --h5-color: #e8dad9;
     --h6-color: #e8dad9;
     --inline-title-color: #e8dad9;
+}
+
+/* Kanagawa · Sakura, light: details */
+.theme-light:where(.palette-kanagawa-sakura),
+.theme-light.is-mobile:where(.palette-kanagawa-sakura) {
+    --bold-color: var(--color-yellow);
+    --bold-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --link-color: var(--color-pink);
+    --link-color-hover: color-mix(in srgb, var(--color-pink) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-pink) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-yellow) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-blue) 80%, black);
+    --text-highlight-bg-rgb: 255, 196, 0;
+    --text-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
+/* Kanagawa · Sakura, dark: details */
+.theme-dark:where(.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-kanagawa-sakura),
+.theme-dark.is-mobile:where(.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-kanagawa-sakura) {
+    --bold-color: var(--color-yellow);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --link-color: var(--color-pink);
+    --link-color-hover: color-mix(in srgb, var(--color-pink) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-color-1: var(--color-pink);
+    --pill-tag-color-2: var(--color-yellow);
+    --pill-tag-color-3: var(--color-blue);
+}
+
+/* Kanagawa · Crystal, light: details */
+.theme-light:where(.palette-kanagawa-crystal),
+.theme-light.is-mobile:where(.palette-kanagawa-crystal) {
+    --bold-color: var(--color-pink);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --italic-color: var(--color-yellow);
+    --italic-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --link-color: var(--color-blue);
+    --link-color-hover: color-mix(in srgb, var(--color-blue) 85%, white);
+    --tag-color: var(--color-yellow);
+    --tag-color-hover: color-mix(in srgb, var(--color-yellow) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-color-1: color-mix(in srgb, var(--color-blue) 80%, black);
+    --pill-tag-color-2: color-mix(in srgb, var(--color-pink) 80%, black);
+    --pill-tag-color-3: color-mix(in srgb, var(--color-yellow) 80%, black);
+    --text-highlight-bg-rgb: 255, 196, 0;
+    --text-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --normal-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --strikethrough-highlight-bg: color-mix(in srgb, #ffc400 30%, transparent);
+    --inline-code-color: var(--color-red);
+}
+
+/* Kanagawa · Crystal, dark: details */
+.theme-dark:where(.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-kanagawa-crystal),
+.theme-dark.is-mobile:where(.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-kanagawa-crystal) {
+    --bold-color: var(--color-pink);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --italic-color: var(--color-yellow);
+    --italic-highlight-bg: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --link-color: var(--color-blue);
+    --link-color-hover: color-mix(in srgb, var(--color-blue) 85%, white);
+    --tag-color: var(--color-yellow);
+    --tag-color-hover: color-mix(in srgb, var(--color-yellow) 85%, white);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-blue) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-pink) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-color-1: var(--color-blue);
+    --pill-tag-color-2: var(--color-pink);
+    --pill-tag-color-3: var(--color-yellow);
 }
 
 /* Bear, light: dark left sidebar */
@@ -3152,16 +3432,22 @@ body.theme-light.palette-bear :is(.is-left-sidedock-open > .workspace-ribbon:is(
     --bases-kanban-column-background: var(--kanban-lane-bg);
     --bases-kanban-card-background: var(--kanban-item-bg);
     --bases-kanban-cover-background: var(--table-header-background);
+    --bold-color: var(--color-yellow);
+    --bold-highlight-bg: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --link-color: var(--color-d-red-20);
+    --link-color-hover: var(--color-d-red-10);
+    --pill-tag-bg-1: color-mix(in srgb, var(--color-red) 20%, transparent);
+    --pill-tag-bg-2: color-mix(in srgb, var(--color-yellow) 20%, transparent);
+    --pill-tag-bg-3: color-mix(in srgb, var(--color-blue) 20%, transparent);
     --link-external-color: var(--link-color);
     --link-external-color-hover: var(--link-color-hover);
     --tag-border-color: transparent;
     --tag-border-color-hover: transparent;
     --tag-shadow: none;
     --tag-shadow-active: none;
-    --bold-color: var(--text-normal);
-    --italic-color: var(--text-normal);
-    --link-color: var(--color-d-red-20);
-    --link-color-hover: var(--color-d-red-10);
+    --pill-tag-color-1: var(--color-red);
+    --pill-tag-color-2: var(--color-yellow);
+    --pill-tag-color-3: var(--color-blue);
     --tag-color: #dfe0e0;
     --tag-color-hover: #ffffff;
     --tag-background: #454647;

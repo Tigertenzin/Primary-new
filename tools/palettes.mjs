@@ -38,7 +38,8 @@ const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
 const KANAGAWA = {
     light: { s0: '#fefcf0', bg: '#faf6df', fg: '#545464', fg0: '#43436c', tint: 0.7,
              red: '#c84053', orange: '#cc6d00', yellow: '#de9800', green: '#6f894e',
-             cyan: '#597b75', blue: '#4d699b', purple: '#624c83', pink: '#b35b79' },
+             cyan: '#597b75', blue: '#4d699b', purple: '#624c83', pink: '#b35b79',
+             highlight: '#ffc400' },
     dark:  { s0: '#16161d', bg: '#1f1f28', fg: '#dcd7ba', fg0: '#ebe6ca',
              red: '#e46876', orange: '#ffa066', yellow: '#e6c384', green: '#98bb6c',
              cyan: '#7aa89f', blue: '#7e9cd8', purple: '#957fb8', pink: '#d27e99' },
@@ -67,12 +68,22 @@ const kanagawa = (label, light, dark, tabs, paper, night) => ({
                sidebar for the dark left sidebar
       tabs     the three colours active tabs rotate through (Primary Classic:
                yellow, red, blue), picked from the palette's signature
-               colours, accent first                                       */
+               colours, accent first
+      emphasis (optional) the colours of bold and italic text; without it
+               they take the second and third tab colour, as in Primary
+               Classic (yellow leads, bold is red, italic is blue)
+      webLink  (optional) colour of web links, where the usual green is
+               already taken by note links or italic. Note links always
+               take the first tab colour, the palette's lead
+    Per mode:
+      highlight (optional, light mode) highlighter yellow, where the
+               palette's own yellow is too dull for one                */
 export const PALETTES = {
     everforest: {
         label: 'Everforest',
         // Paper: sage green in light mode, a deep green in dark
         tabs: ['green', 'orange', 'blue'],
+        webLink: 'purple',                    // note links are green; yellow is too near the text
         light: { s0: '#fafdf3', bg: '#f1f6e3', fg: '#5c6a72', fg0: '#384148', tint: 0.7,
                  red: '#f85552', orange: '#f57d26', yellow: '#dfa000', green: '#8da101',
                  cyan: '#35a77c', blue: '#3a94c5', purple: '#df69ba', pink: '#df69ba',
@@ -85,6 +96,7 @@ export const PALETTES = {
     rosepine: {
         label: 'Rosé Pine',
         tabs: ['purple', 'pink', 'cyan'],     // iris, rose, foam
+        webLink: 'yellow',                    // its green (pine) is too close to foam
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
@@ -110,6 +122,7 @@ export const PALETTES = {
         light: { s0: '#fffef8', bg: '#fffcf0', fg: '#1c1b1a', fg0: '#100f0f',
                  red: '#af3029', orange: '#bc5215', yellow: '#ad8301', green: '#66800b',
                  cyan: '#24837b', blue: '#205ea6', purple: '#5e409d', pink: '#a02f6f',
+                 highlight: '#d0a215',        // its brighter yellow (400)
                  accent: '#a02f6f' },
         dark:  { s0: '#0b0a0a', bg: '#100f0f', fg: '#cecdc3', fg0: '#e6e4d9',
                  red: '#d14d41', orange: '#da702c', yellow: '#d0a215', green: '#879a39',
@@ -119,6 +132,7 @@ export const PALETTES = {
     ios: {
         label: 'iOS',
         tabs: ['blue', 'orange', 'green'],
+        webLink: 'cyan',                      // italic is green
         // Apple's system colours and system greys (light: white page on
         // grouped-grey sidebars; dark: true-black sidebars, #1c1c1e page).
         // Cyan is teal; accent is system blue.
@@ -135,7 +149,7 @@ export const PALETTES = {
     },
     keep: {
         label: 'Keep',
-        tabs: ['yellow', 'green', 'blue'],
+        tabs: ['yellow', 'red', 'blue'],      // the same trio as Primary Classic
         // Google Keep: a white page with Google's near-black text and pale
         // yellow sidebars (light), a very dark sticky-note gold (dark).
         // Accent: Keep's yellow, darkened so the button text reads.
@@ -152,15 +166,15 @@ export const PALETTES = {
     bear: {
         label: 'Bear',
         tabs: ['red', 'red', 'red'],          // Bear has a single accent
+        emphasis: ['yellow', 'blue'],         // the other two primaries beside its red
         // Details that follow Bear instead of Primary: grey tag pills, links
-        // in the accent, bold and code in plain text, and (dark) Dark
+        // in the accent, code in plain text, and (dark) Dark
         // Graphite's light grey selected file. Its headings are a pale blue
         // to go with its blue accent; here they are a very faint red instead.
         vars: {
             both: { '--link-external-color': 'var(--link-color)', '--link-external-color-hover': 'var(--link-color-hover)',
                     '--tag-border-color': 'transparent', '--tag-border-color-hover': 'transparent',
-                    '--tag-shadow': 'none', '--tag-shadow-active': 'none',
-                    '--bold-color': 'var(--text-normal)', '--italic-color': 'var(--text-normal)' },
+                    '--tag-shadow': 'none', '--tag-shadow-active': 'none' },
             light: { '--link-color': 'var(--color-l-red-30)', '--link-color-hover': 'var(--color-l-red-20)',
                      '--tag-color': '#444444', '--tag-color-hover': '#2b2b2d', '--tag-background': '#e4e5e6', '--tag-background-hover': '#d9dadb',
                      '--inline-code-color': '#444444', '--inline-code-bg': '#f3f5f7' },
@@ -181,6 +195,7 @@ export const PALETTES = {
                  greys: { 30: '#f8f8f8', 40: '#f3f5f7', 50: '#e4e5e6', 60: '#d9d9d9' },
                  red: '#dd4c4f', orange: '#d9772b', yellow: '#a2920e', green: '#3ca414',
                  cyan: '#2f9a9a', blue: '#3b82c4', purple: '#8a63b8', pink: '#c9528a',
+                 highlight: '#e8c400',
                  accent: '#dd4c4f' },
         dark:  { s0: '#17181a', bg: '#1d1e1f', fg: '#dfe0e0', fg0: '#f4f4f4',
                  greys: { 130: '#252627', 120: '#2c2d2f', 110: '#252627', 90: '#333436', 80: '#3a3c3e', 70: '#454647', 60: '#535354', 50: '#7b7c7c', 40: '#a2a3a4' },
@@ -195,6 +210,47 @@ export const PALETTES = {
                                     { s0: '#f6faff', bg: '#e8f0fa', tint: 0.7 },
                                     { s0: '#071120', bg: '#0b1a2e', tint: 0.7 }),
 };
+
+/*  Text colours, following Primary Classic's logic: note links (yellow) in the
+    palette's lead colour, bold (red) and italic (blue) in its other two, with
+    matching highlights. Only what differs from Classic's colours is written;
+    a palette's own vars win. */
+for (const p of Object.values(PALETTES)) {
+    const [bold, italic] = p.emphasis || p.tabs.slice(1);
+    const color = c => `var(--color-${c})`;
+    const wash = c => `color-mix(in srgb, ${color(c)} 20%, transparent)`;
+    const hover = c => `color-mix(in srgb, ${color(c)} 85%, white)`;
+    const text = {};
+    if (bold !== 'red') Object.assign(text, { '--bold-color': color(bold), '--bold-highlight-bg': wash(bold) });
+    if (italic !== 'blue') Object.assign(text, { '--italic-color': color(italic), '--italic-highlight-bg': wash(italic) });
+    if (p.tabs[0] !== 'yellow') Object.assign(text, { '--link-color': color(p.tabs[0]), '--link-color-hover': hover(p.tabs[0]) });
+    if (p.webLink) Object.assign(text, { '--link-external-color': color(p.webLink), '--link-external-color-hover': hover(p.webLink) });
+    // #tags share italic's colour, as in Classic
+    if (italic !== 'blue') Object.assign(text, { '--tag-color': color(italic), '--tag-color-hover': hover(italic) });
+    // Property pills rotate through the same trio: lead, bold, italic. Their
+    // text is a step darker in light mode, to read on the tinted pill.
+    const light = {}, dark = {};
+    const trio = [p.tabs[0], bold, italic];
+    if (trio.join() !== 'yellow,red,blue') trio.forEach((c, i) => {
+        text[`--pill-tag-bg-${i + 1}`] = wash(c);
+        light[`--pill-tag-color-${i + 1}`] = `color-mix(in srgb, ${color(c)} 80%, black)`;
+        dark[`--pill-tag-color-${i + 1}`] = color(c);
+    });
+    // Light mode: --color-yellow is darkened until it reads as text, which
+    // makes a brown highlighter, so highlights use the palette's own yellow.
+    // Inline code gets the red that reads on the page, not the paler step.
+    const marker = p.light.highlight || p.light.yellow;
+    const mark = `color-mix(in srgb, ${marker} 30%, transparent)`;
+    Object.assign(light, {
+        '--text-highlight-bg-rgb': [1, 3, 5].map(i => parseInt(marker.slice(i, i + 2), 16)).join(', '),
+        '--text-highlight-bg': mark, '--normal-highlight-bg': mark, '--strikethrough-highlight-bg': mark,
+        ...(bold === 'yellow' && { '--bold-highlight-bg': mark }),
+        ...(italic === 'yellow' && { '--italic-highlight-bg': mark }),
+        '--inline-code-color': color('red'),
+    });
+    p.vars = { ...p.vars, both: { ...text, ...p.vars?.both },
+               light: { ...light, ...p.vars?.light }, dark: { ...dark, ...p.vars?.dark } };
+}
 
 /*────────── colour maths ──────────*/
 const hex2rgb = h => [0, 2, 4].map(i => parseInt(h.replace('#', '').slice(i, i + 2), 16) / 255);
@@ -421,6 +477,7 @@ for (const [name, p] of Object.entries(PALETTES)) {
     if (!p.vars) continue;
     for (const key of ['light', 'dark']) {
         const on = key === 'light' ? `:where(.palette-${name})` : `:where(.palette-${name}${DARK_PICKS}, .dark-palette-${name})`;
+        if (!Object.keys({ ...p.vars.both, ...p.vars[key] }).length) continue;
         scss += `\n/* ${p.label}, ${key}: details */\n.theme-${key}${on},\n.theme-${key}.is-mobile${on} {\n`;
         scss += Object.entries({ ...p.vars.both, ...p.vars[key] }).map(([k, v]) => `    ${k}: ${v};`).join('\n') + '\n}\n';
     }

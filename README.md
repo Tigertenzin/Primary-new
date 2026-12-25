@@ -41,6 +41,7 @@
 > - New palettes: **Keep** (white page with pale yellow sidebars, dark sticky-note gold, yellow accent) and **Bear** (white page beside a dark graphite left sidebar, graphite in dark mode, red accent), after Google Keep and Bear
 > - Darker, more distinct dark modes: Everforest forest green, Rosé Pine its own "main" night purple (was brown), Kanagawa · Sakura wine, Kanagawa · Crystal navy. More colour in the light modes of Rosé Pine, Sakura and especially Crystal
 > - Bear follows the app more closely: Dark Graphite in dark mode (light grey selected file) with a red accent, faintly red headings, red links and tabs, grey tag pills, plain bold text and code
+> - Text colours follow Primary's original idea in every palette: note links take the palette's lead colour, bold and italic its other two (e.g. Flexoki magenta links, orange bold, cyan italic; Bear red links, yellow bold, blue italic). Tags share italic's colour (Bear's stay grey) and property pills rotate through the same three. In light mode, highlights are a real yellow instead of brown, and inline code is darker and easier to read
 
 ![Primary for Obsidian Overview](https://github.com/primary-theme/obsidian/blob/main/assets/obsidian-overview-header.png)
 <h1 align="center">Primary for <a href="https://obsidian.md">Obsidian</a></h1>
