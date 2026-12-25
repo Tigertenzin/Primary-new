@@ -1,0 +1,12 @@
+/*────────── Community Plugin: Daily Journal Atlas ──────────*/
+
+// The sticky filter row paints itself in the note background, which shows as
+// a strip in the sidebars. Match the sidebar instead (it needs a background,
+// since the symbols scroll underneath it).
+.mod-sidedock .symbol-atlas-controls {
+    background: var(--background-secondary);
+}
+
+.workspace-drawer .symbol-atlas-controls {
+    background: var(--mobile-sidebar-background);
+}

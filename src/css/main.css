@@ -6420,6 +6420,92 @@ body.theme-light.palette-bear :is(.is-left-sidedock-open > .workspace-ribbon:is(
   --bases-kanban-column-background: var(--kanban-lane-bg);
   --bases-kanban-card-background: var(--kanban-item-bg);
   --bases-kanban-cover-background: var(--table-header-background);
+  --bases-embed-border-color: var(--background-modifier-border);
+  --bases-filter-input-background: var(--background-modifier-form-field);
+  --bases-group-heading-property-color: var(--text-muted);
+  --bases-table-group-background: var(--background-primary-alt);
+  --bases-table-header-color: var(--text-normal);
+  --bases-table-cell-background-active: var(--background-primary);
+  --bases-table-cell-background-disabled: var(--background-primary-alt);
+  --callout-bug: var(--color-red);
+  --callout-default: var(--color-blue);
+  --callout-error: var(--color-red);
+  --callout-example: var(--color-purple);
+  --callout-fail: var(--color-red);
+  --callout-important: var(--color-cyan);
+  --callout-info: var(--color-blue);
+  --callout-question: var(--color-orange);
+  --callout-success: var(--color-green);
+  --callout-summary: var(--color-cyan);
+  --callout-tip: var(--color-cyan);
+  --callout-todo: var(--color-blue);
+  --callout-warning: var(--color-orange);
+  --code-border-color: var(--background-modifier-border);
+  --code-bracket-background: var(--background-modifier-hover);
+  --code-background: var(--background-primary-alt);
+  --code-normal: var(--text-normal);
+  --code-comment: var(--text-faint);
+  --code-function: var(--color-yellow);
+  --code-important: var(--color-orange);
+  --code-keyword: var(--color-pink);
+  --code-operator: var(--color-red);
+  --code-property: var(--color-cyan);
+  --code-punctuation: var(--text-muted);
+  --code-string: var(--color-green);
+  --code-tag: var(--color-red);
+  --code-value: var(--color-purple);
+  --date-picker-day-background-hover: var(--background-modifier-hover);
+  --date-picker-day-color-hover: var(--text-normal);
+  --date-picker-day-selected-background: var(--interactive-accent);
+  --drag-item-background: var(--background-primary);
+  --dropdown-background: var(--interactive-normal);
+  --dropdown-background-hover: var(--interactive-hover);
+  --embed-actions-background: color-mix(in srgb, var(--background-primary) 80%, transparent);
+  --embed-action-color: var(--text-normal);
+  --file-header-background: var(--background-primary);
+  --file-header-background-focused: var(--background-primary);
+  --flair-background: var(--interactive-normal);
+  --flair-color: var(--text-normal);
+  --footnote-divider-color: var(--metadata-divider-color);
+  --footnote-id-color-no-occurrences: var(--text-faint);
+  --footnote-id-color: var(--text-muted);
+  --footnote-input-background-active: var(--metadata-input-background-active);
+  --footnote-ref-color: var(--text-muted);
+  --footnote-ref-background: var(--background-primary-alt);
+  --footnote-ref-border-color: var(--background-modifier-border);
+  --heading-formatting: var(--text-faint);
+  --highlight-background: var(--text-highlight-bg, var(--highlight-background-yellow));
+  --highlight-background-red: color-mix(in oklch, var(--color-red) var(--highlight-opacity), transparent);
+  --highlight-background-orange: color-mix(in oklch, var(--color-orange) var(--highlight-opacity), transparent);
+  --highlight-background-yellow: color-mix(in oklch, var(--color-yellow) var(--highlight-opacity), transparent);
+  --highlight-background-green: color-mix(in oklch, var(--color-green) var(--highlight-opacity), transparent);
+  --highlight-background-blue: color-mix(in oklch, var(--color-blue) var(--highlight-opacity), transparent);
+  --highlight-background-purple: color-mix(in oklch, var(--color-purple) var(--highlight-opacity), transparent);
+  --input-placeholder-color: var(--text-faint);
+  --input-date-separator: var(--text-faint);
+  --nav-tag-color: var(--text-faint);
+  --nav-tag-color-hover: var(--text-muted);
+  --nav-tag-color-active: var(--text-muted);
+  --metadata-border-color: var(--background-modifier-border);
+  --metadata-property-background-active: var(--background-modifier-hover);
+  --metadata-label-text-color: var(--text-muted);
+  --metadata-label-text-color-hover: var(--text-muted);
+  --sidebar-tab-container-background: var(--tab-container-background);
+  --slider-fill-background: var(--interactive-accent);
+  --stepper-background: var(--interactive-normal);
+  --stepper-background-hover: var(--interactive-hover);
+  --table-border-color: var(--background-modifier-border);
+  --table-header-color: var(--text-normal);
+  --table-row-background-hover: var(--table-background);
+  --table-row-alt-background: var(--table-background);
+  --table-row-alt-background-hover: var(--table-background);
+  --table-selection-border-color: var(--interactive-accent);
+  --table-drag-handle-color: var(--text-faint);
+  --table-add-button-border-color: var(--background-modifier-border);
+  --toggle-background: var(--background-modifier-border-hover);
+  --bases-table-border-color: var(--table-border-color);
+  --table-header-border-color: var(--table-border-color);
+  --table-drag-handle-background-active: var(--table-selection-border-color);
   --bold-color: var(--color-yellow);
   --bold-highlight-bg: color-mix(in srgb, var(--color-yellow) 20%, transparent);
   --link-color: var(--color-d-red-20);
@@ -10820,6 +10906,15 @@ body.alt-folder-icons .nav-folder .tree-item-icon:not(.is-collapsed) svg.right-t
 }
 #calendar-container .active:hover {
   box-shadow: var(--pmr-cal-active-day-shadow);
+}
+
+/*────────── Community Plugin: Daily Journal Atlas ──────────*/
+.mod-sidedock .symbol-atlas-controls {
+  background: var(--background-secondary);
+}
+
+.workspace-drawer .symbol-atlas-controls {
+  background: var(--mobile-sidebar-background);
 }
 
 /*────────── Dataview ──────────*/
