@@ -63,6 +63,8 @@ const kanagawa = (label, light, dark, tabs, paper, night) => ({
     Per palette:
       sidebar  (optional) a dark left sidebar in light mode: overrides to the
                palette's dark colours, used only there
+      vars     (optional) extra theme variables: both, light, dark, and
+               sidebar for the dark left sidebar
       tabs     the three colours active tabs rotate through (Primary Classic:
                yellow, red, blue), picked from the palette's signature
                colours, accent first                                       */
@@ -149,7 +151,26 @@ export const PALETTES = {
     },
     bear: {
         label: 'Bear',
-        tabs: ['red', 'yellow', 'blue'],
+        tabs: ['red', 'red', 'red'],          // Bear has a single accent
+        // Details that follow Bear instead of Primary: grey tag pills, links
+        // in the accent, bold and code in plain text, and (dark) Dark
+        // Graphite's light grey selected file. Its headings are a pale blue
+        // to go with its blue accent; here they are a very faint red instead.
+        vars: {
+            both: { '--link-external-color': 'var(--link-color)', '--link-external-color-hover': 'var(--link-color-hover)',
+                    '--tag-border-color': 'transparent', '--tag-border-color-hover': 'transparent',
+                    '--tag-shadow': 'none', '--tag-shadow-active': 'none',
+                    '--bold-color': 'var(--text-normal)', '--italic-color': 'var(--text-normal)' },
+            light: { '--link-color': 'var(--color-l-red-30)', '--link-color-hover': 'var(--color-l-red-20)',
+                     '--tag-color': '#444444', '--tag-color-hover': '#2b2b2d', '--tag-background': '#e4e5e6', '--tag-background-hover': '#d9dadb',
+                     '--inline-code-color': '#444444', '--inline-code-bg': '#f3f5f7' },
+            dark: { '--link-color': 'var(--color-d-red-20)', '--link-color-hover': 'var(--color-d-red-10)',
+                    '--tag-color': '#dfe0e0', '--tag-color-hover': '#ffffff', '--tag-background': '#454647', '--tag-background-hover': '#535354',
+                    '--inline-code-color': '#dfe0e0', '--inline-code-bg': '#2e2f30',
+                    '--nav-item-background-active': '#535354', '--nav-item-color-active': '#dfe0e0',
+                    ...Object.fromEntries(['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'inline-title'].map(h => [`--${h}-color`, '#e8dad9'])) },
+            sidebar: { '--nav-item-background-active': '#474747', '--nav-item-color-active': '#ffffff' },
+        },
         // Bear's Red Graphite (light) and Dark Graphite (dark, with Red
         // Graphite's accent). As in Bear, the dark sidebars are lighter than
         // the page, so steps 110-130 are pinned above the background. In
@@ -393,6 +414,17 @@ for (const [name, p] of Object.entries(PALETTES)) {
         scss += Object.entries(vars).map(([k, v]) => `    ${k}: ${v};`).join('\n') + '\n}\n';
     }
 }
+/*  Extra variables (pal.vars). :where() keeps these as weak as the theme's
+    own .theme-light/.theme-dark rules, so Style Settings still overrides
+    them; the .is-mobile copy beats the theme's own mobile tag colours. */
+for (const [name, p] of Object.entries(PALETTES)) {
+    if (!p.vars) continue;
+    for (const key of ['light', 'dark']) {
+        const on = key === 'light' ? `:where(.palette-${name})` : `:where(.palette-${name}${DARK_PICKS}, .dark-palette-${name})`;
+        scss += `\n/* ${p.label}, ${key}: details */\n.theme-${key}${on},\n.theme-${key}.is-mobile${on} {\n`;
+        scss += Object.entries({ ...p.vars.both, ...p.vars[key] }).map(([k, v]) => `    ${k}: ${v};`).join('\n') + '\n}\n';
+    }
+}
 /*  Dark left sidebar in light mode (pal.sidebar): Primary Classic's whole
     dark-mode block is repeated on the left sidebar and ribbon, since the
     variables on <body> have already been worked out from the light greys.
@@ -439,7 +471,7 @@ for (const [name, p] of Object.entries(PALETTES)) {
     const decl = o => Object.entries(o).map(([k, v]) => `    ${k}: ${v};`).join('\n');
     const at = ':is(.is-left-sidedock-open > .workspace-ribbon:is(.mod-left, .mod-primary), .workspace-split.mod-left-split, .workspace-drawer.mod-left)';
     const body = `body.theme-light.palette-${name}`;
-    scss += `\n/* ${p.label}, light: dark left sidebar */\n${body} ${at} {\n${own}\n${decl({ ...vars, ...BODY_VARS })}\n`;
+    scss += `\n/* ${p.label}, light: dark left sidebar */\n${body} ${at} {\n${own}\n${decl({ ...vars, ...BODY_VARS, ...p.vars?.both, ...p.vars?.dark, ...p.vars?.sidebar })}\n`;
     scss += `    --titlebar-background: var(--color-d-gray-120);\n    background-color: var(--color-d-gray-120);\n    color: var(--text-normal);\n}\n`;
     for (const [k, v] of Object.entries(nested).filter(([k]) => k !== '&.theme-dark'))
         scss += k.startsWith('&') ? `${body}${k.slice(1)} ${at} {\n${v}\n}\n` : `${body} ${at} ${k} {\n${v}\n}\n`;

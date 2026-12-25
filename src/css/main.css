@@ -4383,10 +4383,10 @@ body.theme-light.palette-bear {
   --color-l-alpha-purple: hsla(268, 37%, 55%, 0.2);
   --alternating-color-1: hsla(358, 62%, 54%, 1);
   --alternating-color-1-hover-active: hsla(354, 74%, 40%, 1);
-  --alternating-color-2: hsla(53, 100%, 26%, 1);
-  --alternating-color-2-hover-active: hsla(51, 100%, 21%, 1);
-  --alternating-color-3: hsla(209, 58%, 46%, 1);
-  --alternating-color-3-hover-active: hsla(206, 100%, 28%, 1);
+  --alternating-color-2: hsla(358, 62%, 54%, 1);
+  --alternating-color-2-hover-active: hsla(354, 74%, 40%, 1);
+  --alternating-color-3: hsla(358, 62%, 54%, 1);
+  --alternating-color-3-hover-active: hsla(354, 74%, 40%, 1);
   --color-gray-rgb: 161, 161, 161;
   --color-gray: hsla(44, 0%, 63%, 1);
   --color-red-rgb: 210, 66, 70;
@@ -4517,10 +4517,10 @@ body.theme-dark.dark-palette-bear {
   --color-d-alpha-purple: hsla(265, 42%, 72%, 0.2);
   --alternating-color-1: hsla(358, 64%, 56%, 1);
   --alternating-color-1-hover-active: hsla(356, 61%, 47%, 1);
-  --alternating-color-2: hsla(39, 38%, 63%, 1);
-  --alternating-color-2-hover-active: hsla(39, 29%, 53%, 1);
-  --alternating-color-3: hsla(204, 68%, 47%, 1);
-  --alternating-color-3-hover-active: hsla(202, 100%, 33%, 1);
+  --alternating-color-2: hsla(358, 64%, 56%, 1);
+  --alternating-color-2-hover-active: hsla(356, 61%, 47%, 1);
+  --alternating-color-3: hsla(358, 64%, 56%, 1);
+  --alternating-color-3-hover-active: hsla(356, 61%, 47%, 1);
   --color-gray-rgb: 123, 124, 124;
   --color-gray: hsla(180, 0%, 48%, 1);
   --color-red-rgb: 228, 83, 85;
@@ -5133,6 +5133,57 @@ body.theme-dark.dark-palette-kanagawa-crystal {
   --accent-h: 220;
   --accent-s: 54%;
   --accent-l: 50%;
+}
+
+/* Bear, light: details */
+.theme-light:where(.palette-bear),
+.theme-light.is-mobile:where(.palette-bear) {
+  --link-external-color: var(--link-color);
+  --link-external-color-hover: var(--link-color-hover);
+  --tag-border-color: transparent;
+  --tag-border-color-hover: transparent;
+  --tag-shadow: none;
+  --tag-shadow-active: none;
+  --bold-color: var(--text-normal);
+  --italic-color: var(--text-normal);
+  --link-color: var(--color-l-red-30);
+  --link-color-hover: var(--color-l-red-20);
+  --tag-color: #444444;
+  --tag-color-hover: #2b2b2d;
+  --tag-background: #e4e5e6;
+  --tag-background-hover: #d9dadb;
+  --inline-code-color: #444444;
+  --inline-code-bg: #f3f5f7;
+}
+
+/* Bear, dark: details */
+.theme-dark:where(.palette-bear:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-bear),
+.theme-dark.is-mobile:where(.palette-bear:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal), .dark-palette-bear) {
+  --link-external-color: var(--link-color);
+  --link-external-color-hover: var(--link-color-hover);
+  --tag-border-color: transparent;
+  --tag-border-color-hover: transparent;
+  --tag-shadow: none;
+  --tag-shadow-active: none;
+  --bold-color: var(--text-normal);
+  --italic-color: var(--text-normal);
+  --link-color: var(--color-d-red-20);
+  --link-color-hover: var(--color-d-red-10);
+  --tag-color: #dfe0e0;
+  --tag-color-hover: #ffffff;
+  --tag-background: #454647;
+  --tag-background-hover: #535354;
+  --inline-code-color: #dfe0e0;
+  --inline-code-bg: #2e2f30;
+  --nav-item-background-active: #535354;
+  --nav-item-color-active: #dfe0e0;
+  --h1-color: #e8dad9;
+  --h2-color: #e8dad9;
+  --h3-color: #e8dad9;
+  --h4-color: #e8dad9;
+  --h5-color: #e8dad9;
+  --h6-color: #e8dad9;
+  --inline-title-color: #e8dad9;
 }
 
 /* Bear, light: dark left sidebar */
@@ -5994,10 +6045,10 @@ body.theme-light.palette-bear :is(.is-left-sidedock-open > .workspace-ribbon:is(
   --color-d-alpha-purple: hsla(265, 42%, 72%, 0.2);
   --alternating-color-1: hsla(360, 82%, 65%, 1);
   --alternating-color-1-hover-active: hsla(358, 65%, 56%, 1);
-  --alternating-color-2: hsla(39, 38%, 63%, 1);
-  --alternating-color-2-hover-active: hsla(39, 29%, 53%, 1);
-  --alternating-color-3: hsla(204, 68%, 47%, 1);
-  --alternating-color-3-hover-active: hsla(202, 100%, 33%, 1);
+  --alternating-color-2: hsla(360, 82%, 65%, 1);
+  --alternating-color-2-hover-active: hsla(358, 65%, 56%, 1);
+  --alternating-color-3: hsla(360, 82%, 65%, 1);
+  --alternating-color-3-hover-active: hsla(358, 65%, 56%, 1);
   --color-gray-rgb: 152, 153, 154;
   --color-gray: hsla(210, 1%, 60%, 1);
   --color-red-rgb: 253, 106, 105;
@@ -6089,6 +6140,31 @@ body.theme-light.palette-bear :is(.is-left-sidedock-open > .workspace-ribbon:is(
   --bases-kanban-column-background: var(--kanban-lane-bg);
   --bases-kanban-card-background: var(--kanban-item-bg);
   --bases-kanban-cover-background: var(--table-header-background);
+  --link-external-color: var(--link-color);
+  --link-external-color-hover: var(--link-color-hover);
+  --tag-border-color: transparent;
+  --tag-border-color-hover: transparent;
+  --tag-shadow: none;
+  --tag-shadow-active: none;
+  --bold-color: var(--text-normal);
+  --italic-color: var(--text-normal);
+  --link-color: var(--color-d-red-20);
+  --link-color-hover: var(--color-d-red-10);
+  --tag-color: #dfe0e0;
+  --tag-color-hover: #ffffff;
+  --tag-background: #454647;
+  --tag-background-hover: #535354;
+  --inline-code-color: #dfe0e0;
+  --inline-code-bg: #2e2f30;
+  --nav-item-background-active: #474747;
+  --nav-item-color-active: #ffffff;
+  --h1-color: #e8dad9;
+  --h2-color: #e8dad9;
+  --h3-color: #e8dad9;
+  --h4-color: #e8dad9;
+  --h5-color: #e8dad9;
+  --h6-color: #e8dad9;
+  --inline-title-color: #e8dad9;
   --titlebar-background: var(--color-d-gray-120);
   background-color: var(--color-d-gray-120);
   color: var(--text-normal);

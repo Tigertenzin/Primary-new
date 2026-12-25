@@ -40,6 +40,7 @@
 > - **Dark Mode Palette** option (under Color Palette): pick a different palette for dark mode, e.g. Flexoki by day and Kanagawa · Crystal at night. Defaults to the same palette as light mode
 > - New palettes: **Keep** (white page with pale yellow sidebars, dark sticky-note gold, yellow accent) and **Bear** (white page beside a dark graphite left sidebar, graphite in dark mode, red accent), after Google Keep and Bear
 > - Darker, more distinct dark modes: Everforest forest green, Rosé Pine its own "main" night purple (was brown), Kanagawa · Sakura wine, Kanagawa · Crystal navy. More colour in the light modes of Rosé Pine, Sakura and especially Crystal
+> - Bear follows the app more closely: Dark Graphite in dark mode (light grey selected file) with a red accent, faintly red headings, red links and tabs, grey tag pills, plain bold text and code
 
 ![Primary for Obsidian Overview](https://github.com/primary-theme/obsidian/blob/main/assets/obsidian-overview-header.png)
 <h1 align="center">Primary for <a href="https://obsidian.md">Obsidian</a></h1>
