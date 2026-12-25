@@ -54,6 +54,12 @@ settings:
                 label: iOS
                 value: palette-ios
             -
+                label: Keep
+                value: palette-keep
+            -
+                label: Bear
+                value: palette-bear
+            -
                 label: Kanagawa · Sakura
                 value: palette-kanagawa-sakura
             -
@@ -85,6 +91,12 @@ settings:
             -
                 label: iOS
                 value: dark-palette-ios
+            -
+                label: Keep
+                value: dark-palette-keep
+            -
+                label: Bear
+                value: dark-palette-bear
             -
                 label: Kanagawa · Sakura
                 value: dark-palette-kanagawa-sakura

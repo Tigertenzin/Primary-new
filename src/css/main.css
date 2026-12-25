@@ -3133,23 +3133,23 @@ body.theme-light.palette-everforest {
 }
 
 /* Everforest, dark */
-body.theme-dark.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.dark-palette-everforest {
   --color-d-gray-10: hsla(41, 42%, 84%, 1);
   --color-d-gray-20: hsla(41, 32%, 75%, 1);
-  --color-d-gray-30: hsla(52, 20%, 68%, 1);
-  --color-d-gray-40: hsla(87, 12%, 56%, 1);
-  --color-d-gray-50: hsla(120, 11%, 47%, 1);
-  --color-d-gray-60: hsla(120, 13%, 34%, 1);
-  --color-d-gray-70: hsla(120, 14%, 25%, 1);
-  --color-d-gray-80: hsla(120, 13%, 19%, 1);
-  --color-d-gray-90: hsla(120, 13%, 17%, 1);
-  --color-d-gray-100: hsla(120, 13%, 15%, 1);
-  --color-d-gray-110: hsla(120, 13%, 14%, 1);
-  --color-d-gray-120: hsla(120, 14%, 13%, 1);
-  --color-d-gray-130: hsla(120, 15%, 11%, 1);
-  --color-d-gray-140: hsla(120, 17%, 9%, 1);
-  --color-d-alpha-gray: hsla(120, 11%, 47%, 0.2);
+  --color-d-gray-30: hsla(56, 18%, 67%, 1);
+  --color-d-gray-40: hsla(101, 13%, 56%, 1);
+  --color-d-gray-50: hsla(135, 16%, 46%, 1);
+  --color-d-gray-60: hsla(135, 20%, 33%, 1);
+  --color-d-gray-70: hsla(135, 23%, 24%, 1);
+  --color-d-gray-80: hsla(135, 24%, 18%, 1);
+  --color-d-gray-90: hsla(135, 24%, 16%, 1);
+  --color-d-gray-100: hsla(137, 37%, 9%, 1);
+  --color-d-gray-110: hsla(137, 38%, 9%, 1);
+  --color-d-gray-120: hsla(136, 39%, 8%, 1);
+  --color-d-gray-130: hsla(136, 41%, 7%, 1);
+  --color-d-gray-140: hsla(135, 43%, 5%, 1);
+  --color-d-alpha-gray: hsla(135, 16%, 46%, 0.2);
   --color-d-red-10: hsla(359, 87%, 76%, 1);
   --color-d-red-20: hsla(359, 68%, 70%, 1);
   --color-d-red-30: hsla(359, 57%, 65%, 1);
@@ -3186,8 +3186,8 @@ body.theme-dark.dark-palette-everforest {
   --alternating-color-2-hover-active: hsla(19, 46%, 54%, 1);
   --alternating-color-3: hsla(172, 24%, 52%, 1);
   --alternating-color-3-hover-active: hsla(173, 29%, 39%, 1);
-  --color-gray-rgb: 108, 134, 108;
-  --color-gray: hsla(120, 11%, 47%, 1);
+  --color-gray-rgb: 98, 136, 107;
+  --color-gray: hsla(135, 16%, 46%, 1);
   --color-red-rgb: 230, 126, 128;
   --color-red: hsla(359, 68%, 70%, 1);
   --color-orange-rgb: 230, 152, 117;
@@ -3206,8 +3206,8 @@ body.theme-dark.dark-palette-everforest {
   --color-pink: hsla(331, 43%, 72%, 1);
   --nav-item-background-selected: hsla(172, 20%, 34%, 0.5);
   --nav-item-background-selected-hover: hsla(172, 20%, 34%, 0.4);
-  --callout-rgb-general: rgb(121, 165, 129);
-  --callout-rgb-note: rgb(177, 145, 113);
+  --callout-rgb-general: rgb(116, 167, 128);
+  --callout-rgb-note: rgb(174, 147, 113);
   --callout-rgb-summary: rgb(219, 188, 127);
   --callout-rgb-abstract: rgb(127, 187, 179);
   --callout-rgb-tldr: rgb(214, 153, 182);
@@ -3230,14 +3230,14 @@ body.theme-dark.dark-palette-everforest {
   --callout-rgb-danger: rgb(230, 126, 128);
   --callout-rgb-error: rgb(230, 126, 128);
   --callout-rgb-bug: rgb(214, 153, 182);
-  --callout-rgb-example: rgb(178, 132, 119);
-  --callout-rgb-quote: rgb(140, 165, 119);
-  --callout-rgb-cite: rgb(169, 164, 119);
+  --callout-rgb-example: rgb(175, 134, 119);
+  --callout-rgb-quote: rgb(136, 167, 119);
+  --callout-rgb-cite: rgb(165, 165, 119);
   --inprogress-chbx-color: hsla(40, 56%, 68%, 1);
   --resched-chbx-color: hsla(135, 33%, 63%, 1);
-  --sched-chbx-color: hsla(120, 11%, 47%, 1);
+  --sched-chbx-color: hsla(135, 16%, 46%, 1);
   --important-chbx-color: hsla(19, 69%, 68%, 1);
-  --cancelled-chbx-color: hsla(120, 11%, 47%, 1);
+  --cancelled-chbx-color: hsla(135, 16%, 46%, 1);
   --question-chbx-color: hsla(331, 43%, 72%, 1);
   --star-chbx-color: hsla(40, 56%, 68%, 1);
   --note-chbx-color: hsla(359, 68%, 70%, 1);
@@ -3268,155 +3268,155 @@ body.theme-dark.dark-palette-everforest {
 
 /* Rosé Pine, light */
 body.theme-light.palette-rosepine {
-  --color-l-gray-10: hsla(27, 100%, 98%, 1);
-  --color-l-gray-20: hsla(25, 85%, 95%, 1);
-  --color-l-gray-30: hsla(25, 72%, 93%, 1);
-  --color-l-gray-40: hsla(25, 60%, 91%, 1);
-  --color-l-gray-50: hsla(25, 57%, 89%, 1);
-  --color-l-gray-60: hsla(25, 52%, 85%, 1);
-  --color-l-gray-70: hsla(25, 40%, 72%, 1);
-  --color-l-gray-80: hsla(25, 30%, 62%, 1);
-  --color-l-gray-90: hsla(25, 23%, 51%, 1);
-  --color-l-gray-100: hsla(1, 9%, 48%, 1);
-  --color-l-gray-110: hsla(336, 8%, 45%, 1);
-  --color-l-gray-120: hsla(267, 11%, 42%, 1);
+  --color-l-gray-10: hsla(30, 100%, 97%, 1);
+  --color-l-gray-20: hsla(25, 88%, 94%, 1);
+  --color-l-gray-30: hsla(25, 89%, 92%, 1);
+  --color-l-gray-40: hsla(25, 74%, 90%, 1);
+  --color-l-gray-50: hsla(25, 68%, 89%, 1);
+  --color-l-gray-60: hsla(25, 60%, 84%, 1);
+  --color-l-gray-70: hsla(25, 44%, 72%, 1);
+  --color-l-gray-80: hsla(25, 33%, 62%, 1);
+  --color-l-gray-90: hsla(25, 25%, 51%, 1);
+  --color-l-gray-100: hsla(5, 11%, 48%, 1);
+  --color-l-gray-110: hsla(343, 9%, 46%, 1);
+  --color-l-gray-120: hsla(270, 11%, 41%, 1);
   --color-l-gray-130: hsla(248, 19%, 40%, 1);
   --color-l-gray-140: hsla(248, 19%, 32%, 1);
-  --color-l-alpha-gray: hsla(25, 40%, 72%, 0.15);
-  --color-l-red-10: hsla(344, 45%, 64%, 1);
-  --color-l-red-20: hsla(343, 36%, 56%, 1);
-  --color-l-red-30: hsla(342, 32%, 49%, 1);
-  --color-l-red-40: hsla(341, 40%, 37%, 1);
-  --color-l-alpha-red: hsla(342, 32%, 49%, 0.2);
+  --color-l-alpha-gray: hsla(25, 44%, 72%, 0.15);
+  --color-l-red-10: hsla(343, 43%, 63%, 1);
+  --color-l-red-20: hsla(343, 35%, 55%, 1);
+  --color-l-red-30: hsla(342, 33%, 47%, 1);
+  --color-l-red-40: hsla(341, 42%, 36%, 1);
+  --color-l-alpha-red: hsla(342, 33%, 47%, 0.2);
   --color-l-orange-10: hsla(3, 46%, 63%, 1);
   --color-l-orange-20: hsla(2, 40%, 58%, 1);
   --color-l-orange-30: hsla(2, 33%, 49%, 1);
   --color-l-orange-40: hsla(0, 43%, 35%, 1);
   --color-l-alpha-orange: hsla(2, 33%, 49%, 0.2);
-  --color-l-yellow-10: hsla(38, 100%, 39%, 1);
-  --color-l-yellow-20: hsla(37, 100%, 38%, 1);
-  --color-l-yellow-30: hsla(34, 100%, 32%, 1);
-  --color-l-yellow-40: hsla(29, 100%, 26%, 1);
-  --color-l-alpha-yellow: hsla(34, 100%, 32%, 0.2);
+  --color-l-yellow-10: hsla(37, 100%, 39%, 1);
+  --color-l-yellow-20: hsla(37, 100%, 37%, 1);
+  --color-l-yellow-30: hsla(33, 100%, 32%, 1);
+  --color-l-yellow-40: hsla(28, 100%, 26%, 1);
+  --color-l-alpha-yellow: hsla(33, 100%, 32%, 0.2);
   --color-l-green-10: hsla(198, 38%, 54%, 1);
   --color-l-green-20: hsla(198, 41%, 43%, 1);
   --color-l-green-30: hsla(197, 53%, 34%, 1);
   --color-l-green-40: hsla(195, 90%, 22%, 1);
   --color-l-alpha-green: hsla(197, 53%, 34%, 0.2);
-  --color-l-blue-10: hsla(189, 32%, 55%, 1);
-  --color-l-blue-20: hsla(189, 30%, 48%, 1);
-  --color-l-blue-30: hsla(189, 40%, 36%, 1);
-  --color-l-blue-40: hsla(187, 86%, 19%, 1);
-  --color-l-alpha-blue: hsla(189, 40%, 36%, 0.2);
-  --color-l-purple-10: hsla(268, 67%, 85%, 1);
-  --color-l-purple-20: hsla(268, 28%, 66%, 1);
-  --color-l-purple-30: hsla(268, 18%, 49%, 1);
-  --color-l-purple-40: hsla(269, 25%, 33%, 1);
-  --color-l-alpha-purple: hsla(268, 18%, 49%, 0.2);
-  --alternating-color-1: hsla(268, 18%, 49%, 1);
-  --alternating-color-1-hover-active: hsla(269, 25%, 33%, 1);
+  --color-l-blue-10: hsla(189, 31%, 53%, 1);
+  --color-l-blue-20: hsla(189, 31%, 47%, 1);
+  --color-l-blue-30: hsla(189, 41%, 35%, 1);
+  --color-l-blue-40: hsla(187, 95%, 18%, 1);
+  --color-l-alpha-blue: hsla(189, 41%, 35%, 0.2);
+  --color-l-purple-10: hsla(268, 61%, 84%, 1);
+  --color-l-purple-20: hsla(268, 27%, 65%, 1);
+  --color-l-purple-30: hsla(268, 19%, 48%, 1);
+  --color-l-purple-40: hsla(269, 26%, 32%, 1);
+  --color-l-alpha-purple: hsla(268, 19%, 48%, 0.2);
+  --alternating-color-1: hsla(268, 19%, 48%, 1);
+  --alternating-color-1-hover-active: hsla(269, 26%, 32%, 1);
   --alternating-color-2: hsla(2, 33%, 49%, 1);
   --alternating-color-2-hover-active: hsla(1, 41%, 37%, 1);
-  --alternating-color-3: hsla(189, 40%, 36%, 1);
-  --alternating-color-3-hover-active: hsla(188, 64%, 24%, 1);
-  --color-gray-rgb: 188, 154, 130;
-  --color-gray: hsla(25, 30%, 62%, 1);
-  --color-red-rgb: 164, 84, 107;
-  --color-red: hsla(342, 32%, 49%, 1);
+  --alternating-color-3: hsla(189, 41%, 35%, 1);
+  --alternating-color-3-hover-active: hsla(188, 68%, 23%, 1);
+  --color-gray-rgb: 190, 153, 126;
+  --color-gray: hsla(25, 33%, 62%, 1);
+  --color-red-rgb: 160, 81, 105;
+  --color-red: hsla(342, 33%, 47%, 1);
   --color-orange-rgb: 165, 85, 83;
   --color-orange: hsla(2, 33%, 49%, 1);
-  --color-yellow-rgb: 165, 92, 0;
-  --color-yellow: hsla(34, 100%, 32%, 1);
+  --color-yellow-rgb: 161, 89, 0;
+  --color-yellow: hsla(33, 100%, 32%, 1);
   --color-green-rgb: 40, 105, 131;
   --color-green: hsla(197, 53%, 34%, 1);
-  --color-cyan-rgb: 55, 118, 129;
-  --color-cyan: hsla(189, 40%, 36%, 1);
-  --color-blue-rgb: 55, 118, 129;
-  --color-blue: hsla(189, 40%, 36%, 1);
-  --color-purple-rgb: 123, 102, 147;
-  --color-purple: hsla(268, 18%, 49%, 1);
+  --color-cyan-rgb: 52, 115, 126;
+  --color-cyan: hsla(189, 41%, 35%, 1);
+  --color-blue-rgb: 52, 115, 126;
+  --color-blue: hsla(189, 41%, 35%, 1);
+  --color-purple-rgb: 120, 99, 144;
+  --color-purple: hsla(268, 19%, 48%, 1);
   --color-pink-rgb: 165, 85, 83;
   --color-pink: hsla(2, 33%, 49%, 1);
-  --nav-item-background-selected: hsla(189, 45%, 19%, 0.5);
-  --nav-item-background-selected-hover: hsla(189, 45%, 19%, 0.4);
-  --callout-rgb-general: rgb(130, 146, 142);
-  --callout-rgb-note: rgb(188, 127, 115);
-  --callout-rgb-summary: rgb(165, 92, 0);
-  --callout-rgb-abstract: rgb(55, 118, 129);
+  --nav-item-background-selected: hsla(189, 46%, 18%, 0.5);
+  --nav-item-background-selected-hover: hsla(189, 46%, 18%, 0.4);
+  --callout-rgb-general: rgb(130, 144, 139);
+  --callout-rgb-note: rgb(189, 127, 113);
+  --callout-rgb-summary: rgb(161, 89, 0);
+  --callout-rgb-abstract: rgb(52, 115, 126);
   --callout-rgb-tldr: rgb(165, 85, 83);
-  --callout-rgb-info: rgb(55, 118, 129);
-  --callout-rgb-todo: rgb(55, 118, 129);
-  --callout-rgb-tip: rgb(55, 118, 129);
-  --callout-rgb-hint: rgb(55, 118, 129);
-  --callout-rgb-important: rgb(164, 84, 107);
+  --callout-rgb-info: rgb(52, 115, 126);
+  --callout-rgb-todo: rgb(52, 115, 126);
+  --callout-rgb-tip: rgb(52, 115, 126);
+  --callout-rgb-hint: rgb(52, 115, 126);
+  --callout-rgb-important: rgb(160, 81, 105);
   --callout-rgb-success: rgb(40, 105, 131);
   --callout-rgb-check: rgb(40, 105, 131);
   --callout-rgb-done: rgb(40, 105, 131);
-  --callout-rgb-question: rgb(55, 118, 129);
+  --callout-rgb-question: rgb(52, 115, 126);
   --callout-rgb-help: rgb(165, 85, 83);
-  --callout-rgb-faq: rgb(55, 118, 129);
-  --callout-rgb-warning: rgb(165, 92, 0);
-  --callout-rgb-caution: rgb(165, 92, 0);
-  --callout-rgb-attention: rgb(165, 92, 0);
-  --callout-rgb-fail: rgb(164, 84, 107);
-  --callout-rgb-missing: rgb(164, 84, 107);
-  --callout-rgb-danger: rgb(164, 84, 107);
-  --callout-rgb-error: rgb(164, 84, 107);
-  --callout-rgb-bug: rgb(123, 102, 147);
-  --callout-rgb-example: rgb(187, 127, 129);
-  --callout-rgb-quote: rgb(123, 139, 144);
-  --callout-rgb-cite: rgb(187, 132, 85);
-  --inprogress-chbx-color: hsla(34, 100%, 32%, 1);
-  --resched-chbx-color: hsla(189, 40%, 36%, 1);
-  --sched-chbx-color: hsla(25, 30%, 62%, 1);
+  --callout-rgb-faq: rgb(52, 115, 126);
+  --callout-rgb-warning: rgb(161, 89, 0);
+  --callout-rgb-caution: rgb(161, 89, 0);
+  --callout-rgb-attention: rgb(161, 89, 0);
+  --callout-rgb-fail: rgb(160, 81, 105);
+  --callout-rgb-missing: rgb(160, 81, 105);
+  --callout-rgb-danger: rgb(160, 81, 105);
+  --callout-rgb-error: rgb(160, 81, 105);
+  --callout-rgb-bug: rgb(120, 99, 144);
+  --callout-rgb-example: rgb(186, 125, 126);
+  --callout-rgb-quote: rgb(124, 139, 142);
+  --callout-rgb-cite: rgb(186, 129, 82);
+  --inprogress-chbx-color: hsla(33, 100%, 32%, 1);
+  --resched-chbx-color: hsla(189, 41%, 35%, 1);
+  --sched-chbx-color: hsla(25, 33%, 62%, 1);
   --important-chbx-color: hsla(2, 33%, 49%, 1);
-  --cancelled-chbx-color: hsla(25, 30%, 62%, 1);
-  --question-chbx-color: hsla(268, 18%, 49%, 1);
-  --star-chbx-color: hsla(34, 100%, 32%, 1);
-  --note-chbx-color: hsla(342, 32%, 49%, 1);
-  --location-chbx-color: hsla(342, 32%, 49%, 1);
-  --info-chbx-color: hsla(189, 40%, 36%, 1);
+  --cancelled-chbx-color: hsla(25, 33%, 62%, 1);
+  --question-chbx-color: hsla(268, 19%, 48%, 1);
+  --star-chbx-color: hsla(33, 100%, 32%, 1);
+  --note-chbx-color: hsla(342, 33%, 47%, 1);
+  --location-chbx-color: hsla(342, 33%, 47%, 1);
+  --info-chbx-color: hsla(189, 41%, 35%, 1);
   --amount-chbx-color: hsla(197, 53%, 34%, 1);
-  --quote-chbx-color: hsla(189, 40%, 36%, 1);
+  --quote-chbx-color: hsla(189, 41%, 35%, 1);
   --idea-chbx-color: hsla(2, 33%, 49%, 1);
   --pro-chbx-color: hsla(197, 53%, 34%, 1);
-  --con-chbx-color: hsla(342, 32%, 49%, 1);
+  --con-chbx-color: hsla(342, 33%, 47%, 1);
   --bookmark-chbx-color: hsla(2, 33%, 49%, 1);
   --fire-chbx-color: hsla(2, 33%, 49%, 1);
-  --clock-chbx-color: hsla(189, 40%, 36%, 1);
-  --down-chbx-color: hsla(342, 32%, 49%, 1);
+  --clock-chbx-color: hsla(189, 41%, 35%, 1);
+  --down-chbx-color: hsla(342, 33%, 47%, 1);
   --up-chbx-color: hsla(197, 53%, 34%, 1);
-  --key-chbx-color: hsla(34, 100%, 32%, 1);
-  --law-chbx-color: hsla(268, 18%, 49%, 1);
-  --language-chbx-color: hsla(189, 40%, 36%, 1);
-  --telephone-chbx-color: hsla(189, 40%, 36%, 1);
-  --win-chbx-color: hsla(34, 100%, 32%, 1);
-  --inprogress-chbx-color-hover: hsla(29, 51%, 47%, 1);
+  --key-chbx-color: hsla(33, 100%, 32%, 1);
+  --law-chbx-color: hsla(268, 19%, 48%, 1);
+  --language-chbx-color: hsla(189, 41%, 35%, 1);
+  --telephone-chbx-color: hsla(189, 41%, 35%, 1);
+  --win-chbx-color: hsla(33, 100%, 32%, 1);
+  --inprogress-chbx-color-hover: hsla(28, 51%, 46%, 1);
   --background-modifier-error: hsla(343, 35%, 55%, 1);
   --background-modifier-error-hover: hsla(343, 41%, 61%, 1);
   --accent-h: 268;
   --accent-s: 21%;
-  --accent-l: 54%;
+  --accent-l: 53%;
 }
 
 /* Rosé Pine, dark */
-body.theme-dark.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.dark-palette-rosepine {
-  --color-d-gray-10: hsla(23, 51%, 92%, 1);
-  --color-d-gray-20: hsla(25, 36%, 84%, 1);
-  --color-d-gray-30: hsla(24, 28%, 76%, 1);
-  --color-d-gray-40: hsla(23, 22%, 61%, 1);
-  --color-d-gray-50: hsla(22, 20%, 49%, 1);
-  --color-d-gray-60: hsla(22, 23%, 35%, 1);
-  --color-d-gray-70: hsla(22, 25%, 26%, 1);
-  --color-d-gray-80: hsla(22, 24%, 19%, 1);
-  --color-d-gray-90: hsla(22, 24%, 18%, 1);
-  --color-d-gray-100: hsla(22, 23%, 16%, 1);
-  --color-d-gray-110: hsla(22, 24%, 15%, 1);
-  --color-d-gray-120: hsla(23, 25%, 14%, 1);
-  --color-d-gray-130: hsla(23, 28%, 11%, 1);
-  --color-d-gray-140: hsla(24, 31%, 10%, 1);
-  --color-d-alpha-gray: hsla(22, 20%, 49%, 0.2);
+  --color-d-gray-10: hsla(245, 52%, 96%, 1);
+  --color-d-gray-20: hsla(245, 50%, 91%, 1);
+  --color-d-gray-30: hsla(246, 26%, 81%, 1);
+  --color-d-gray-40: hsla(248, 15%, 61%, 1);
+  --color-d-gray-50: hsla(249, 12%, 47%, 1);
+  --color-d-gray-60: hsla(248, 13%, 36%, 1);
+  --color-d-gray-70: hsla(249, 15%, 28%, 1);
+  --color-d-gray-80: hsla(248, 25%, 18%, 1);
+  --color-d-gray-90: hsla(247, 23%, 15%, 1);
+  --color-d-gray-100: hsla(249, 22%, 12%, 1);
+  --color-d-gray-110: hsla(250, 22%, 11%, 1);
+  --color-d-gray-120: hsla(251, 22%, 10%, 1);
+  --color-d-gray-130: hsla(252, 22%, 9%, 1);
+  --color-d-gray-140: hsla(253, 23%, 8%, 1);
+  --color-d-alpha-gray: hsla(249, 12%, 47%, 0.2);
   --color-d-red-10: hsla(344, 96%, 74%, 1);
   --color-d-red-20: hsla(343, 76%, 68%, 1);
   --color-d-red-30: hsla(343, 64%, 63%, 1);
@@ -3432,11 +3432,11 @@ body.theme-dark.dark-palette-rosepine {
   --color-d-yellow-30: hsla(35, 73%, 66%, 1);
   --color-d-yellow-40: hsla(35, 55%, 56%, 1);
   --color-d-alpha-yellow: hsla(35, 88%, 72%, 0.2);
-  --color-d-green-10: hsla(198, 51%, 63%, 1);
-  --color-d-green-20: hsla(198, 39%, 52%, 1);
-  --color-d-green-30: hsla(197, 48%, 39%, 1);
-  --color-d-green-40: hsla(197, 57%, 33%, 1);
-  --color-d-alpha-green: hsla(198, 39%, 52%, 0.2);
+  --color-d-green-10: hsla(198, 43%, 57%, 1);
+  --color-d-green-20: hsla(198, 40%, 46%, 1);
+  --color-d-green-30: hsla(197, 58%, 32%, 1);
+  --color-d-green-40: hsla(196, 75%, 26%, 1);
+  --color-d-alpha-green: hsla(198, 40%, 46%, 0.2);
   --color-d-blue-10: hsla(189, 55%, 78%, 1);
   --color-d-blue-20: hsla(189, 43%, 73%, 1);
   --color-d-blue-30: hsla(189, 31%, 63%, 1);
@@ -3453,16 +3453,16 @@ body.theme-dark.dark-palette-rosepine {
   --alternating-color-2-hover-active: hsla(2, 30%, 69%, 1);
   --alternating-color-3: hsla(189, 36%, 68%, 1);
   --alternating-color-3-hover-active: hsla(189, 29%, 60%, 1);
-  --color-gray-rgb: 150, 118, 99;
-  --color-gray: hsla(22, 20%, 49%, 1);
+  --color-gray-rgb: 110, 106, 134;
+  --color-gray: hsla(249, 12%, 47%, 1);
   --color-red-rgb: 235, 111, 146;
   --color-red: hsla(343, 76%, 68%, 1);
   --color-orange-rgb: 235, 188, 186;
   --color-orange: hsla(2, 55%, 83%, 1);
   --color-yellow-rgb: 246, 193, 119;
   --color-yellow: hsla(35, 88%, 72%, 1);
-  --color-green-rgb: 86, 152, 180;
-  --color-green: hsla(198, 39%, 52%, 1);
+  --color-green-rgb: 71, 137, 165;
+  --color-green: hsla(198, 40%, 46%, 1);
   --color-cyan-rgb: 156, 207, 216;
   --color-cyan: hsla(189, 43%, 73%, 1);
   --color-blue-rgb: 156, 207, 216;
@@ -3473,8 +3473,8 @@ body.theme-dark.dark-palette-rosepine {
   --color-pink: hsla(2, 55%, 83%, 1);
   --nav-item-background-selected: hsla(189, 17%, 40%, 0.5);
   --nav-item-background-selected-hover: hsla(189, 17%, 40%, 0.4);
-  --callout-rgb-general: rgb(157, 167, 163);
-  --callout-rgb-note: rgb(196, 156, 146);
+  --callout-rgb-general: rgb(136, 160, 178);
+  --callout-rgb-note: rgb(177, 150, 163);
   --callout-rgb-summary: rgb(246, 193, 119);
   --callout-rgb-abstract: rgb(156, 207, 216);
   --callout-rgb-tldr: rgb(235, 188, 186);
@@ -3483,9 +3483,9 @@ body.theme-dark.dark-palette-rosepine {
   --callout-rgb-tip: rgb(156, 207, 216);
   --callout-rgb-hint: rgb(156, 207, 216);
   --callout-rgb-important: rgb(235, 111, 146);
-  --callout-rgb-success: rgb(86, 152, 180);
-  --callout-rgb-check: rgb(86, 152, 180);
-  --callout-rgb-done: rgb(86, 152, 180);
+  --callout-rgb-success: rgb(71, 137, 165);
+  --callout-rgb-check: rgb(71, 137, 165);
+  --callout-rgb-done: rgb(71, 137, 165);
   --callout-rgb-question: rgb(156, 207, 216);
   --callout-rgb-help: rgb(235, 188, 186);
   --callout-rgb-faq: rgb(156, 207, 216);
@@ -3497,40 +3497,40 @@ body.theme-dark.dark-palette-rosepine {
   --callout-rgb-danger: rgb(235, 111, 146);
   --callout-rgb-error: rgb(235, 111, 146);
   --callout-rgb-bug: rgb(196, 167, 231);
-  --callout-rgb-example: rgb(197, 116, 125);
-  --callout-rgb-quote: rgb(121, 138, 145);
-  --callout-rgb-cite: rgb(201, 158, 111);
+  --callout-rgb-example: rgb(180, 112, 141);
+  --callout-rgb-quote: rgb(93, 123, 151);
+  --callout-rgb-cite: rgb(182, 154, 132);
   --inprogress-chbx-color: hsla(35, 88%, 72%, 1);
   --resched-chbx-color: hsla(189, 43%, 73%, 1);
-  --sched-chbx-color: hsla(22, 20%, 49%, 1);
+  --sched-chbx-color: hsla(249, 12%, 47%, 1);
   --important-chbx-color: hsla(2, 55%, 83%, 1);
-  --cancelled-chbx-color: hsla(22, 20%, 49%, 1);
+  --cancelled-chbx-color: hsla(249, 12%, 47%, 1);
   --question-chbx-color: hsla(267, 57%, 78%, 1);
   --star-chbx-color: hsla(35, 88%, 72%, 1);
   --note-chbx-color: hsla(343, 76%, 68%, 1);
   --location-chbx-color: hsla(343, 76%, 68%, 1);
   --info-chbx-color: hsla(189, 43%, 73%, 1);
-  --amount-chbx-color: hsla(198, 39%, 52%, 1);
+  --amount-chbx-color: hsla(198, 40%, 46%, 1);
   --quote-chbx-color: hsla(189, 43%, 73%, 1);
   --idea-chbx-color: hsla(2, 55%, 83%, 1);
-  --pro-chbx-color: hsla(198, 39%, 52%, 1);
+  --pro-chbx-color: hsla(198, 40%, 46%, 1);
   --con-chbx-color: hsla(343, 76%, 68%, 1);
   --bookmark-chbx-color: hsla(2, 55%, 83%, 1);
   --fire-chbx-color: hsla(2, 55%, 83%, 1);
   --clock-chbx-color: hsla(189, 43%, 73%, 1);
   --down-chbx-color: hsla(343, 76%, 68%, 1);
-  --up-chbx-color: hsla(198, 39%, 52%, 1);
+  --up-chbx-color: hsla(198, 40%, 46%, 1);
   --key-chbx-color: hsla(35, 88%, 72%, 1);
   --law-chbx-color: hsla(267, 57%, 78%, 1);
   --language-chbx-color: hsla(189, 43%, 73%, 1);
   --telephone-chbx-color: hsla(189, 43%, 73%, 1);
   --win-chbx-color: hsla(35, 88%, 72%, 1);
   --inprogress-chbx-color-hover: hsla(35, 88%, 76%, 1);
-  --background-modifier-error: hsla(342, 52%, 55%, 1);
-  --background-modifier-error-hover: hsla(342, 62%, 61%, 1);
+  --background-modifier-error: hsla(342, 56%, 57%, 1);
+  --background-modifier-error-hover: hsla(343, 67%, 64%, 1);
   --accent-h: 267;
   --accent-s: 57%;
-  --accent-l: 56%;
+  --accent-l: 57%;
 }
 
 /* Flexoki, light */
@@ -3667,7 +3667,7 @@ body.theme-light.palette-flexoki {
 }
 
 /* Flexoki, dark */
-body.theme-dark.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.dark-palette-flexoki {
   --color-d-gray-10: hsla(51, 21%, 88%, 1);
   --color-d-gray-20: hsla(55, 10%, 79%, 1);
@@ -3934,7 +3934,7 @@ body.theme-light.palette-ios {
 }
 
 /* iOS, dark */
-body.theme-dark.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.dark-palette-ios {
   --color-d-gray-10: hsla(55, 100%, 100%, 1);
   --color-d-gray-20: hsla(240, 11%, 91%, 1);
@@ -4067,35 +4067,569 @@ body.theme-dark.dark-palette-ios {
   --accent-l: 48%;
 }
 
+/* Keep, light */
+body.theme-light.palette-keep {
+  --color-l-gray-10: hsla(55, 100%, 100%, 1);
+  --color-l-gray-20: hsla(55, 100%, 100%, 1);
+  --color-l-gray-30: hsla(45, 100%, 97%, 1);
+  --color-l-gray-40: hsla(46, 94%, 94%, 1);
+  --color-l-gray-50: hsla(46, 71%, 92%, 1);
+  --color-l-gray-60: hsla(46, 43%, 87%, 1);
+  --color-l-gray-70: hsla(45, 18%, 74%, 1);
+  --color-l-gray-80: hsla(45, 7%, 58%, 1);
+  --color-l-gray-90: hsla(70, 1%, 48%, 1);
+  --color-l-gray-100: hsla(213, 5%, 39%, 1);
+  --color-l-gray-110: hsla(215, 5%, 34%, 1);
+  --color-l-gray-120: hsla(219, 5%, 23%, 1);
+  --color-l-gray-130: hsla(225, 6%, 13%, 1);
+  --color-l-gray-140: hsla(225, 10%, 8%, 1);
+  --color-l-alpha-gray: hsla(45, 18%, 74%, 0.15);
+  --color-l-red-10: hsla(6, 100%, 66%, 1);
+  --color-l-red-20: hsla(5, 87%, 59%, 1);
+  --color-l-red-30: hsla(4, 72%, 51%, 1);
+  --color-l-red-40: hsla(0, 100%, 36%, 1);
+  --color-l-alpha-red: hsla(4, 72%, 51%, 0.2);
+  --color-l-orange-10: hsla(28, 98%, 48%, 1);
+  --color-l-orange-20: hsla(27, 100%, 45%, 1);
+  --color-l-orange-30: hsla(23, 100%, 39%, 1);
+  --color-l-orange-40: hsla(14, 100%, 32%, 1);
+  --color-l-alpha-orange: hsla(23, 100%, 39%, 0.2);
+  --color-l-yellow-10: hsla(42, 100%, 39%, 1);
+  --color-l-yellow-20: hsla(41, 100%, 37%, 1);
+  --color-l-yellow-30: hsla(38, 100%, 32%, 1);
+  --color-l-yellow-40: hsla(34, 100%, 26%, 1);
+  --color-l-alpha-yellow: hsla(38, 100%, 32%, 0.2);
+  --color-l-green-10: hsla(134, 46%, 52%, 1);
+  --color-l-green-20: hsla(137, 57%, 41%, 1);
+  --color-l-green-30: hsla(143, 100%, 27%, 1);
+  --color-l-green-40: hsla(134, 100%, 22%, 1);
+  --color-l-alpha-green: hsla(143, 100%, 27%, 0.2);
+  --color-l-blue-10: hsla(214, 100%, 69%, 1);
+  --color-l-blue-20: hsla(217, 100%, 65%, 1);
+  --color-l-blue-30: hsla(217, 73%, 53%, 1);
+  --color-l-blue-40: hsla(216, 100%, 35%, 1);
+  --color-l-alpha-blue: hsla(217, 73%, 53%, 0.2);
+  --color-l-purple-10: hsla(300, 100%, 83%, 1);
+  --color-l-purple-20: hsla(279, 100%, 73%, 1);
+  --color-l-purple-30: hsla(272, 89%, 61%, 1);
+  --color-l-purple-40: hsla(277, 100%, 38%, 1);
+  --color-l-alpha-purple: hsla(272, 89%, 61%, 0.2);
+  --alternating-color-1: hsla(38, 100%, 32%, 1);
+  --alternating-color-1-hover-active: hsla(34, 100%, 26%, 1);
+  --alternating-color-2: hsla(143, 100%, 27%, 1);
+  --alternating-color-2-hover-active: hsla(134, 100%, 22%, 1);
+  --alternating-color-3: hsla(217, 73%, 53%, 1);
+  --alternating-color-3-hover-active: hsla(216, 100%, 35%, 1);
+  --color-gray-rgb: 155, 151, 139;
+  --color-gray: hsla(45, 7%, 58%, 1);
+  --color-red-rgb: 219, 51, 40;
+  --color-red: hsla(4, 72%, 51%, 1);
+  --color-orange-rgb: 201, 78, 0;
+  --color-orange: hsla(23, 100%, 39%, 1);
+  --color-yellow-rgb: 162, 103, 0;
+  --color-yellow: hsla(38, 100%, 32%, 1);
+  --color-green-rgb: 0, 137, 53;
+  --color-green: hsla(143, 100%, 27%, 1);
+  --color-cyan-rgb: 0, 130, 147;
+  --color-cyan: hsla(187, 100%, 29%, 1);
+  --color-blue-rgb: 48, 114, 223;
+  --color-blue: hsla(217, 73%, 53%, 1);
+  --color-purple-rgb: 161, 66, 244;
+  --color-purple: hsla(272, 89%, 61%, 1);
+  --color-pink-rgb: 223, 25, 142;
+  --color-pink: hsla(325, 80%, 49%, 1);
+  --nav-item-background-selected: hsla(217, 70%, 29%, 0.5);
+  --nav-item-background-selected-hover: hsla(217, 70%, 29%, 0.4);
+  --callout-rgb-general: rgb(115, 160, 161);
+  --callout-rgb-note: rgb(206, 134, 97);
+  --callout-rgb-summary: rgb(162, 103, 0);
+  --callout-rgb-abstract: rgb(48, 114, 223);
+  --callout-rgb-tldr: rgb(223, 25, 142);
+  --callout-rgb-info: rgb(48, 114, 223);
+  --callout-rgb-todo: rgb(48, 114, 223);
+  --callout-rgb-tip: rgb(0, 130, 147);
+  --callout-rgb-hint: rgb(0, 130, 147);
+  --callout-rgb-important: rgb(219, 51, 40);
+  --callout-rgb-success: rgb(0, 137, 53);
+  --callout-rgb-check: rgb(0, 137, 53);
+  --callout-rgb-done: rgb(0, 137, 53);
+  --callout-rgb-question: rgb(48, 114, 223);
+  --callout-rgb-help: rgb(201, 78, 0);
+  --callout-rgb-faq: rgb(48, 114, 223);
+  --callout-rgb-warning: rgb(201, 78, 0);
+  --callout-rgb-caution: rgb(201, 78, 0);
+  --callout-rgb-attention: rgb(201, 78, 0);
+  --callout-rgb-fail: rgb(219, 51, 40);
+  --callout-rgb-missing: rgb(219, 51, 40);
+  --callout-rgb-danger: rgb(219, 51, 40);
+  --callout-rgb-error: rgb(219, 51, 40);
+  --callout-rgb-bug: rgb(161, 66, 244);
+  --callout-rgb-example: rgb(218, 127, 105);
+  --callout-rgb-quote: rgb(115, 164, 110);
+  --callout-rgb-cite: rgb(181, 145, 97);
+  --inprogress-chbx-color: hsla(38, 100%, 32%, 1);
+  --resched-chbx-color: hsla(187, 100%, 29%, 1);
+  --sched-chbx-color: hsla(45, 7%, 58%, 1);
+  --important-chbx-color: hsla(23, 100%, 39%, 1);
+  --cancelled-chbx-color: hsla(45, 7%, 58%, 1);
+  --question-chbx-color: hsla(272, 89%, 61%, 1);
+  --star-chbx-color: hsla(38, 100%, 32%, 1);
+  --note-chbx-color: hsla(4, 72%, 51%, 1);
+  --location-chbx-color: hsla(4, 72%, 51%, 1);
+  --info-chbx-color: hsla(187, 100%, 29%, 1);
+  --amount-chbx-color: hsla(143, 100%, 27%, 1);
+  --quote-chbx-color: hsla(217, 73%, 53%, 1);
+  --idea-chbx-color: hsla(23, 100%, 39%, 1);
+  --pro-chbx-color: hsla(143, 100%, 27%, 1);
+  --con-chbx-color: hsla(4, 72%, 51%, 1);
+  --bookmark-chbx-color: hsla(23, 100%, 39%, 1);
+  --fire-chbx-color: hsla(23, 100%, 39%, 1);
+  --clock-chbx-color: hsla(217, 73%, 53%, 1);
+  --down-chbx-color: hsla(4, 72%, 51%, 1);
+  --up-chbx-color: hsla(143, 100%, 27%, 1);
+  --key-chbx-color: hsla(38, 100%, 32%, 1);
+  --law-chbx-color: hsla(272, 89%, 61%, 1);
+  --language-chbx-color: hsla(217, 73%, 53%, 1);
+  --telephone-chbx-color: hsla(187, 100%, 29%, 1);
+  --win-chbx-color: hsla(38, 100%, 32%, 1);
+  --inprogress-chbx-color-hover: hsla(34, 49%, 46%, 1);
+  --background-modifier-error: hsla(5, 81%, 56%, 1);
+  --background-modifier-error-hover: hsla(5, 97%, 63%, 1);
+  --accent-h: 41;
+  --accent-s: 100%;
+  --accent-l: 33%;
+}
+
+/* Keep, dark */
+body.theme-dark.palette-keep:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-keep {
+  --color-d-gray-10: hsla(49, 72%, 94%, 1);
+  --color-d-gray-20: hsla(47, 34%, 86%, 1);
+  --color-d-gray-30: hsla(45, 28%, 77%, 1);
+  --color-d-gray-40: hsla(44, 23%, 58%, 1);
+  --color-d-gray-50: hsla(43, 29%, 43%, 1);
+  --color-d-gray-60: hsla(43, 37%, 30%, 1);
+  --color-d-gray-70: hsla(43, 43%, 22%, 1);
+  --color-d-gray-80: hsla(43, 48%, 16%, 1);
+  --color-d-gray-90: hsla(43, 49%, 14%, 1);
+  --color-d-gray-100: hsla(44, 77%, 8%, 1);
+  --color-d-gray-110: hsla(44, 78%, 8%, 1);
+  --color-d-gray-120: hsla(44, 79%, 7%, 1);
+  --color-d-gray-130: hsla(43, 82%, 6%, 1);
+  --color-d-gray-140: hsla(43, 84%, 5%, 1);
+  --color-d-alpha-gray: hsla(43, 29%, 43%, 0.2);
+  --color-d-red-10: hsla(5, 100%, 78%, 1);
+  --color-d-red-20: hsla(5, 81%, 73%, 1);
+  --color-d-red-30: hsla(5, 67%, 68%, 1);
+  --color-d-red-40: hsla(4, 52%, 60%, 1);
+  --color-d-alpha-red: hsla(5, 81%, 73%, 0.2);
+  --color-d-orange-10: hsla(29, 100%, 75%, 1);
+  --color-d-orange-20: hsla(26, 96%, 71%, 1);
+  --color-d-orange-30: hsla(26, 80%, 66%, 1);
+  --color-d-orange-40: hsla(27, 62%, 57%, 1);
+  --color-d-alpha-orange: hsla(26, 96%, 71%, 0.2);
+  --color-d-yellow-10: hsla(45, 100%, 58%, 1);
+  --color-d-yellow-20: hsla(45, 97%, 50%, 1);
+  --color-d-yellow-30: hsla(44, 100%, 46%, 1);
+  --color-d-yellow-40: hsla(42, 100%, 41%, 1);
+  --color-d-alpha-yellow: hsla(45, 97%, 50%, 0.2);
+  --color-d-green-10: hsla(136, 60%, 76%, 1);
+  --color-d-green-20: hsla(137, 40%, 65%, 1);
+  --color-d-green-30: hsla(138, 28%, 51%, 1);
+  --color-d-green-40: hsla(138, 31%, 45%, 1);
+  --color-d-alpha-green: hsla(137, 40%, 65%, 0.2);
+  --color-d-blue-10: hsla(215, 100%, 80%, 1);
+  --color-d-blue-20: hsla(217, 89%, 76%, 1);
+  --color-d-blue-30: hsla(217, 62%, 66%, 1);
+  --color-d-blue-40: hsla(217, 43%, 53%, 1);
+  --color-d-alpha-blue: hsla(217, 89%, 76%, 0.2);
+  --color-d-purple-10: hsla(285, 100%, 84%, 1);
+  --color-d-purple-20: hsla(272, 90%, 76%, 1);
+  --color-d-purple-30: hsla(272, 67%, 68%, 1);
+  --color-d-purple-40: hsla(272, 61%, 65%, 1);
+  --color-d-alpha-purple: hsla(272, 90%, 76%, 0.2);
+  --alternating-color-1: hsla(44, 100%, 46%, 1);
+  --alternating-color-1-hover-active: hsla(42, 100%, 41%, 1);
+  --alternating-color-2: hsla(138, 28%, 51%, 1);
+  --alternating-color-2-hover-active: hsla(138, 31%, 45%, 1);
+  --alternating-color-3: hsla(217, 62%, 66%, 1);
+  --alternating-color-3-hover-active: hsla(217, 43%, 53%, 1);
+  --color-gray-rgb: 142, 124, 78;
+  --color-gray: hsla(43, 29%, 43%, 1);
+  --color-red-rgb: 242, 139, 130;
+  --color-red: hsla(5, 81%, 73%, 1);
+  --color-orange-rgb: 252, 173, 112;
+  --color-orange: hsla(26, 96%, 71%, 1);
+  --color-yellow-rgb: 251, 188, 4;
+  --color-yellow: hsla(45, 97%, 50%, 1);
+  --color-green-rgb: 129, 201, 149;
+  --color-green: hsla(137, 40%, 65%, 1);
+  --color-cyan-rgb: 120, 217, 236;
+  --color-cyan: hsla(190, 75%, 70%, 1);
+  --color-blue-rgb: 138, 180, 248;
+  --color-blue: hsla(217, 89%, 76%, 1);
+  --color-purple-rgb: 197, 138, 249;
+  --color-purple: hsla(272, 90%, 76%, 1);
+  --color-pink-rgb: 255, 139, 203;
+  --color-pink: hsla(327, 100%, 77%, 1);
+  --nav-item-background-selected: hsla(217, 30%, 42%, 0.5);
+  --nav-item-background-selected-hover: hsla(217, 30%, 42%, 0.4);
+  --callout-rgb-general: rgb(137, 175, 165);
+  --callout-rgb-note: rgb(202, 151, 96);
+  --callout-rgb-summary: rgb(251, 188, 4);
+  --callout-rgb-abstract: rgb(138, 180, 248);
+  --callout-rgb-tldr: rgb(255, 139, 203);
+  --callout-rgb-info: rgb(138, 180, 248);
+  --callout-rgb-todo: rgb(138, 180, 248);
+  --callout-rgb-tip: rgb(120, 217, 236);
+  --callout-rgb-hint: rgb(120, 217, 236);
+  --callout-rgb-important: rgb(242, 139, 130);
+  --callout-rgb-success: rgb(129, 201, 149);
+  --callout-rgb-check: rgb(129, 201, 149);
+  --callout-rgb-done: rgb(129, 201, 149);
+  --callout-rgb-question: rgb(138, 180, 248);
+  --callout-rgb-help: rgb(252, 173, 112);
+  --callout-rgb-faq: rgb(138, 180, 248);
+  --callout-rgb-warning: rgb(252, 173, 112);
+  --callout-rgb-caution: rgb(252, 173, 112);
+  --callout-rgb-attention: rgb(252, 173, 112);
+  --callout-rgb-fail: rgb(242, 139, 130);
+  --callout-rgb-missing: rgb(242, 139, 130);
+  --callout-rgb-danger: rgb(242, 139, 130);
+  --callout-rgb-error: rgb(242, 139, 130);
+  --callout-rgb-bug: rgb(197, 138, 249);
+  --callout-rgb-example: rgb(197, 133, 106);
+  --callout-rgb-quote: rgb(139, 166, 117);
+  --callout-rgb-cite: rgb(201, 159, 61);
+  --inprogress-chbx-color: hsla(45, 97%, 50%, 1);
+  --resched-chbx-color: hsla(190, 75%, 70%, 1);
+  --sched-chbx-color: hsla(43, 29%, 43%, 1);
+  --important-chbx-color: hsla(26, 96%, 71%, 1);
+  --cancelled-chbx-color: hsla(43, 29%, 43%, 1);
+  --question-chbx-color: hsla(272, 90%, 76%, 1);
+  --star-chbx-color: hsla(45, 97%, 50%, 1);
+  --note-chbx-color: hsla(5, 81%, 73%, 1);
+  --location-chbx-color: hsla(5, 81%, 73%, 1);
+  --info-chbx-color: hsla(190, 75%, 70%, 1);
+  --amount-chbx-color: hsla(137, 40%, 65%, 1);
+  --quote-chbx-color: hsla(217, 89%, 76%, 1);
+  --idea-chbx-color: hsla(26, 96%, 71%, 1);
+  --pro-chbx-color: hsla(137, 40%, 65%, 1);
+  --con-chbx-color: hsla(5, 81%, 73%, 1);
+  --bookmark-chbx-color: hsla(26, 96%, 71%, 1);
+  --fire-chbx-color: hsla(26, 96%, 71%, 1);
+  --clock-chbx-color: hsla(217, 89%, 76%, 1);
+  --down-chbx-color: hsla(5, 81%, 73%, 1);
+  --up-chbx-color: hsla(137, 40%, 65%, 1);
+  --key-chbx-color: hsla(45, 97%, 50%, 1);
+  --law-chbx-color: hsla(272, 90%, 76%, 1);
+  --language-chbx-color: hsla(217, 89%, 76%, 1);
+  --telephone-chbx-color: hsla(190, 75%, 70%, 1);
+  --win-chbx-color: hsla(45, 97%, 50%, 1);
+  --inprogress-chbx-color-hover: hsla(41, 97%, 65%, 1);
+  --background-modifier-error: hsla(4, 49%, 58%, 1);
+  --background-modifier-error-hover: hsla(5, 59%, 64%, 1);
+  --accent-h: 41;
+  --accent-s: 100%;
+  --accent-l: 32%;
+}
+
+/* Bear, light */
+body.theme-light.palette-bear {
+  --color-l-gray-10: hsla(55, 100%, 100%, 1);
+  --color-l-gray-20: hsla(55, 100%, 100%, 1);
+  --color-l-gray-30: hsla(44, 0%, 97%, 1);
+  --color-l-gray-40: hsla(210, 20%, 96%, 1);
+  --color-l-gray-50: hsla(210, 4%, 90%, 1);
+  --color-l-gray-60: hsla(44, 0%, 85%, 1);
+  --color-l-gray-70: hsla(44, 0%, 73%, 1);
+  --color-l-gray-80: hsla(44, 0%, 63%, 1);
+  --color-l-gray-90: hsla(44, 0%, 53%, 1);
+  --color-l-gray-100: hsla(44, 0%, 43%, 1);
+  --color-l-gray-110: hsla(44, 0%, 40%, 1);
+  --color-l-gray-120: hsla(44, 0%, 33%, 1);
+  --color-l-gray-130: hsla(44, 0%, 27%, 1);
+  --color-l-gray-140: hsla(240, 2%, 17%, 1);
+  --color-l-alpha-gray: hsla(44, 0%, 73%, 0.15);
+  --color-l-red-10: hsla(0, 99%, 71%, 1);
+  --color-l-red-20: hsla(359, 76%, 62%, 1);
+  --color-l-red-30: hsla(358, 62%, 54%, 1);
+  --color-l-red-40: hsla(354, 74%, 40%, 1);
+  --color-l-alpha-red: hsla(358, 62%, 54%, 0.2);
+  --color-l-orange-10: hsla(26, 75%, 55%, 1);
+  --color-l-orange-20: hsla(26, 69%, 49%, 1);
+  --color-l-orange-30: hsla(29, 100%, 37%, 1);
+  --color-l-orange-40: hsla(23, 100%, 29%, 1);
+  --color-l-alpha-orange: hsla(29, 100%, 37%, 0.2);
+  --color-l-yellow-10: hsla(53, 71%, 39%, 1);
+  --color-l-yellow-20: hsla(54, 85%, 34%, 1);
+  --color-l-yellow-30: hsla(53, 100%, 26%, 1);
+  --color-l-yellow-40: hsla(51, 100%, 21%, 1);
+  --color-l-alpha-yellow: hsla(53, 100%, 26%, 0.2);
+  --color-l-green-10: hsla(106, 55%, 48%, 1);
+  --color-l-green-20: hsla(102, 84%, 34%, 1);
+  --color-l-green-30: hsla(110, 100%, 27%, 1);
+  --color-l-green-40: hsla(120, 100%, 22%, 1);
+  --color-l-alpha-green: hsla(110, 100%, 27%, 0.2);
+  --color-l-blue-10: hsla(210, 80%, 66%, 1);
+  --color-l-blue-20: hsla(209, 66%, 59%, 1);
+  --color-l-blue-30: hsla(209, 58%, 46%, 1);
+  --color-l-blue-40: hsla(206, 100%, 28%, 1);
+  --color-l-alpha-blue: hsla(209, 58%, 46%, 0.2);
+  --color-l-purple-10: hsla(278, 100%, 87%, 1);
+  --color-l-purple-20: hsla(267, 65%, 73%, 1);
+  --color-l-purple-30: hsla(268, 37%, 55%, 1);
+  --color-l-purple-40: hsla(269, 41%, 39%, 1);
+  --color-l-alpha-purple: hsla(268, 37%, 55%, 0.2);
+  --alternating-color-1: hsla(358, 62%, 54%, 1);
+  --alternating-color-1-hover-active: hsla(354, 74%, 40%, 1);
+  --alternating-color-2: hsla(53, 100%, 26%, 1);
+  --alternating-color-2-hover-active: hsla(51, 100%, 21%, 1);
+  --alternating-color-3: hsla(209, 58%, 46%, 1);
+  --alternating-color-3-hover-active: hsla(206, 100%, 28%, 1);
+  --color-gray-rgb: 161, 161, 161;
+  --color-gray: hsla(44, 0%, 63%, 1);
+  --color-red-rgb: 210, 66, 70;
+  --color-red: hsla(358, 62%, 54%, 1);
+  --color-orange-rgb: 187, 91, 0;
+  --color-orange: hsla(29, 100%, 37%, 1);
+  --color-yellow-rgb: 135, 119, 0;
+  --color-yellow: hsla(53, 100%, 26%, 1);
+  --color-green-rgb: 23, 136, 0;
+  --color-green: hsla(110, 100%, 27%, 1);
+  --color-cyan-rgb: 0, 130, 130;
+  --color-cyan: hsla(180, 100%, 25%, 1);
+  --color-blue-rgb: 49, 121, 186;
+  --color-blue: hsla(209, 58%, 46%, 1);
+  --color-purple-rgb: 138, 99, 184;
+  --color-purple: hsla(268, 37%, 55%, 1);
+  --color-pink-rgb: 194, 76, 132;
+  --color-pink: hsla(331, 49%, 53%, 1);
+  --nav-item-background-selected: hsla(209, 64%, 25%, 0.5);
+  --nav-item-background-selected-hover: hsla(209, 64%, 25%, 0.4);
+  --callout-rgb-general: rgb(108, 155, 155);
+  --callout-rgb-note: rgb(190, 136, 103);
+  --callout-rgb-summary: rgb(135, 119, 0);
+  --callout-rgb-abstract: rgb(49, 121, 186);
+  --callout-rgb-tldr: rgb(194, 76, 132);
+  --callout-rgb-info: rgb(49, 121, 186);
+  --callout-rgb-todo: rgb(49, 121, 186);
+  --callout-rgb-tip: rgb(0, 130, 130);
+  --callout-rgb-hint: rgb(0, 130, 130);
+  --callout-rgb-important: rgb(210, 66, 70);
+  --callout-rgb-success: rgb(23, 136, 0);
+  --callout-rgb-check: rgb(23, 136, 0);
+  --callout-rgb-done: rgb(23, 136, 0);
+  --callout-rgb-question: rgb(49, 121, 186);
+  --callout-rgb-help: rgb(187, 91, 0);
+  --callout-rgb-faq: rgb(49, 121, 186);
+  --callout-rgb-warning: rgb(187, 91, 0);
+  --callout-rgb-caution: rgb(187, 91, 0);
+  --callout-rgb-attention: rgb(187, 91, 0);
+  --callout-rgb-fail: rgb(210, 66, 70);
+  --callout-rgb-missing: rgb(210, 66, 70);
+  --callout-rgb-danger: rgb(210, 66, 70);
+  --callout-rgb-error: rgb(210, 66, 70);
+  --callout-rgb-bug: rgb(138, 99, 184);
+  --callout-rgb-example: rgb(206, 127, 123);
+  --callout-rgb-quote: rgb(109, 160, 102);
+  --callout-rgb-cite: rgb(157, 149, 103);
+  --inprogress-chbx-color: hsla(53, 100%, 26%, 1);
+  --resched-chbx-color: hsla(180, 100%, 25%, 1);
+  --sched-chbx-color: hsla(44, 0%, 63%, 1);
+  --important-chbx-color: hsla(29, 100%, 37%, 1);
+  --cancelled-chbx-color: hsla(44, 0%, 63%, 1);
+  --question-chbx-color: hsla(268, 37%, 55%, 1);
+  --star-chbx-color: hsla(53, 100%, 26%, 1);
+  --note-chbx-color: hsla(358, 62%, 54%, 1);
+  --location-chbx-color: hsla(358, 62%, 54%, 1);
+  --info-chbx-color: hsla(180, 100%, 25%, 1);
+  --amount-chbx-color: hsla(110, 100%, 27%, 1);
+  --quote-chbx-color: hsla(209, 58%, 46%, 1);
+  --idea-chbx-color: hsla(29, 100%, 37%, 1);
+  --pro-chbx-color: hsla(110, 100%, 27%, 1);
+  --con-chbx-color: hsla(358, 62%, 54%, 1);
+  --bookmark-chbx-color: hsla(29, 100%, 37%, 1);
+  --fire-chbx-color: hsla(29, 100%, 37%, 1);
+  --clock-chbx-color: hsla(209, 58%, 46%, 1);
+  --down-chbx-color: hsla(358, 62%, 54%, 1);
+  --up-chbx-color: hsla(110, 100%, 27%, 1);
+  --key-chbx-color: hsla(53, 100%, 26%, 1);
+  --law-chbx-color: hsla(268, 37%, 55%, 1);
+  --language-chbx-color: hsla(209, 58%, 46%, 1);
+  --telephone-chbx-color: hsla(180, 100%, 25%, 1);
+  --win-chbx-color: hsla(53, 100%, 26%, 1);
+  --inprogress-chbx-color-hover: hsla(51, 43%, 42%, 1);
+  --background-modifier-error: hsla(359, 68%, 58%, 1);
+  --background-modifier-error-hover: hsla(360, 82%, 65%, 1);
+  --accent-h: 359;
+  --accent-s: 68%;
+  --accent-l: 58%;
+}
+
+/* Bear, dark */
+body.theme-dark.palette-bear:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.dark-palette-bear {
+  --color-d-gray-10: hsla(44, 0%, 96%, 1);
+  --color-d-gray-20: hsla(180, 2%, 88%, 1);
+  --color-d-gray-30: hsla(195, 1%, 80%, 1);
+  --color-d-gray-40: hsla(210, 1%, 64%, 1);
+  --color-d-gray-50: hsla(180, 0%, 48%, 1);
+  --color-d-gray-60: hsla(240, 1%, 33%, 1);
+  --color-d-gray-70: hsla(210, 1%, 27%, 1);
+  --color-d-gray-80: hsla(210, 3%, 24%, 1);
+  --color-d-gray-90: hsla(220, 3%, 21%, 1);
+  --color-d-gray-100: hsla(210, 3%, 12%, 1);
+  --color-d-gray-110: hsla(210, 3%, 15%, 1);
+  --color-d-gray-120: hsla(220, 3%, 18%, 1);
+  --color-d-gray-130: hsla(210, 3%, 15%, 1);
+  --color-d-gray-140: hsla(220, 6%, 10%, 1);
+  --color-d-alpha-gray: hsla(180, 0%, 48%, 0.2);
+  --color-d-red-10: hsla(360, 89%, 68%, 1);
+  --color-d-red-20: hsla(359, 73%, 61%, 1);
+  --color-d-red-30: hsla(358, 64%, 56%, 1);
+  --color-d-red-40: hsla(356, 61%, 47%, 1);
+  --color-d-alpha-red: hsla(359, 73%, 61%, 0.2);
+  --color-d-orange-10: hsla(26, 82%, 73%, 1);
+  --color-d-orange-20: hsla(26, 64%, 66%, 1);
+  --color-d-orange-30: hsla(26, 55%, 61%, 1);
+  --color-d-orange-40: hsla(26, 44%, 52%, 1);
+  --color-d-alpha-orange: hsla(26, 64%, 66%, 0.2);
+  --color-d-yellow-10: hsla(39, 54%, 73%, 1);
+  --color-d-yellow-20: hsla(39, 45%, 68%, 1);
+  --color-d-yellow-30: hsla(39, 38%, 63%, 1);
+  --color-d-yellow-40: hsla(39, 29%, 53%, 1);
+  --color-d-alpha-yellow: hsla(39, 45%, 68%, 0.2);
+  --color-d-green-10: hsla(126, 71%, 80%, 1);
+  --color-d-green-20: hsla(127, 45%, 68%, 1);
+  --color-d-green-30: hsla(127, 31%, 54%, 1);
+  --color-d-green-40: hsla(128, 29%, 49%, 1);
+  --color-d-alpha-green: hsla(127, 45%, 68%, 0.2);
+  --color-d-blue-10: hsla(205, 87%, 64%, 1);
+  --color-d-blue-20: hsla(205, 76%, 58%, 1);
+  --color-d-blue-30: hsla(204, 68%, 47%, 1);
+  --color-d-blue-40: hsla(202, 100%, 33%, 1);
+  --color-d-alpha-blue: hsla(205, 76%, 58%, 0.2);
+  --color-d-purple-10: hsla(265, 96%, 87%, 1);
+  --color-d-purple-20: hsla(265, 42%, 72%, 1);
+  --color-d-purple-30: hsla(265, 33%, 65%, 1);
+  --color-d-purple-40: hsla(265, 30%, 62%, 1);
+  --color-d-alpha-purple: hsla(265, 42%, 72%, 0.2);
+  --alternating-color-1: hsla(358, 64%, 56%, 1);
+  --alternating-color-1-hover-active: hsla(356, 61%, 47%, 1);
+  --alternating-color-2: hsla(39, 38%, 63%, 1);
+  --alternating-color-2-hover-active: hsla(39, 29%, 53%, 1);
+  --alternating-color-3: hsla(204, 68%, 47%, 1);
+  --alternating-color-3-hover-active: hsla(202, 100%, 33%, 1);
+  --color-gray-rgb: 123, 124, 124;
+  --color-gray: hsla(180, 0%, 48%, 1);
+  --color-red-rgb: 228, 83, 85;
+  --color-red: hsla(359, 73%, 61%, 1);
+  --color-orange-rgb: 224, 160, 112;
+  --color-orange: hsla(26, 64%, 66%, 1);
+  --color-yellow-rgb: 210, 184, 137;
+  --color-yellow: hsla(39, 45%, 68%, 1);
+  --color-green-rgb: 137, 210, 145;
+  --color-green: hsla(127, 45%, 68%, 1);
+  --color-cyan-rgb: 124, 196, 196;
+  --color-cyan: hsla(180, 38%, 63%, 1);
+  --color-blue-rgb: 68, 162, 229;
+  --color-blue: hsla(205, 76%, 58%, 1);
+  --color-purple-rgb: 179, 154, 214;
+  --color-purple: hsla(265, 42%, 72%, 1);
+  --color-pink-rgb: 217, 143, 176;
+  --color-pink: hsla(333, 49%, 71%, 1);
+  --nav-item-background-selected: hsla(205, 58%, 32%, 0.5);
+  --nav-item-background-selected-hover: hsla(205, 58%, 32%, 0.4);
+  --callout-rgb-general: rgb(126, 163, 163);
+  --callout-rgb-note: rgb(178, 144, 120);
+  --callout-rgb-summary: rgb(210, 184, 137);
+  --callout-rgb-abstract: rgb(68, 162, 229);
+  --callout-rgb-tldr: rgb(217, 143, 176);
+  --callout-rgb-info: rgb(68, 162, 229);
+  --callout-rgb-todo: rgb(68, 162, 229);
+  --callout-rgb-tip: rgb(124, 196, 196);
+  --callout-rgb-hint: rgb(124, 196, 196);
+  --callout-rgb-important: rgb(228, 83, 85);
+  --callout-rgb-success: rgb(137, 210, 145);
+  --callout-rgb-check: rgb(137, 210, 145);
+  --callout-rgb-done: rgb(137, 210, 145);
+  --callout-rgb-question: rgb(68, 162, 229);
+  --callout-rgb-help: rgb(224, 160, 112);
+  --callout-rgb-faq: rgb(68, 162, 229);
+  --callout-rgb-warning: rgb(224, 160, 112);
+  --callout-rgb-caution: rgb(224, 160, 112);
+  --callout-rgb-attention: rgb(224, 160, 112);
+  --callout-rgb-fail: rgb(228, 83, 85);
+  --callout-rgb-missing: rgb(228, 83, 85);
+  --callout-rgb-danger: rgb(228, 83, 85);
+  --callout-rgb-error: rgb(228, 83, 85);
+  --callout-rgb-bug: rgb(179, 154, 214);
+  --callout-rgb-example: rgb(184, 107, 104);
+  --callout-rgb-quote: rgb(133, 171, 136);
+  --callout-rgb-cite: rgb(170, 157, 132);
+  --inprogress-chbx-color: hsla(39, 45%, 68%, 1);
+  --resched-chbx-color: hsla(180, 38%, 63%, 1);
+  --sched-chbx-color: hsla(180, 0%, 48%, 1);
+  --important-chbx-color: hsla(26, 64%, 66%, 1);
+  --cancelled-chbx-color: hsla(180, 0%, 48%, 1);
+  --question-chbx-color: hsla(265, 42%, 72%, 1);
+  --star-chbx-color: hsla(39, 45%, 68%, 1);
+  --note-chbx-color: hsla(359, 73%, 61%, 1);
+  --location-chbx-color: hsla(359, 73%, 61%, 1);
+  --info-chbx-color: hsla(180, 38%, 63%, 1);
+  --amount-chbx-color: hsla(127, 45%, 68%, 1);
+  --quote-chbx-color: hsla(205, 76%, 58%, 1);
+  --idea-chbx-color: hsla(26, 64%, 66%, 1);
+  --pro-chbx-color: hsla(127, 45%, 68%, 1);
+  --con-chbx-color: hsla(359, 73%, 61%, 1);
+  --bookmark-chbx-color: hsla(26, 64%, 66%, 1);
+  --fire-chbx-color: hsla(26, 64%, 66%, 1);
+  --clock-chbx-color: hsla(205, 76%, 58%, 1);
+  --down-chbx-color: hsla(359, 73%, 61%, 1);
+  --up-chbx-color: hsla(127, 45%, 68%, 1);
+  --key-chbx-color: hsla(39, 45%, 68%, 1);
+  --law-chbx-color: hsla(265, 42%, 72%, 1);
+  --language-chbx-color: hsla(205, 76%, 58%, 1);
+  --telephone-chbx-color: hsla(180, 38%, 63%, 1);
+  --win-chbx-color: hsla(39, 45%, 68%, 1);
+  --inprogress-chbx-color-hover: hsla(39, 45%, 73%, 1);
+  --background-modifier-error: hsla(359, 68%, 58%, 1);
+  --background-modifier-error-hover: hsla(360, 82%, 65%, 1);
+  --accent-h: 359;
+  --accent-s: 68%;
+  --accent-l: 55%;
+}
+
 /* Kanagawa · Sakura, light */
 body.theme-light.palette-kanagawa-sakura {
-  --color-l-gray-10: hsla(343, 100%, 99%, 1);
-  --color-l-gray-20: hsla(342, 62%, 96%, 1);
-  --color-l-gray-30: hsla(341, 58%, 94%, 1);
-  --color-l-gray-40: hsla(341, 47%, 92%, 1);
-  --color-l-gray-50: hsla(341, 44%, 91%, 1);
-  --color-l-gray-60: hsla(341, 41%, 87%, 1);
-  --color-l-gray-70: hsla(340, 31%, 76%, 1);
-  --color-l-gray-80: hsla(340, 22%, 66%, 1);
-  --color-l-gray-90: hsla(340, 16%, 55%, 1);
-  --color-l-gray-100: hsla(326, 10%, 48%, 1);
-  --color-l-gray-110: hsla(317, 9%, 45%, 1);
-  --color-l-gray-120: hsla(278, 7%, 40%, 1);
+  --color-l-gray-10: hsla(345, 100%, 98%, 1);
+  --color-l-gray-20: hsla(340, 75%, 95%, 1);
+  --color-l-gray-30: hsla(340, 80%, 95%, 1);
+  --color-l-gray-40: hsla(340, 62%, 93%, 1);
+  --color-l-gray-50: hsla(340, 57%, 91%, 1);
+  --color-l-gray-60: hsla(339, 50%, 88%, 1);
+  --color-l-gray-70: hsla(339, 35%, 76%, 1);
+  --color-l-gray-80: hsla(339, 25%, 66%, 1);
+  --color-l-gray-90: hsla(338, 18%, 55%, 1);
+  --color-l-gray-100: hsla(326, 11%, 48%, 1);
+  --color-l-gray-110: hsla(318, 9%, 45%, 1);
+  --color-l-gray-120: hsla(281, 8%, 40%, 1);
   --color-l-gray-130: hsla(240, 9%, 36%, 1);
   --color-l-gray-140: hsla(240, 23%, 34%, 1);
-  --color-l-alpha-gray: hsla(340, 31%, 76%, 0.15);
-  --color-l-red-10: hsla(354, 82%, 67%, 1);
-  --color-l-red-20: hsla(353, 65%, 58%, 1);
-  --color-l-red-30: hsla(351, 54%, 50%, 1);
-  --color-l-red-40: hsla(347, 76%, 36%, 1);
-  --color-l-alpha-red: hsla(351, 54%, 50%, 0.2);
+  --color-l-alpha-gray: hsla(339, 35%, 76%, 0.15);
+  --color-l-red-10: hsla(354, 79%, 66%, 1);
+  --color-l-red-20: hsla(353, 63%, 57%, 1);
+  --color-l-red-30: hsla(351, 54%, 49%, 1);
+  --color-l-red-40: hsla(346, 82%, 34%, 1);
+  --color-l-alpha-red: hsla(351, 54%, 49%, 0.2);
   --color-l-orange-10: hsla(30, 81%, 46%, 1);
   --color-l-orange-20: hsla(32, 100%, 39%, 1);
   --color-l-orange-30: hsla(28, 100%, 34%, 1);
   --color-l-orange-40: hsla(20, 100%, 27%, 1);
   --color-l-alpha-orange: hsla(28, 100%, 34%, 0.2);
-  --color-l-yellow-10: hsla(39, 100%, 39%, 1);
-  --color-l-yellow-20: hsla(38, 100%, 37%, 1);
+  --color-l-yellow-10: hsla(39, 100%, 38%, 1);
+  --color-l-yellow-20: hsla(38, 100%, 36%, 1);
   --color-l-yellow-30: hsla(35, 100%, 31%, 1);
   --color-l-yellow-40: hsla(30, 100%, 25%, 1);
   --color-l-alpha-yellow: hsla(35, 100%, 31%, 0.2);
@@ -4114,19 +4648,19 @@ body.theme-light.palette-kanagawa-sakura {
   --color-l-purple-30: hsla(264, 27%, 41%, 1);
   --color-l-purple-40: hsla(266, 40%, 25%, 1);
   --color-l-alpha-purple: hsla(264, 27%, 41%, 0.2);
-  --alternating-color-1: hsla(339, 35%, 49%, 1);
-  --alternating-color-1-hover-active: hsla(338, 44%, 37%, 1);
+  --alternating-color-1: hsla(339, 35%, 48%, 1);
+  --alternating-color-1-hover-active: hsla(338, 45%, 36%, 1);
   --alternating-color-2: hsla(35, 100%, 31%, 1);
   --alternating-color-2-hover-active: hsla(30, 100%, 25%, 1);
   --alternating-color-3: hsla(218, 34%, 45%, 1);
   --alternating-color-3-hover-active: hsla(219, 47%, 31%, 1);
-  --color-gray-rgb: 188, 149, 162;
-  --color-gray: hsla(340, 22%, 66%, 1);
-  --color-red-rgb: 196, 61, 80;
-  --color-red: hsla(351, 54%, 50%, 1);
+  --color-gray-rgb: 190, 148, 163;
+  --color-gray: hsla(339, 25%, 66%, 1);
+  --color-red-rgb: 193, 57, 77;
+  --color-red: hsla(351, 54%, 49%, 1);
   --color-orange-rgb: 174, 81, 0;
   --color-orange: hsla(28, 100%, 34%, 1);
-  --color-yellow-rgb: 160, 94, 0;
+  --color-yellow-rgb: 157, 91, 0;
   --color-yellow: hsla(35, 100%, 31%, 1);
   --color-green-rgb: 91, 116, 58;
   --color-green: hsla(86, 34%, 34%, 1);
@@ -4136,20 +4670,20 @@ body.theme-light.palette-kanagawa-sakura {
   --color-blue: hsla(218, 34%, 45%, 1);
   --color-purple-rgb: 98, 76, 131;
   --color-purple: hsla(264, 27%, 41%, 1);
-  --color-pink-rgb: 169, 82, 112;
-  --color-pink: hsla(339, 35%, 49%, 1);
+  --color-pink-rgb: 166, 79, 109;
+  --color-pink: hsla(339, 35%, 48%, 1);
   --nav-item-background-selected: hsla(218, 37%, 24%, 0.5);
   --nav-item-background-selected-hover: hsla(218, 37%, 24%, 0.4);
-  --callout-rgb-general: rgb(140, 141, 143);
-  --callout-rgb-note: rgb(193, 125, 101);
-  --callout-rgb-summary: rgb(160, 94, 0);
+  --callout-rgb-general: rgb(142, 141, 143);
+  --callout-rgb-note: rgb(194, 124, 102);
+  --callout-rgb-summary: rgb(157, 91, 0);
   --callout-rgb-abstract: rgb(77, 105, 155);
-  --callout-rgb-tldr: rgb(169, 82, 112);
+  --callout-rgb-tldr: rgb(166, 79, 109);
   --callout-rgb-info: rgb(77, 105, 155);
   --callout-rgb-todo: rgb(77, 105, 155);
   --callout-rgb-tip: rgb(80, 114, 108);
   --callout-rgb-hint: rgb(80, 114, 108);
-  --callout-rgb-important: rgb(196, 61, 80);
+  --callout-rgb-important: rgb(193, 57, 77);
   --callout-rgb-success: rgb(91, 116, 58);
   --callout-rgb-check: rgb(91, 116, 58);
   --callout-rgb-done: rgb(91, 116, 58);
@@ -4159,40 +4693,40 @@ body.theme-light.palette-kanagawa-sakura {
   --callout-rgb-warning: rgb(174, 81, 0);
   --callout-rgb-caution: rgb(174, 81, 0);
   --callout-rgb-attention: rgb(174, 81, 0);
-  --callout-rgb-fail: rgb(196, 61, 80);
-  --callout-rgb-missing: rgb(196, 61, 80);
-  --callout-rgb-danger: rgb(196, 61, 80);
-  --callout-rgb-error: rgb(196, 61, 80);
+  --callout-rgb-fail: rgb(193, 57, 77);
+  --callout-rgb-missing: rgb(193, 57, 77);
+  --callout-rgb-danger: rgb(193, 57, 77);
+  --callout-rgb-error: rgb(193, 57, 77);
   --callout-rgb-bug: rgb(98, 76, 131);
-  --callout-rgb-example: rgb(207, 116, 127);
-  --callout-rgb-quote: rgb(145, 143, 116);
-  --callout-rgb-cite: rgb(184, 131, 101);
+  --callout-rgb-example: rgb(206, 114, 126);
+  --callout-rgb-quote: rgb(146, 142, 117);
+  --callout-rgb-cite: rgb(183, 128, 101);
   --inprogress-chbx-color: hsla(35, 100%, 31%, 1);
   --resched-chbx-color: hsla(170, 17%, 38%, 1);
-  --sched-chbx-color: hsla(340, 22%, 66%, 1);
+  --sched-chbx-color: hsla(339, 25%, 66%, 1);
   --important-chbx-color: hsla(28, 100%, 34%, 1);
-  --cancelled-chbx-color: hsla(340, 22%, 66%, 1);
+  --cancelled-chbx-color: hsla(339, 25%, 66%, 1);
   --question-chbx-color: hsla(264, 27%, 41%, 1);
   --star-chbx-color: hsla(35, 100%, 31%, 1);
-  --note-chbx-color: hsla(351, 54%, 50%, 1);
-  --location-chbx-color: hsla(351, 54%, 50%, 1);
+  --note-chbx-color: hsla(351, 54%, 49%, 1);
+  --location-chbx-color: hsla(351, 54%, 49%, 1);
   --info-chbx-color: hsla(170, 17%, 38%, 1);
   --amount-chbx-color: hsla(86, 34%, 34%, 1);
   --quote-chbx-color: hsla(218, 34%, 45%, 1);
   --idea-chbx-color: hsla(28, 100%, 34%, 1);
   --pro-chbx-color: hsla(86, 34%, 34%, 1);
-  --con-chbx-color: hsla(351, 54%, 50%, 1);
+  --con-chbx-color: hsla(351, 54%, 49%, 1);
   --bookmark-chbx-color: hsla(28, 100%, 34%, 1);
   --fire-chbx-color: hsla(28, 100%, 34%, 1);
   --clock-chbx-color: hsla(218, 34%, 45%, 1);
-  --down-chbx-color: hsla(351, 54%, 50%, 1);
+  --down-chbx-color: hsla(351, 54%, 49%, 1);
   --up-chbx-color: hsla(86, 34%, 34%, 1);
   --key-chbx-color: hsla(35, 100%, 31%, 1);
   --law-chbx-color: hsla(264, 27%, 41%, 1);
   --language-chbx-color: hsla(218, 34%, 45%, 1);
   --telephone-chbx-color: hsla(170, 17%, 38%, 1);
   --win-chbx-color: hsla(35, 100%, 31%, 1);
-  --inprogress-chbx-color-hover: hsla(30, 50%, 46%, 1);
+  --inprogress-chbx-color-hover: hsla(30, 50%, 45%, 1);
   --background-modifier-error: hsla(352, 55%, 52%, 1);
   --background-modifier-error-hover: hsla(353, 65%, 58%, 1);
   --accent-h: 340;
@@ -4201,23 +4735,23 @@ body.theme-light.palette-kanagawa-sakura {
 }
 
 /* Kanagawa · Sakura, dark */
-body.theme-dark.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.dark-palette-kanagawa-sakura {
   --color-d-gray-10: hsla(338, 47%, 93%, 1);
   --color-d-gray-20: hsla(340, 30%, 86%, 1);
-  --color-d-gray-30: hsla(340, 23%, 79%, 1);
-  --color-d-gray-40: hsla(340, 18%, 64%, 1);
-  --color-d-gray-50: hsla(340, 15%, 52%, 1);
-  --color-d-gray-60: hsla(340, 16%, 38%, 1);
-  --color-d-gray-70: hsla(340, 18%, 28%, 1);
-  --color-d-gray-80: hsla(340, 17%, 21%, 1);
-  --color-d-gray-90: hsla(340, 17%, 19%, 1);
-  --color-d-gray-100: hsla(340, 17%, 17%, 1);
-  --color-d-gray-110: hsla(340, 18%, 16%, 1);
-  --color-d-gray-120: hsla(339, 18%, 15%, 1);
-  --color-d-gray-130: hsla(339, 19%, 13%, 1);
-  --color-d-gray-140: hsla(338, 20%, 11%, 1);
-  --color-d-alpha-gray: hsla(340, 15%, 52%, 0.2);
+  --color-d-gray-30: hsla(340, 25%, 79%, 1);
+  --color-d-gray-40: hsla(340, 20%, 64%, 1);
+  --color-d-gray-50: hsla(339, 18%, 52%, 1);
+  --color-d-gray-60: hsla(339, 19%, 38%, 1);
+  --color-d-gray-70: hsla(339, 21%, 29%, 1);
+  --color-d-gray-80: hsla(339, 22%, 21%, 1);
+  --color-d-gray-90: hsla(339, 23%, 19%, 1);
+  --color-d-gray-100: hsla(338, 35%, 11%, 1);
+  --color-d-gray-110: hsla(338, 35%, 10%, 1);
+  --color-d-gray-120: hsla(337, 35%, 9%, 1);
+  --color-d-gray-130: hsla(336, 35%, 8%, 1);
+  --color-d-gray-140: hsla(335, 35%, 7%, 1);
+  --color-d-alpha-gray: hsla(339, 18%, 52%, 0.2);
   --color-d-red-10: hsla(354, 87%, 71%, 1);
   --color-d-red-20: hsla(353, 70%, 65%, 1);
   --color-d-red-30: hsla(353, 60%, 60%, 1);
@@ -4243,19 +4777,19 @@ body.theme-dark.dark-palette-kanagawa-sakura {
   --color-d-blue-30: hsla(220, 40%, 57%, 1);
   --color-d-blue-40: hsla(220, 36%, 45%, 1);
   --color-d-alpha-blue: hsla(220, 54%, 67%, 0.2);
-  --color-d-purple-10: hsla(263, 54%, 78%, 1);
-  --color-d-purple-20: hsla(263, 31%, 63%, 1);
-  --color-d-purple-30: hsla(263, 25%, 56%, 1);
-  --color-d-purple-40: hsla(263, 23%, 53%, 1);
-  --color-d-alpha-purple: hsla(263, 31%, 63%, 0.2);
+  --color-d-purple-10: hsla(263, 48%, 76%, 1);
+  --color-d-purple-20: hsla(263, 29%, 61%, 1);
+  --color-d-purple-30: hsla(263, 24%, 54%, 1);
+  --color-d-purple-40: hsla(264, 22%, 51%, 1);
+  --color-d-alpha-purple: hsla(263, 29%, 61%, 0.2);
   --alternating-color-1: hsla(340, 41%, 61%, 1);
   --alternating-color-1-hover-active: hsla(340, 34%, 53%, 1);
   --alternating-color-2: hsla(39, 56%, 66%, 1);
   --alternating-color-2-hover-active: hsla(39, 42%, 56%, 1);
   --alternating-color-3: hsla(220, 40%, 57%, 1);
   --alternating-color-3-hover-active: hsla(220, 36%, 45%, 1);
-  --color-gray-rgb: 151, 113, 126;
-  --color-gray: hsla(340, 15%, 52%, 1);
+  --color-gray-rgb: 155, 111, 126;
+  --color-gray: hsla(339, 18%, 52%, 1);
   --color-red-rgb: 228, 104, 118;
   --color-red: hsla(353, 70%, 65%, 1);
   --color-orange-rgb: 255, 160, 102;
@@ -4268,14 +4802,14 @@ body.theme-dark.dark-palette-kanagawa-sakura {
   --color-cyan: hsla(168, 21%, 57%, 1);
   --color-blue-rgb: 126, 156, 216;
   --color-blue: hsla(220, 54%, 67%, 1);
-  --color-purple-rgb: 155, 133, 190;
-  --color-purple: hsla(263, 31%, 63%, 1);
+  --color-purple-rgb: 149, 127, 184;
+  --color-purple: hsla(263, 29%, 61%, 1);
   --color-pink-rgb: 210, 126, 153;
   --color-pink: hsla(341, 48%, 66%, 1);
   --nav-item-background-selected: hsla(220, 28%, 37%, 0.5);
   --nav-item-background-selected-hover: hsla(220, 28%, 37%, 0.4);
-  --callout-rgb-general: rgb(139, 144, 144);
-  --callout-rgb-note: rgb(207, 139, 117);
+  --callout-rgb-general: rgb(141, 143, 144);
+  --callout-rgb-note: rgb(209, 138, 117);
   --callout-rgb-summary: rgb(230, 195, 132);
   --callout-rgb-abstract: rgb(126, 156, 216);
   --callout-rgb-tldr: rgb(210, 126, 153);
@@ -4297,16 +4831,16 @@ body.theme-dark.dark-palette-kanagawa-sakura {
   --callout-rgb-missing: rgb(228, 104, 118);
   --callout-rgb-danger: rgb(228, 104, 118);
   --callout-rgb-error: rgb(228, 104, 118);
-  --callout-rgb-bug: rgb(155, 133, 190);
-  --callout-rgb-example: rgb(194, 110, 122);
-  --callout-rgb-quote: rgb(154, 154, 119);
-  --callout-rgb-cite: rgb(194, 158, 131);
+  --callout-rgb-bug: rgb(149, 127, 184);
+  --callout-rgb-example: rgb(196, 109, 122);
+  --callout-rgb-quote: rgb(156, 153, 119);
+  --callout-rgb-cite: rgb(196, 157, 132);
   --inprogress-chbx-color: hsla(39, 66%, 71%, 1);
   --resched-chbx-color: hsla(168, 21%, 57%, 1);
-  --sched-chbx-color: hsla(340, 15%, 52%, 1);
+  --sched-chbx-color: hsla(339, 18%, 52%, 1);
   --important-chbx-color: hsla(23, 100%, 70%, 1);
-  --cancelled-chbx-color: hsla(340, 15%, 52%, 1);
-  --question-chbx-color: hsla(263, 31%, 63%, 1);
+  --cancelled-chbx-color: hsla(339, 18%, 52%, 1);
+  --question-chbx-color: hsla(263, 29%, 61%, 1);
   --star-chbx-color: hsla(39, 66%, 71%, 1);
   --note-chbx-color: hsla(353, 70%, 65%, 1);
   --location-chbx-color: hsla(353, 70%, 65%, 1);
@@ -4322,7 +4856,7 @@ body.theme-dark.dark-palette-kanagawa-sakura {
   --down-chbx-color: hsla(353, 70%, 65%, 1);
   --up-chbx-color: hsla(87, 37%, 58%, 1);
   --key-chbx-color: hsla(39, 66%, 71%, 1);
-  --law-chbx-color: hsla(263, 31%, 63%, 1);
+  --law-chbx-color: hsla(263, 29%, 61%, 1);
   --language-chbx-color: hsla(220, 54%, 67%, 1);
   --telephone-chbx-color: hsla(168, 21%, 57%, 1);
   --win-chbx-color: hsla(39, 66%, 71%, 1);
@@ -4336,41 +4870,41 @@ body.theme-dark.dark-palette-kanagawa-sakura {
 
 /* Kanagawa · Crystal, light */
 body.theme-light.palette-kanagawa-crystal {
-  --color-l-gray-10: hsla(220, 43%, 99%, 1);
-  --color-l-gray-20: hsla(220, 27%, 96%, 1);
-  --color-l-gray-30: hsla(220, 29%, 94%, 1);
-  --color-l-gray-40: hsla(220, 25%, 92%, 1);
-  --color-l-gray-50: hsla(220, 25%, 90%, 1);
-  --color-l-gray-60: hsla(220, 26%, 86%, 1);
-  --color-l-gray-70: hsla(220, 22%, 75%, 1);
-  --color-l-gray-80: hsla(220, 16%, 65%, 1);
-  --color-l-gray-90: hsla(220, 12%, 55%, 1);
-  --color-l-gray-100: hsla(225, 10%, 48%, 1);
-  --color-l-gray-110: hsla(227, 9%, 46%, 1);
-  --color-l-gray-120: hsla(233, 9%, 41%, 1);
+  --color-l-gray-10: hsla(213, 100%, 98%, 1);
+  --color-l-gray-20: hsla(213, 64%, 95%, 1);
+  --color-l-gray-30: hsla(213, 75%, 94%, 1);
+  --color-l-gray-40: hsla(213, 61%, 92%, 1);
+  --color-l-gray-50: hsla(213, 58%, 90%, 1);
+  --color-l-gray-60: hsla(213, 53%, 87%, 1);
+  --color-l-gray-70: hsla(213, 40%, 75%, 1);
+  --color-l-gray-80: hsla(213, 30%, 65%, 1);
+  --color-l-gray-90: hsla(213, 22%, 55%, 1);
+  --color-l-gray-100: hsla(217, 16%, 48%, 1);
+  --color-l-gray-110: hsla(219, 15%, 46%, 1);
+  --color-l-gray-120: hsla(227, 12%, 41%, 1);
   --color-l-gray-130: hsla(240, 9%, 36%, 1);
   --color-l-gray-140: hsla(240, 23%, 34%, 1);
-  --color-l-alpha-gray: hsla(220, 22%, 75%, 0.15);
-  --color-l-red-10: hsla(354, 82%, 67%, 1);
-  --color-l-red-20: hsla(353, 65%, 58%, 1);
-  --color-l-red-30: hsla(351, 54%, 50%, 1);
-  --color-l-red-40: hsla(347, 76%, 36%, 1);
-  --color-l-alpha-red: hsla(351, 54%, 50%, 0.2);
-  --color-l-orange-10: hsla(29, 77%, 48%, 1);
-  --color-l-orange-20: hsla(32, 100%, 40%, 1);
-  --color-l-orange-30: hsla(29, 100%, 35%, 1);
-  --color-l-orange-40: hsla(21, 100%, 27%, 1);
-  --color-l-alpha-orange: hsla(29, 100%, 35%, 0.2);
-  --color-l-yellow-10: hsla(39, 100%, 39%, 1);
-  --color-l-yellow-20: hsla(38, 100%, 37%, 1);
+  --color-l-alpha-gray: hsla(213, 40%, 75%, 0.15);
+  --color-l-red-10: hsla(354, 79%, 66%, 1);
+  --color-l-red-20: hsla(353, 63%, 57%, 1);
+  --color-l-red-30: hsla(351, 54%, 49%, 1);
+  --color-l-red-40: hsla(346, 82%, 34%, 1);
+  --color-l-alpha-red: hsla(351, 54%, 49%, 0.2);
+  --color-l-orange-10: hsla(30, 81%, 46%, 1);
+  --color-l-orange-20: hsla(32, 100%, 39%, 1);
+  --color-l-orange-30: hsla(28, 100%, 34%, 1);
+  --color-l-orange-40: hsla(20, 100%, 27%, 1);
+  --color-l-alpha-orange: hsla(28, 100%, 34%, 0.2);
+  --color-l-yellow-10: hsla(39, 100%, 38%, 1);
+  --color-l-yellow-20: hsla(38, 100%, 36%, 1);
   --color-l-yellow-30: hsla(35, 100%, 31%, 1);
   --color-l-yellow-40: hsla(30, 100%, 25%, 1);
   --color-l-alpha-yellow: hsla(35, 100%, 31%, 0.2);
-  --color-l-green-10: hsla(87, 26%, 55%, 1);
-  --color-l-green-20: hsla(87, 26%, 45%, 1);
-  --color-l-green-30: hsla(86, 32%, 35%, 1);
-  --color-l-green-40: hsla(85, 44%, 26%, 1);
-  --color-l-alpha-green: hsla(86, 32%, 35%, 0.2);
+  --color-l-green-10: hsla(87, 25%, 53%, 1);
+  --color-l-green-20: hsla(87, 27%, 44%, 1);
+  --color-l-green-30: hsla(86, 34%, 34%, 1);
+  --color-l-green-40: hsla(84, 47%, 25%, 1);
+  --color-l-alpha-green: hsla(86, 34%, 34%, 0.2);
   --color-l-blue-10: hsla(218, 45%, 64%, 1);
   --color-l-blue-20: hsla(218, 37%, 57%, 1);
   --color-l-blue-30: hsla(218, 34%, 45%, 1);
@@ -4383,83 +4917,83 @@ body.theme-light.palette-kanagawa-crystal {
   --color-l-alpha-purple: hsla(264, 27%, 41%, 0.2);
   --alternating-color-1: hsla(218, 34%, 45%, 1);
   --alternating-color-1-hover-active: hsla(219, 47%, 31%, 1);
-  --alternating-color-2: hsla(339, 35%, 49%, 1);
-  --alternating-color-2-hover-active: hsla(338, 44%, 37%, 1);
+  --alternating-color-2: hsla(339, 35%, 48%, 1);
+  --alternating-color-2-hover-active: hsla(338, 45%, 36%, 1);
   --alternating-color-3: hsla(35, 100%, 31%, 1);
   --alternating-color-3-hover-active: hsla(30, 100%, 25%, 1);
-  --color-gray-rgb: 152, 162, 181;
-  --color-gray: hsla(220, 16%, 65%, 1);
-  --color-red-rgb: 196, 61, 80;
-  --color-red: hsla(351, 54%, 50%, 1);
-  --color-orange-rgb: 177, 84, 0;
-  --color-orange: hsla(29, 100%, 35%, 1);
-  --color-yellow-rgb: 160, 94, 0;
+  --color-gray-rgb: 140, 164, 193;
+  --color-gray: hsla(213, 30%, 65%, 1);
+  --color-red-rgb: 193, 57, 77;
+  --color-red: hsla(351, 54%, 49%, 1);
+  --color-orange-rgb: 174, 81, 0;
+  --color-orange: hsla(28, 100%, 34%, 1);
+  --color-yellow-rgb: 157, 91, 0;
   --color-yellow: hsla(35, 100%, 31%, 1);
-  --color-green-rgb: 94, 119, 61;
-  --color-green: hsla(86, 32%, 35%, 1);
-  --color-cyan-rgb: 83, 117, 111;
-  --color-cyan: hsla(169, 17%, 39%, 1);
+  --color-green-rgb: 91, 116, 58;
+  --color-green: hsla(86, 34%, 34%, 1);
+  --color-cyan-rgb: 80, 114, 108;
+  --color-cyan: hsla(170, 17%, 38%, 1);
   --color-blue-rgb: 77, 105, 155;
   --color-blue: hsla(218, 34%, 45%, 1);
   --color-purple-rgb: 98, 76, 131;
   --color-purple: hsla(264, 27%, 41%, 1);
-  --color-pink-rgb: 169, 82, 112;
-  --color-pink: hsla(339, 35%, 49%, 1);
+  --color-pink-rgb: 166, 79, 109;
+  --color-pink: hsla(339, 35%, 48%, 1);
   --nav-item-background-selected: hsla(218, 37%, 24%, 0.5);
   --nav-item-background-selected-hover: hsla(218, 37%, 24%, 0.4);
-  --callout-rgb-general: rgb(125, 148, 152);
-  --callout-rgb-note: rgb(182, 133, 111);
-  --callout-rgb-summary: rgb(160, 94, 0);
+  --callout-rgb-general: rgb(118, 147, 156);
+  --callout-rgb-note: rgb(176, 133, 116);
+  --callout-rgb-summary: rgb(157, 91, 0);
   --callout-rgb-abstract: rgb(77, 105, 155);
-  --callout-rgb-tldr: rgb(169, 82, 112);
+  --callout-rgb-tldr: rgb(166, 79, 109);
   --callout-rgb-info: rgb(77, 105, 155);
   --callout-rgb-todo: rgb(77, 105, 155);
-  --callout-rgb-tip: rgb(83, 117, 111);
-  --callout-rgb-hint: rgb(83, 117, 111);
-  --callout-rgb-important: rgb(196, 61, 80);
-  --callout-rgb-success: rgb(94, 119, 61);
-  --callout-rgb-check: rgb(94, 119, 61);
-  --callout-rgb-done: rgb(94, 119, 61);
+  --callout-rgb-tip: rgb(80, 114, 108);
+  --callout-rgb-hint: rgb(80, 114, 108);
+  --callout-rgb-important: rgb(193, 57, 77);
+  --callout-rgb-success: rgb(91, 116, 58);
+  --callout-rgb-check: rgb(91, 116, 58);
+  --callout-rgb-done: rgb(91, 116, 58);
   --callout-rgb-question: rgb(77, 105, 155);
-  --callout-rgb-help: rgb(177, 84, 0);
+  --callout-rgb-help: rgb(174, 81, 0);
   --callout-rgb-faq: rgb(77, 105, 155);
-  --callout-rgb-warning: rgb(177, 84, 0);
-  --callout-rgb-caution: rgb(177, 84, 0);
-  --callout-rgb-attention: rgb(177, 84, 0);
-  --callout-rgb-fail: rgb(196, 61, 80);
-  --callout-rgb-missing: rgb(196, 61, 80);
-  --callout-rgb-danger: rgb(196, 61, 80);
-  --callout-rgb-error: rgb(196, 61, 80);
+  --callout-rgb-warning: rgb(174, 81, 0);
+  --callout-rgb-caution: rgb(174, 81, 0);
+  --callout-rgb-attention: rgb(174, 81, 0);
+  --callout-rgb-fail: rgb(193, 57, 77);
+  --callout-rgb-missing: rgb(193, 57, 77);
+  --callout-rgb-danger: rgb(193, 57, 77);
+  --callout-rgb-error: rgb(193, 57, 77);
   --callout-rgb-bug: rgb(98, 76, 131);
-  --callout-rgb-example: rgb(195, 124, 136);
-  --callout-rgb-quote: rgb(130, 150, 126);
-  --callout-rgb-cite: rgb(171, 137, 111);
+  --callout-rgb-example: rgb(190, 124, 139);
+  --callout-rgb-quote: rgb(123, 149, 130);
+  --callout-rgb-cite: rgb(165, 137, 116);
   --inprogress-chbx-color: hsla(35, 100%, 31%, 1);
-  --resched-chbx-color: hsla(169, 17%, 39%, 1);
-  --sched-chbx-color: hsla(220, 16%, 65%, 1);
-  --important-chbx-color: hsla(29, 100%, 35%, 1);
-  --cancelled-chbx-color: hsla(220, 16%, 65%, 1);
+  --resched-chbx-color: hsla(170, 17%, 38%, 1);
+  --sched-chbx-color: hsla(213, 30%, 65%, 1);
+  --important-chbx-color: hsla(28, 100%, 34%, 1);
+  --cancelled-chbx-color: hsla(213, 30%, 65%, 1);
   --question-chbx-color: hsla(264, 27%, 41%, 1);
   --star-chbx-color: hsla(35, 100%, 31%, 1);
-  --note-chbx-color: hsla(351, 54%, 50%, 1);
-  --location-chbx-color: hsla(351, 54%, 50%, 1);
-  --info-chbx-color: hsla(169, 17%, 39%, 1);
-  --amount-chbx-color: hsla(86, 32%, 35%, 1);
+  --note-chbx-color: hsla(351, 54%, 49%, 1);
+  --location-chbx-color: hsla(351, 54%, 49%, 1);
+  --info-chbx-color: hsla(170, 17%, 38%, 1);
+  --amount-chbx-color: hsla(86, 34%, 34%, 1);
   --quote-chbx-color: hsla(218, 34%, 45%, 1);
-  --idea-chbx-color: hsla(29, 100%, 35%, 1);
-  --pro-chbx-color: hsla(86, 32%, 35%, 1);
-  --con-chbx-color: hsla(351, 54%, 50%, 1);
-  --bookmark-chbx-color: hsla(29, 100%, 35%, 1);
-  --fire-chbx-color: hsla(29, 100%, 35%, 1);
+  --idea-chbx-color: hsla(28, 100%, 34%, 1);
+  --pro-chbx-color: hsla(86, 34%, 34%, 1);
+  --con-chbx-color: hsla(351, 54%, 49%, 1);
+  --bookmark-chbx-color: hsla(28, 100%, 34%, 1);
+  --fire-chbx-color: hsla(28, 100%, 34%, 1);
   --clock-chbx-color: hsla(218, 34%, 45%, 1);
-  --down-chbx-color: hsla(351, 54%, 50%, 1);
-  --up-chbx-color: hsla(86, 32%, 35%, 1);
+  --down-chbx-color: hsla(351, 54%, 49%, 1);
+  --up-chbx-color: hsla(86, 34%, 34%, 1);
   --key-chbx-color: hsla(35, 100%, 31%, 1);
   --law-chbx-color: hsla(264, 27%, 41%, 1);
   --language-chbx-color: hsla(218, 34%, 45%, 1);
-  --telephone-chbx-color: hsla(169, 17%, 39%, 1);
+  --telephone-chbx-color: hsla(170, 17%, 38%, 1);
   --win-chbx-color: hsla(35, 100%, 31%, 1);
-  --inprogress-chbx-color-hover: hsla(30, 50%, 46%, 1);
+  --inprogress-chbx-color-hover: hsla(30, 50%, 45%, 1);
   --background-modifier-error: hsla(352, 55%, 52%, 1);
   --background-modifier-error-hover: hsla(353, 65%, 58%, 1);
   --accent-h: 218;
@@ -4468,23 +5002,23 @@ body.theme-light.palette-kanagawa-crystal {
 }
 
 /* Kanagawa · Crystal, dark */
-body.theme-dark.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.dark-palette-kanagawa-crystal {
   --color-d-gray-10: hsla(51, 45%, 86%, 1);
   --color-d-gray-20: hsla(51, 33%, 80%, 1);
-  --color-d-gray-30: hsla(58, 13%, 73%, 1);
-  --color-d-gray-40: hsla(203, 6%, 61%, 1);
-  --color-d-gray-50: hsla(217, 13%, 51%, 1);
-  --color-d-gray-60: hsla(217, 15%, 37%, 1);
-  --color-d-gray-70: hsla(217, 16%, 28%, 1);
-  --color-d-gray-80: hsla(217, 15%, 21%, 1);
-  --color-d-gray-90: hsla(217, 15%, 19%, 1);
-  --color-d-gray-100: hsla(217, 15%, 17%, 1);
-  --color-d-gray-110: hsla(217, 16%, 16%, 1);
-  --color-d-gray-120: hsla(217, 16%, 14%, 1);
-  --color-d-gray-130: hsla(216, 17%, 12%, 1);
-  --color-d-gray-140: hsla(216, 19%, 11%, 1);
-  --color-d-alpha-gray: hsla(217, 13%, 51%, 0.2);
+  --color-d-gray-30: hsla(75, 10%, 74%, 1);
+  --color-d-gray-40: hsla(209, 19%, 62%, 1);
+  --color-d-gray-50: hsla(215, 29%, 52%, 1);
+  --color-d-gray-60: hsla(214, 32%, 38%, 1);
+  --color-d-gray-70: hsla(214, 36%, 29%, 1);
+  --color-d-gray-80: hsla(214, 39%, 21%, 1);
+  --color-d-gray-90: hsla(214, 40%, 19%, 1);
+  --color-d-gray-100: hsla(214, 61%, 11%, 1);
+  --color-d-gray-110: hsla(214, 62%, 11%, 1);
+  --color-d-gray-120: hsla(215, 62%, 10%, 1);
+  --color-d-gray-130: hsla(215, 63%, 9%, 1);
+  --color-d-gray-140: hsla(216, 64%, 8%, 1);
+  --color-d-alpha-gray: hsla(215, 29%, 52%, 0.2);
   --color-d-red-10: hsla(354, 87%, 71%, 1);
   --color-d-red-20: hsla(353, 70%, 65%, 1);
   --color-d-red-30: hsla(353, 60%, 60%, 1);
@@ -4510,19 +5044,19 @@ body.theme-dark.dark-palette-kanagawa-crystal {
   --color-d-blue-30: hsla(220, 40%, 57%, 1);
   --color-d-blue-40: hsla(220, 36%, 45%, 1);
   --color-d-alpha-blue: hsla(220, 54%, 67%, 0.2);
-  --color-d-purple-10: hsla(263, 54%, 78%, 1);
-  --color-d-purple-20: hsla(263, 31%, 63%, 1);
-  --color-d-purple-30: hsla(263, 25%, 56%, 1);
-  --color-d-purple-40: hsla(263, 23%, 53%, 1);
-  --color-d-alpha-purple: hsla(263, 31%, 63%, 0.2);
+  --color-d-purple-10: hsla(263, 48%, 76%, 1);
+  --color-d-purple-20: hsla(263, 29%, 61%, 1);
+  --color-d-purple-30: hsla(263, 24%, 54%, 1);
+  --color-d-purple-40: hsla(264, 22%, 51%, 1);
+  --color-d-alpha-purple: hsla(263, 29%, 61%, 0.2);
   --alternating-color-1: hsla(220, 40%, 57%, 1);
   --alternating-color-1-hover-active: hsla(220, 36%, 45%, 1);
   --alternating-color-2: hsla(340, 41%, 61%, 1);
   --alternating-color-2-hover-active: hsla(340, 34%, 53%, 1);
   --alternating-color-3: hsla(39, 56%, 66%, 1);
   --alternating-color-3-hover-active: hsla(39, 42%, 56%, 1);
-  --color-gray-rgb: 113, 126, 147;
-  --color-gray: hsla(217, 13%, 51%, 1);
+  --color-gray-rgb: 98, 127, 168;
+  --color-gray: hsla(215, 29%, 52%, 1);
   --color-red-rgb: 228, 104, 118;
   --color-red: hsla(353, 70%, 65%, 1);
   --color-orange-rgb: 255, 160, 102;
@@ -4535,14 +5069,14 @@ body.theme-dark.dark-palette-kanagawa-crystal {
   --color-cyan: hsla(168, 21%, 57%, 1);
   --color-blue-rgb: 126, 156, 216;
   --color-blue: hsla(220, 54%, 67%, 1);
-  --color-purple-rgb: 155, 133, 190;
-  --color-purple: hsla(263, 31%, 63%, 1);
+  --color-purple-rgb: 149, 127, 184;
+  --color-purple: hsla(263, 29%, 61%, 1);
   --color-pink-rgb: 210, 126, 153;
   --color-pink: hsla(341, 48%, 66%, 1);
   --nav-item-background-selected: hsla(220, 28%, 37%, 0.5);
   --nav-item-background-selected-hover: hsla(220, 28%, 37%, 0.4);
-  --callout-rgb-general: rgb(119, 149, 154);
-  --callout-rgb-note: rgb(192, 147, 128);
+  --callout-rgb-general: rgb(111, 150, 164);
+  --callout-rgb-note: rgb(186, 149, 139);
   --callout-rgb-summary: rgb(230, 195, 132);
   --callout-rgb-abstract: rgb(126, 156, 216);
   --callout-rgb-tldr: rgb(210, 126, 153);
@@ -4564,16 +5098,16 @@ body.theme-dark.dark-palette-kanagawa-crystal {
   --callout-rgb-missing: rgb(228, 104, 118);
   --callout-rgb-danger: rgb(228, 104, 118);
   --callout-rgb-error: rgb(228, 104, 118);
-  --callout-rgb-bug: rgb(155, 133, 190);
-  --callout-rgb-example: rgb(180, 118, 132);
-  --callout-rgb-quote: rgb(134, 160, 130);
-  --callout-rgb-cite: rgb(176, 164, 143);
+  --callout-rgb-bug: rgb(149, 127, 184);
+  --callout-rgb-example: rgb(175, 120, 142);
+  --callout-rgb-quote: rgb(126, 161, 141);
+  --callout-rgb-cite: rgb(170, 166, 154);
   --inprogress-chbx-color: hsla(39, 66%, 71%, 1);
   --resched-chbx-color: hsla(168, 21%, 57%, 1);
-  --sched-chbx-color: hsla(217, 13%, 51%, 1);
+  --sched-chbx-color: hsla(215, 29%, 52%, 1);
   --important-chbx-color: hsla(23, 100%, 70%, 1);
-  --cancelled-chbx-color: hsla(217, 13%, 51%, 1);
-  --question-chbx-color: hsla(263, 31%, 63%, 1);
+  --cancelled-chbx-color: hsla(215, 29%, 52%, 1);
+  --question-chbx-color: hsla(263, 29%, 61%, 1);
   --star-chbx-color: hsla(39, 66%, 71%, 1);
   --note-chbx-color: hsla(353, 70%, 65%, 1);
   --location-chbx-color: hsla(353, 70%, 65%, 1);
@@ -4589,7 +5123,7 @@ body.theme-dark.dark-palette-kanagawa-crystal {
   --down-chbx-color: hsla(353, 70%, 65%, 1);
   --up-chbx-color: hsla(87, 37%, 58%, 1);
   --key-chbx-color: hsla(39, 66%, 71%, 1);
-  --law-chbx-color: hsla(263, 31%, 63%, 1);
+  --law-chbx-color: hsla(263, 29%, 61%, 1);
   --language-chbx-color: hsla(220, 54%, 67%, 1);
   --telephone-chbx-color: hsla(168, 21%, 57%, 1);
   --win-chbx-color: hsla(39, 66%, 71%, 1);
@@ -4599,6 +5133,1024 @@ body.theme-dark.dark-palette-kanagawa-crystal {
   --accent-h: 220;
   --accent-s: 54%;
   --accent-l: 50%;
+}
+
+/* Bear, light: dark left sidebar */
+body.theme-light.palette-bear :is(.is-left-sidedock-open > .workspace-ribbon:is(.mod-left, .mod-primary), .workspace-split.mod-left-split, .workspace-drawer.mod-left) {
+  color-scheme: dark;
+  --color-d-gray-10: hsla(32, 48%, 85%, 1);
+  --color-d-gray-20: hsla(34, 39%, 74%, 1);
+  --color-d-gray-30: hsla(34, 31%, 68%, 1);
+  --color-d-gray-40: hsla(35, 27%, 55%, 1);
+  --color-d-gray-50: hsla(34, 24%, 46%, 1);
+  --color-d-gray-60: hsla(33, 27%, 33%, 1);
+  --color-d-gray-70: hsla(31, 27%, 25%, 1);
+  --color-d-gray-80: hsla(28, 22%, 19%, 1);
+  --color-d-gray-90: hsla(33, 20%, 17%, 1);
+  --color-d-gray-100: hsla(30, 19%, 15%, 1);
+  --color-d-gray-110: hsla(30, 17%, 14%, 1);
+  --color-d-gray-120: hsla(29, 16%, 13%, 1);
+  --color-d-gray-130: hsla(24, 18%, 11%, 1);
+  --color-d-gray-140: hsla(32, 21%, 9%, 1);
+  --color-d-alpha-gray: hsla(34, 24%, 40%, 0.2);
+  --color-d-red-10: hsla(5, 94%, 73%, 1);
+  --color-d-red-20: hsla(4, 91%, 67%, 1);
+  --color-d-red-30: hsla(4, 88%, 61%, 1);
+  --color-d-red-40: hsla(2, 75%, 52%, 1);
+  --color-d-alpha-red: hsla(350, 84%, 63%, 0.2);
+  --color-d-orange-10: hsla(26, 85%, 58%, 1);
+  --color-d-orange-20: hsla(24, 84%, 50%, 1);
+  --color-d-orange-30: hsla(22, 82%, 47%, 1);
+  --color-d-orange-40: hsla(19, 81%, 41%, 1);
+  --color-d-alpha-orange: hsla(27, 100%, 50%, 0.2);
+  --color-d-yellow-10: hsla(43, 69%, 63%, 1);
+  --color-d-yellow-20: hsla(42, 79%, 51%, 1);
+  --color-d-yellow-30: hsla(40, 78%, 48%, 1);
+  --color-d-yellow-40: hsla(38, 76%, 42%, 1);
+  --color-d-alpha-yellow: hsla(44, 100%, 50%, 0.2);
+  --color-d-green-10: hsla(152, 51%, 54%, 1);
+  --color-d-green-20: hsla(154, 57%, 42%, 1);
+  --color-d-green-30: hsla(155, 78%, 29%, 1);
+  --color-d-green-40: hsla(154, 75%, 26%, 1);
+  --color-d-alpha-green: hsla(74, 69%, 44%, 0.2);
+  --color-d-blue-10: hsla(191, 54%, 62%, 1);
+  --color-d-blue-20: hsla(194, 59%, 56%, 1);
+  --color-d-blue-30: hsla(197, 48%, 49%, 1);
+  --color-d-blue-40: hsla(201, 45%, 40%, 1);
+  --color-d-alpha-blue: hsla(186, 64%, 46%, 0.2);
+  --color-d-purple-10: hsla(242, 52%, 69%, 1);
+  --color-d-purple-20: hsla(241, 45%, 57%, 1);
+  --color-d-purple-30: hsla(239, 45%, 51%, 1);
+  --color-d-purple-40: hsla(238, 47%, 48%, 1);
+  --color-d-alpha-purple: hsla(236, 100%, 72%, 0.2);
+  --color-base-00: var(--color-d-gray-140);
+  --color-base-05: var(--color-d-gray-120);
+  --color-base-10: var(--color-d-gray-100);
+  --color-base-20: var(--color-d-gray-90);
+  --color-base-25: var(--color-d-gray-80);
+  --color-base-30: var(--color-d-gray-70);
+  --color-base-35: var(--color-d-gray-60);
+  --color-base-40: var(--color-d-gray-50);
+  --color-base-50: var(--color-d-gray-40);
+  --color-base-60: var(--color-d-gray-30);
+  --color-base-70: var(--color-d-gray-20);
+  --color-base-100: var(--color-d-gray-10);
+  --accent-h: 31;
+  --accent-s: 27%;
+  --accent-l: 24%;
+  --color-accent-hsl: var(--accent-h),
+                      var(--accent-s),
+                      var(--accent-l);
+  --color-accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --color-accent-1: hsl(
+                      calc(var(--accent-h) - 3),
+                      calc(var(--accent-s) * 1.02),
+                      calc(var(--accent-l) * 1.15)
+                      );
+  --color-accent-2: hsl(
+                      calc(var(--accent-h) - 5),
+                      calc(var(--accent-s) * 1.16),
+                      calc(var(--accent-l) * 1.34)
+                      );
+  --interactive-normal: var(--color-d-gray-120);
+  --interactive-hover: color-mix(in hsl, var(--color-d-gray-100) 50%, var(--interactive-normal));
+  --interactive-accent-hsl: var(--color-accent-hsl);
+  --interactive-accent: var(--color-accent-1);
+  --interactive-accent-hover: var(--color-accent-2);
+  --color-gray-rgb: 166, 150, 142;
+  --color-gray: rgb(166, 150, 141);
+  --color-red-rgb: 228, 87, 78;
+  --color-red: rgb(192, 78, 78);
+  --color-orange-rgb: 238, 163, 89;
+  --color-orange: rgb(203, 128, 53);
+  --color-yellow-rgb: 249, 207, 81;
+  --color-yellow: rgb(225, 178, 67);
+  --color-green-rgb: 100, 194, 113;
+  --color-green: rgb(80, 196, 101);
+  --color-cyan-rgb: 91, 175, 183;
+  --color-cyan: rgb(70, 169, 180);
+  --color-blue-rgb: 99, 156, 192;
+  --color-blue: rgb(63, 137, 176);
+  --color-purple-rgb: 139, 113, 185;
+  --color-purple: rgb(113, 97, 194);
+  --color-pink-rgb: 224, 108, 138;
+  --color-pink: rgb(180, 100, 100);
+  --non-alternating-color: var(--color-d-gray-60);
+  --non-alternating-color-hover-active: var(--color-d-gray-70);
+  --alternating-color-1: var(--color-d-yellow-30);
+  --alternating-color-1-hover-active: var(--color-d-yellow-40);
+  --alternating-color-2: var(--color-d-red-30);
+  --alternating-color-2-hover-active: var(--color-d-red-40);
+  --alternating-color-3: var(--color-d-blue-30);
+  --alternating-color-3-hover-active: var(--color-d-blue-40);
+  --shadow-s: 0px 1px 2px rgba(0, 0, 0, 0.228),
+              0px 3.4px 6.7px rgba(0, 0, 0, .242),
+              0px 15px 30px rgba(0, 0, 0, .27);
+  --shadow-l: 0px 1.8px 7.3px rgba(0, 0, 0, 0.271),
+              0px 6.3px 24.7px rgba(0, 0, 0, 0.312),
+              0px 30px 90px rgba(0, 0, 0, 0.4);
+  --background-primary: var(--color-d-gray-100);
+  --background-primary-alt: var(--color-d-gray-110);
+  --background-secondary: var(--color-d-gray-120);
+  --background-secondary-alt: var(--color-d-gray-120);
+  --background-modifier-hover: rgba(0, 0, 0, 0.3);
+  --background-modifier-active-hover: var(--color-d-gray-70);
+  --background-modifier-border: var(--color-d-gray-80);
+  --background-modifier-border-hover: color-mix(in srgb, var(--color-d-gray-70) 40%, var(--color-d-gray-80));
+  --background-modifier-border-focus: color-mix(in srgb, var(--color-d-gray-70) 40%, var(--color-d-gray-80));
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.3);
+  --background-modifier-cover: rgba(10, 10, 10, 0.4);
+  --background-modifier-warning: var(--color-d-orange-40);
+  --background-modifier-warning-hover: var(--color-d-orange-30);
+  --background-modifier-error-rgb: var(--color-red-rgb);
+  --background-modifier-error: var(--color-d-red-40);
+  --background-modifier-error-hover: var(--color-d-red-30);
+  --background-modifier-success-rgb: var(--color-green-rgb);
+  --background-modifier-success: var(--color-d-green-30);
+  --text-normal: var(--color-d-gray-20);
+  --text-muted: var(--color-d-gray-40);
+  --text-faint: var(--color-d-gray-50);
+  --text-on-accent: var(--color-d-gray-10);
+  --text-on-accent-inverted: var(--color-d-gray-140);
+  --text-error: var(--color-d-red-30);
+  --text-warning: var(--color-d-orange-30);
+  --text-success: var(--color-d-green-30);
+  --text-selection: var(--color-d-alpha-gray);
+  --text-highlight-bg-rgb: var(--color-yellow-rgb);
+  --text-highlight-bg: var(--color-d-alpha-yellow);
+  --text-accent: var(--color-accent);
+  --text-accent-hover: var(--color-accent-2);
+  --text-selection-theme-text-color: color-mix(in srgb, currentColor 70%, white);
+  --text-selection-theme-bg: color-mix(in srgb, var(--color-d-gray-50) 30%, transparent);
+  --icon-color: color-mix(in srgb, var(--color-d-gray-60) 30%, var(--color-d-gray-50));
+  --icon-opacity: 1;
+  --icon-bg: transparent;
+  --icon-color-hover: color-mix(in srgb, var(--color-d-gray-50) 70%, var(--color-d-gray-40));
+  --icon-opacity-hover: 1;
+  --icon-bg-hover: transparent;
+  --icon-color-focused: var(--color-d-gray-50);
+  --icon-bg-pressed: transparent;
+  --icon-color-active: var(--color-d-gray-40);
+  --icon-opacity-active: 1;
+  --icon-bg-active: var(--color-d-gray-80);
+  --icon-bg-active-menu: transparent;
+  --sync-icon-working: var(--color-d-orange-40);
+  --sync-icon-working-hover: var(--color-d-orange-30);
+  --sync-icon-working-active: var(--status-bar-item-clickable-color-active);
+  --sync-icon-success: var(--color-d-green-40);
+  --sync-icon-success-hover: var(--color-d-green-30);
+  --sync-icon-success-active: var(--status-bar-item-clickable-color-active);
+  --search-icon-color: var(--icon-color);
+  --divider-color: var(--background-modifier-border);
+  --divider-color-hover: var(--background-modifier-border-hover);
+  --ribbon-slideout-background: var(--color-d-gray-110);
+  --ribbon-slideout-shadow: 8px 7px 21px -4px rgba(0, 0, 0, 0.35),
+                              0px 5px 5px -5px rgba(0, 0, 0, 0.38);
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: var(--background-modifier-border);
+  --scrollbar-active-thumb-bg: var(--background-modifier-border-hover);
+  --status-bar-floating-bg: var(--color-d-gray-110);
+  --status-bar-floating-shadow: 8px 7px 21px -4px rgba(0, 0, 0, 0.35),
+                                  0px 5px 5px -5px rgba(0, 0, 0, 0.38);
+  --status-bar-item-color: var(--color-d-gray-50);
+  --status-bar-item-color-hover: var(--color-d-gray-30);
+  --status-bar-item-bg-hover: transparent;
+  --status-bar-item-clickable-color-active: var(--color-d-gray-60);
+  --status-bar-item-clickable-bg-active: transparent;
+  --titlebar-background: var(--background-secondary);
+  --titlebar-background-focused: var(--background-secondary);
+  --titlebar-text-color: var(--color-d-gray-70);
+  --titlebar-text-color-focused: var(--color-d-gray-60);
+  --vault-profile-color: var(--vault-name-color);
+  --vault-name-color: var(--color-d-gray-40);
+  --vault-name-color-hover: var(--color-d-gray-30);
+  --vault-name-background: var(--color-d-gray-110);
+  --vault-name-border: 1px solid var(--background-modifier-border);
+  --disabled-component-opacity: 0.3;
+  --button-shadow: var(--input-shadow);
+  --button-shadow-hover: var(--input-shadow-hover);
+  --button-shadow-active: var(--input-shadow-active);
+  --button-shadow-focus: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.05),
+                          inset 0px 0px 0px 1px rgba(0, 0, 0, 0.3),
+                          inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 2px rgba(0, 0, 0, 0.24),
+                          inset 0px -2px 4px 0px rgba(0, 0, 0, 0.25),
+                          0px 4px 4px -5.6px rgba(0, 0, 0, 0.55),
+                          0px 2px 4px -2.7px rgba(0, 0, 0, 0.3),
+                          0px 2px 6px -1px rgba(0, 0, 0, 0.25),
+                          0px 0px 0px 3px var(--color-d-alpha-gray);
+  --button-accent-shadow: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.1),
+                          inset 0px 0px 0px 1px rgba(0, 0, 0, 0.3),
+                          inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 2px rgba(0, 0, 0, 0.26),
+                          inset 0px -2px 4px 0px rgba(0, 0, 0, 0.35),
+                          0px 4px 4px -5.6px rgba(0, 0, 0, 0.37),
+                          0px 2px 4px -2.7px rgba(0, 0, 0, 0.27),
+                          0px 2px 4px -1px rgba(0, 0, 0, 0.14);
+  --button-accent-shadow-hover: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.15),
+                                  inset 0px 0px 0px 1px rgba(0, 0, 0, 0.34),
+                                  inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 2px rgba(0, 0, 0, 0.26),
+                                  inset 0px -2px 4px 0px rgba(0, 0, 0, 0.35),
+                                  0px 4px 4px -5.6px rgba(0, 0, 0, 0.37),
+                                  0px 2px 4px -2.7px rgba(0, 0, 0, 0.3),
+                                  0px 2px 6px -1px rgba(0, 0, 0, 0.19);
+  --button-accent-shadow-active: var(--input-shadow-active);
+  --button-accent-shadow-focus: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.12),
+                                  inset 0px 0px 0px 1px rgba(0, 0, 0, 0.28),
+                                  inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 2px rgba(0, 0, 0, 0.11),
+                                  inset 0px -2px 4px 0px rgba(0, 0, 0, 0.2),
+                                  0px 4px 4px -5.6px rgba(0, 0, 0, 0.52),
+                                  0px 2px 4px -2.7px rgba(0, 0, 0, 0.27),
+                                  0px 2px 6px -1px rgba(0, 0, 0, 0.24),
+                                  0px 0px 0px 3px var(--color-d-alpha-gray);
+  --empty-state-action-btn-bg: var(--background-primary-alt);
+  --copy-code-btn-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.39),
+  0px 2px 4px -2px rgba(0, 0, 0, 0.39);
+  --caret-color: var(--color-d-gray-50);
+  --swatch-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.3);
+  --checkbox-marker-color: white;
+  --checkbox-color: var(--color-d-green-40);
+  --checkbox-color-hover: var(--color-d-green-30);
+  --checked-border-color: rgba(255, 255, 255, 0.15);
+  --checked-border-color-hover: rgba(255, 255, 255, 0.1);
+  --checkbox-border-color: var(--color-d-gray-60);
+  --checkbox-border-color-hover: var(--color-d-gray-50);
+  --checklist-bg: var(--color-d-gray-110);
+  --checklist-shadow-hover: 0px 0px 0px 3px rgba(0, 0, 0, 0.3);
+  --checklist-done-color: var(--color-d-gray-50);
+  --inprogress-chbx-color: hsla(31, 85%, 59%, 1);
+  --inprogress-chbx-color-hover: hsla(32, 95%, 65%, 1);
+  --inprogress-chbx-border-color: color-mix(in srgb, var(--inprogress-chbx-color) 15%, var(--color-base-60));
+  --resched-chbx-color: hsla(178, 19%, 55%, 1);
+  --sched-chbx-color: hsla(32, 10%, 58%, 1);
+  --important-chbx-color: hsla(17, 83%, 47%);
+  --important-chbx-icon-color: white;
+  --important-chbx-radius: 100%;
+  --cancelled-chbx-color: hsla(32, 10%, 58%, 1);
+  --cancelled-chbx-text-color: var(--text-faint);
+  --cancelled-chbx-text-decoration: line-through;
+  --question-chbx-color: hsla(281, 37%, 54%, 1);
+  --question-chbx-icon-color: white;
+  --star-chbx-color: hsla(40, 95%, 46%, 1);
+  --star-chbx-icon-color: white;
+  --note-chbx-color: hsla(8, 51%, 53%, 1);
+  --location-chbx-color: hsla(0, 56%, 48%, 1);
+  --info-chbx-color: hsla(178, 31%, 41%, 1);
+  --info-chbx-icon-color: white;
+  --amount-chbx-color: hsla(152, 46%, 38%, 1);
+  --amount-chbx-icon-color: white;
+  --amount-chbx-radius: 100%;
+  --quote-chbx-color: hsla(206, 47%, 48%, 1);
+  --quote-chbx-icon-color: white;
+  --idea-chbx-color: hsla(30, 72%, 62%, 1);
+  --pro-chbx-color: hsla(149, 36%, 47%, 1);
+  --con-chbx-color: hsla(12, 64%, 47%, 1);
+  --bookmark-chbx-color: hsla(21, 81%, 54%, 1);
+  --fire-chbx-color: hsla(17, 77%, 51%, 1);
+  --win-chbx-color: hsla(42, 82%, 47%, 1);
+  --key-chbx-color: hsla(40, 50%, 58%, 1);
+  --up-chbx-color: hsla(146, 38%, 51%, 1);
+  --down-chbx-color: hsla(4, 56%, 54%, 1);
+  --law-chbx-color: hsla(34, 34%, 52%, 1);
+  --language-chbx-color: hsla(7, 63%, 62%, 1);
+  --clock-chbx-color: hsla(210, 39%, 52%, 1);
+  --telephone-chbx-color: hsla(148, 48%, 42%, 1);
+  --drag-ghost-background: var(--interactive-accent);
+  --drag-ghost-text-color: var(--text-on-accent);
+  --loading-line-bg-color: var(--background-secondary);
+  --loading-line-color: var(--color-d-blue-10);
+  --loading-line-shadow: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.1);
+  --menu-item-icon-color: var(--color-d-gray-50);
+  --menu-item-bg-hover: rgba(0, 0, 0, 0.25);
+  --menu-item-icon-color-active: var(--color-d-gray-60);
+  --menu-item-color-active: var(--color-d-gray-60);
+  --menu-item-bg-active: var(--color-d-gray-130);
+  --modal-background: var(--background-primary);
+  --modal-border-color: var(--background-modifier-border-hover);
+  --settings-nav-group-title-color: var(--color-d-gray-60);
+  --settings-nav-item-text-color: var(--color-d-gray-40);
+  --settings-nav-item-text-color-hover: var(--color-d-gray-20);
+  --settings-nav-item-bg-hover: transparent;
+  --settings-nav-item-text-color-active: var(--color-d-gray-70);
+  --settings-nav-item-bg-active: var(--color-d-gray-130);
+  --settings-nav-item-active-color: var(--color-d-gray-100);
+  --community-item-flair-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.1);
+  --community-item-shadow: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.03);
+  --community-item-shadow-hover: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.1);
+  --community-item-selected-shadow: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.18),
+                                      0px 1px 3px -2.6px rgba(0, 0, 0, 0.33),
+                                      0px 2px 6px -4.2px rgba(0, 0, 0, 0.29),
+                                      0px 4px 12px -6px rgba(0, 0, 0, 0.9);
+  --nav-item-color: var(--color-d-gray-40);
+  --nav-item-color-hover: var(--color-d-gray-40);
+  --nav-item-color-active: var(--color-d-gray-40);
+  --nav-item-color-selected: var(--color-d-gray-20);
+  --nav-item-color-highlighted: var(--text-accent-hover);
+  --nav-item-background-hover: rgba(0, 0, 0, 0.125);
+  --nav-item-background-active: rgba(0, 0, 0, 0.125);
+  --nav-item-background-selected: hsla(197, 45%, 29%, 0.5);
+  --nav-item-background-selected-hover: hsla(197, 45%, 29%, 0.4);
+  --nav-indentation-guide-color: var(--indentation-guide-color);
+  --nav-collapse-icon-color: var(--collapse-icon-color);
+  --nav-collapse-icon-color-collapsed: var(--text-faint);
+  --nav-heading-color: var(--color-d-gray-50);
+  --nav-heading-color-hover: var(--color-d-gray-50);
+  --nav-heading-color-collapsed: var(--color-d-gray-50);
+  --nav-heading-color-collapsed-hover: var(--color-d-gray-50);
+  --nav-item-shadow-active: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.23);
+  --nav-file-shadow-active: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.27),
+                              inset 0px calc(-1 * var(--button-axis-offset)) 0px var(--button-axis-offset) rgba(0, 0, 0, 0.24),
+                              0px 2px 3px 0px rgba(0, 0, 0, 0.22);
+  --nav-file-tag-color: var(--color-d-gray-60);
+  --nav-file-tag-bg: transparent;
+  --collapse-icon-color: var(--color-d-gray-60);
+  --collapse-icon-color-collapsed: var(--color-d-gray-60);
+  --flair-count-color: var(--color-d-gray-60);
+  --flair-count-bg-color: var(--color-d-gray-120);
+  --indentation-guide-color: var(--background-modifier-border);
+  --indentation-guide-color-active: var(--background-modifier-border-focus);
+  --background-modifier-message: var(--color-d-gray-70);
+  --notice-color: var(--text-normal);
+  --notice-shadow: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.09),
+                      0px 2px 9px -2.1px rgba(0, 0, 0, 0.4),
+                      0px 3px 17px -4.3px rgba(0, 0, 0, 0.3),
+                      0px 7px 30px -5.5px rgba(0, 0, 0, 0.2);
+  --pill-color: var(--color-d-gray-30);
+  --pill-color-hover: var(--color-d-gray-20);
+  --pill-color-remove: var(--color-d-gray-60);
+  --pill-color-remove-hover: var(--color-d-gray-60);
+  --pill-background: rgba(0, 0, 0, 0.2);
+  --pill-background-hover: var(--pill-background);
+  --pill-border-color: color-mix(in srgb, var(--background-modifier-border) 50%, transparent);
+  --pill-border-color-hover: color-mix(in srgb, var(--background-modifier-border-hover) 50%, transparent);
+  --progress-background: var(--color-d-gray-120);
+  --progress-bar-outline: rgba(255, 255, 255, 0.1);
+  --progress-value-outline: rgba(255, 255, 255, 0.21);
+  --progress-color-1: var(--color-d-red-30);
+  --progress-color-2: var(--color-d-orange-30);
+  --progress-color-3: var(--color-d-yellow-30);
+  --progress-color-4: var(--color-d-green-40);
+  --progress-color-5: linear-gradient(45deg, var(--progress-gradient-1), var(--progress-gradient-2), var(--progress-gradient-3));
+  --progress-gradient-1: var(--color-d-red-30);
+  --progress-gradient-2: var(--color-d-yellow-20);
+  --progress-gradient-3: var(--color-d-blue-20);
+  --prompt-input-background: var(--background-primary);
+  --prompt-results-background: var(--background-primary);
+  --prompt-suggestion-color: var(--color-d-gray-40);
+  --prompt-suggestion-highlight-color: color-mix(in srgb, var(--prompt-suggestion-color) 70%, white);
+  --prompt-suggestion-color-selected: var(--color-d-gray-20);
+  --prompt-suggestion-highlight-color-selected: var(--color-d-gray-20);
+  --prompt-suggestion-background-selected: rgba(0, 0, 0, 0.1);
+  --prompt-suggestion-shadow-selected: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.14),
+                                       0px 2px 6px 0px rgba(0, 0, 0, 0.12);
+  --prompt-instructions-background: color-mix(in hsl, var(--editor-bg-color) 60%, var(--background-secondary));
+  --prompt-separator-border: 1px solid var(--color-d-gray-90);
+  --prompt-border-color: var(--background-modifier-border-focus);
+  --search-icon-color: var(--color-d-gray-60);
+  --search-clear-button-color: var(--icon-color);
+  --search-clear-button-color-hover: var(--background-modifier-error-hover);
+  --search-icon-color: var(--icon-color);
+  --slider-track-background: var(--color-d-gray-120);
+  --slider-track-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.2),
+                          0px 0px 0px 1px rgba(255, 255, 255, 0.04);
+  --slider-thumb-bg: var(--color-d-gray-20);
+  --slider-thumb-border-width: 0px;
+  --slider-thumb-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.35),
+                          inset 0pc 1px 0px 1px rgba(255, 255, 255, 0.3),
+                          inset 0px -1px 0px 1px rgba(0, 0, 0, 0.29),
+                          0px 1px 2px 0px rgba(0, 0, 0, 0.5);
+  --slider-thumb-shadow-hover: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.35),
+                                  inset 0pc 1px 0px 1px rgba(255, 255, 255, 0.3),
+                                  inset 0px -1px 0px 1px rgba(0, 0, 0, 0.29),
+                                  0px 1px 2px 0px rgba(0, 0, 0, 0.5),
+                                  0px 0px 0px 6px rgba(255, 255, 255, 0.08);
+  --tab-background-active: var(--background-primary);
+  --tab-text-color: var(--text-faint);
+  --tab-text-color-active: var(--text-muted);
+  --tab-text-color-focused: var(--text-muted);
+  --tab-text-color-focused-active: var(--text-muted);
+  --tab-text-color-focused-highlighted: var(--text-accent);
+  --tab-text-color-focused-active-current: var(--text-normal);
+  --tab-container-background: var(--background-secondary);
+  --tab-divider-color: var(--background-modifier-border-hover);
+  --tab-outline-color: var(--color-d-gray-70);
+  --tab-bg: transparent;
+  --tab-active-bg: var(--background-primary);
+  --tab-active-shadow: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.1),
+                          inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 1px rgba(0, 0, 0, 0.25),
+                          0px 1px 2px -0.1px rgba(0, 0, 0, 0.47);
+  --tab-outline-color: transparent;
+  --tab-stacked-shadow: -2.9px 0 10.5px -6.2px rgba(0, 0, 0, 0.31),
+                          -6.2px 0 3.6px -5.2px rgba(0, 0, 0, 0.27),
+                          -9.4px 0 8.4px -4.1px rgba(0, 0, 0, 0.2);
+  --background-modifier-form-field: var(--color-d-gray-130);
+  --input-shadow: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.02),
+                  inset 0px 0px 0px 1px rgba(0, 0, 0, 0.25),
+                  inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 2px rgba(0, 0, 0, 0.2),
+                  inset 0px -2px 4px 0px rgba(0, 0, 0, 0.25),
+                  0px 4px 4px -5.6px rgba(0, 0, 0, 0.55),
+                  0px 2px 4px -2.7px rgba(0, 0, 0, 0.25),
+                  0px 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --input-shadow-hover: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.06),
+                          inset 0px 0px 0px 1px rgba(0, 0, 0, 0.3),
+                          inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 2px rgba(0, 0, 0, 0.2),
+                          inset 0px -2px 4px 0px rgba(0, 0, 0, 0.25),
+                          0px 4px 4px -5.6px rgba(0, 0, 0, 0.55),
+                          0px 2px 4px -2.7px rgba(0, 0, 0, 0.3),
+                          0px 2px 6px -1px rgba(0, 0, 0, 0.25);
+  --input-shadow-active: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.45),
+                          inset 0px 0px 0px calc(1px + var(--button-inset-shadow-size)) rgba(0, 0, 0, 0.15),
+                          inset 0px 2px 8px 0px rgba(0, 0, 0, 0.57),
+                          0px 0px 0px 1px rgba(255, 255, 255, 0.02);
+  --text-input-color: var(--color-d-gray-20);
+  --text-input-color-focused: var(--color-d-gray-20);
+  --text-input-bg-active: var(--color-d-gray-140);
+  --text-input-border-color: var(--color-d-gray-140);
+  --text-input-shadow-active: inset 0px 1px 0px 0px rgba(255, 255, 255, 0.03),
+                              inset 0px -1px 0px 0px rgba(0, 0, 0, 0.39),
+                              0px 1px 6px 0px rgba(0, 0, 0, 0.37);
+  --toggle-thumb-color: var(--color-d-gray-10);
+  --toggle-bg: color-mix(in srgb, var(--color-d-gray-70) 50%, var(--color-d-gray-60));
+  --toggle-bg-enabled: var(--color-d-green-40);
+  --toggle-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.19),
+                      inset 0px 0px 0px 1px rgba(255, 255, 255, 0.09),
+                      inset 0 0 1px rgba(0, 0, 0, 0.4);
+  --toggle-shadow-hover: inset 0 6px 20px rgba(0, 0, 0, 0.28),
+                          inset 0px 0px 0px 1px rgba(255, 255, 255, 0.09),
+                          inset 0 0 1px rgba(0, 0, 0, 0.44);
+  --toggle-shadow-focus: inset 0 6px 20px rgba(0, 0, 0, 0.28),
+                          inset 0px 0px 0px 1px rgba(255, 255, 255, 0.09),
+                          inset 0 0 1px rgba(0, 0, 0, 0.44),
+                          0px 0px 0px 5px rgba(255, 255, 255, 0.08);
+  --toggle-thumb-shadow: inset 0px 1px 0px 1px rgba(255, 255, 255, 0.5),
+                          inset 0px 0px 0px 1px rgba(0, 0, 0, 0.25),
+                          0 2px 2px rgba(0, 0, 0, 0.35);
+  --tooltip-shadow: inset 0px -1px 0px 0px rgba(0, 0, 0, 0.3),
+                      0px 2px 4px -1.4px rgba(0, 0, 0, 0.3),
+                      0px 3px 10px -1.7px rgba(0, 0, 0, 0.14);
+  --active-line-bg: var(--color-base-20);
+  --editor-bg-color: var(--background-primary);
+  --editor-bgpattern-color: var(--color-d-gray-70);
+  --blockquote-border-color: var(--color-d-gray-60);
+  --blockquote-background-color: var(--color-d-alpha-gray);
+  --hr-color: var(--color-d-gray-60);
+  --callout-color-opacity: 32.5%;
+  --callout-border-opacity: 0.1;
+  --callout-icon-fold-filter: brightness(1);
+  --callout-title-color: var(--text-normal);
+  --callout-content-background: color-mix(
+                                  in srgb,
+                                  var(--background-primary-alt) 50%,
+                                  var(--editor-bg-color)
+                                  );
+  --callout-container-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.18),
+                              0px 2px 6px 0px rgba(0, 0, 0, 0.28);
+  --callout-title-shadow: inset 0px -1px 1px 0px rgba(0, 0, 0, 0.25),
+                          inset 0px 1px 1px 0px rgba(255, 255, 255, 0.1);
+  --callout-content-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.18),
+                              inset 0px calc(-1 * var(--callout-shadow-offset) - 1px) var(--callout-content-shadow-blur) 0px rgba(0, 0, 0, 0.3);
+  --embed-background: var(--embed-bg-color-mix);
+  --embed-bg-color-mix: color-mix(
+                                  in srgb,
+                                  var(--background-primary-alt) 50%,
+                                  var(--editor-bg-color)
+                                  );
+  --embed-border-top-color: var(--background-modifier-border);
+  --embed-border-end-color: var(--background-modifier-border);
+  --embed-border-bottom-color: var(--background-modifier-border);
+  --embed-border-start-color: var(--background-modifier-border);
+  --embed-title-color: var(--color-d-gray-50);
+  --embed-title-border-color: var(--background-modifier-border);
+  --embed-block-shadow-hover: none;
+  --embed-edit-btn-bg: color-mix(in srgb, var(--color-d-gray-130) 70%, transparent);
+  --embed-edit-btn-bg-hover: color-mix(in srgb, var(--color-d-gray-130) 100%, transparent);
+  --embed-edit-btn-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.5),
+  inset 0px -2px 1px 1px rgba(0, 0, 0, 0.5);
+  --embed-edit-btn-shadow-hover: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.5),
+      inset 0px -2px 1px 1px rgba(0, 0, 0, 0.5),
+      0px 1px 2px 0px rgba(0, 0, 0, 0.5);
+  --bold-color: var(--color-d-red-30);
+  --italic-color: var(--color-d-blue-20);
+  --underline-color: var(--text-normal);
+  --underline-decoration-color: color-mix(in srgb, currentColor var(--link-decoration-opacity), transparent);
+  --strikethrough-color: var(--color-d-gray-50);
+  --bold-italic-color: var(--color-d-gray-10);
+  --bold-italic-strikethrough-color: var(--color-d-gray-40);
+  --editor-border-color: var(--background-modifier-border);
+  --file-header-border: var(--file-header-border-width) solid var(--file-header-border-color);
+  --file-header-border-color: var(--background-modifier-border);
+  --breadcrumb-color: var(--color-d-gray-50);
+  --breadcrumb-color-hover: var(--color-d-gray-50);
+  --breadcrumb-bg-hover: var(--color-d-gray-80);
+  --breadcrumb-separator-color: var(--background-modifier-border);
+  --file-header-title-color: var(--color-d-gray-40);
+  --nav-folder-1-color: var(--color-d-red-30);
+  --nav-folder-1-bg-color: color-mix(in srgb, var(--color-d-alpha-red) 60%, transparent);
+  --nav-folder-1-bg-color-hover: color-mix(in srgb, var(--nav-folder-1-bg-color) 70%, transparent);
+  --nav-folder-1-collapse-color: color-mix(in srgb, var(--nav-folder-1-color) 50%, transparent);
+  --nav-folder-1-indent-color: color-mix(in srgb, var(--nav-folder-1-color) 25%, transparent);
+  --nav-folder-2-color: var(--color-d-orange-20);
+  --nav-folder-2-bg-color: color-mix(in srgb, var(--color-d-alpha-orange) 60%, transparent);
+  --nav-folder-2-bg-color-hover: color-mix(in srgb, var(--nav-folder-2-bg-color) 70%, transparent);
+  --nav-folder-2-collapse-color: color-mix(in srgb, var(--nav-folder-2-color) 50%, transparent);
+  --nav-folder-2-indent-color: color-mix(in srgb, var(--nav-folder-2-color) 25%, transparent);
+  --nav-folder-3-color: var(--color-d-yellow-20);
+  --nav-folder-3-bg-color: color-mix(in srgb, var(--color-d-alpha-yellow) 60%, transparent);
+  --nav-folder-3-bg-color-hover: color-mix(in srgb, var(--nav-folder-3-bg-color) 70%, transparent);
+  --nav-folder-3-collapse-color: color-mix(in srgb, var(--nav-folder-3-color) 50%, transparent);
+  --nav-folder-3-indent-color: color-mix(in srgb, var(--nav-folder-3-color) 25%, transparent);
+  --nav-folder-4-color: var(--color-d-green-20);
+  --nav-folder-4-bg-color: color-mix(in srgb, var(--color-d-alpha-green) 60%, transparent);
+  --nav-folder-4-bg-color-hover: color-mix(in srgb, var(--nav-folder-4-bg-color) 70%, transparent);
+  --nav-folder-4-collapse-color: color-mix(in srgb, var(--nav-folder-4-color) 50%, transparent);
+  --nav-folder-4-indent-color: color-mix(in srgb, var(--nav-folder-4-color) 25%, transparent);
+  --nav-folder-5-color: var(--color-d-blue-20);
+  --nav-folder-5-bg-color: color-mix(in srgb, var(--color-d-alpha-blue) 60%, transparent);
+  --nav-folder-5-bg-color-hover: color-mix(in srgb, var(--nav-folder-5-bg-color) 70%, transparent);
+  --nav-folder-5-collapse-color: color-mix(in srgb, var(--nav-folder-5-color) 50%, transparent);
+  --nav-folder-5-indent-color: color-mix(in srgb, var(--nav-folder-5-color) 25%, transparent);
+  --nav-folder-6-color: var(--color-d-purple-10);
+  --nav-folder-6-bg-color: color-mix(in srgb, var(--color-d-alpha-purple) 60%, transparent);
+  --nav-folder-6-bg-color-hover: color-mix(in srgb, var(--nav-folder-6-bg-color) 70%, transparent);
+  --nav-folder-6-collapse-color: color-mix(in srgb, var(--nav-folder-6-color) 50%, transparent);
+  --nav-folder-6-indent-color: color-mix(in srgb, var(--nav-folder-6-color) 25%, transparent);
+  --nav-folder-7-color: var(--color-d-red-30);
+  --nav-folder-7-bg-color: color-mix(in srgb, var(--color-d-alpha-red) 60%, transparent);
+  --nav-folder-7-bg-color-hover: color-mix(in srgb, var(--nav-folder-7-bg-color) 70%, transparent);
+  --nav-folder-7-collapse-color: color-mix(in srgb, var(--nav-folder-7-color) 50%, transparent);
+  --nav-folder-7-indent-color: color-mix(in srgb, var(--nav-folder-7-color) 25%, transparent);
+  --nav-folder-8-color: var(--color-d-orange-20);
+  --nav-folder-8-bg-color: color-mix(in srgb, var(--color-d-alpha-orange) 60%, transparent);
+  --nav-folder-8-bg-color-hover: color-mix(in srgb, var(--nav-folder-8-bg-color) 70%, transparent);
+  --nav-folder-8-collapse-color: color-mix(in srgb, var(--nav-folder-8-color) 50%, transparent);
+  --nav-folder-8-indent-color: color-mix(in srgb, var(--nav-folder-8-color) 25%, transparent);
+  --nav-folder-9-color: var(--color-d-yellow-20);
+  --nav-folder-9-bg-color: color-mix(in srgb, var(--color-d-alpha-yellow) 60%, transparent);
+  --nav-folder-9-bg-color-hover: color-mix(in srgb, var(--nav-folder-9-bg-color) 70%, transparent);
+  --nav-folder-9-collapse-color: color-mix(in srgb, var(--nav-folder-9-color) 50%, transparent);
+  --nav-folder-9-indent-color: color-mix(in srgb, var(--nav-folder-9-color) 25%, transparent);
+  --nav-folder-10-color: var(--color-d-green-20);
+  --nav-folder-10-bg-color: color-mix(in srgb, var(--color-d-alpha-green) 60%, transparent);
+  --nav-folder-10-bg-color-hover: color-mix(in srgb, var(--nav-folder-10-bg-color) 70%, transparent);
+  --nav-folder-10-collapse-color: color-mix(in srgb, var(--nav-folder-10-color) 50%, transparent);
+  --nav-folder-10-indent-color: color-mix(in srgb, var(--nav-folder-10-color) 25%, transparent);
+  --nav-folder-11-color: var(--color-d-blue-20);
+  --nav-folder-11-bg-color: color-mix(in srgb, var(--color-d-alpha-blue) 60%, transparent);
+  --nav-folder-11-bg-color-hover: color-mix(in srgb, var(--nav-folder-11-bg-color) 70%, transparent);
+  --nav-folder-11-collapse-color: color-mix(in srgb, var(--nav-folder-11-color) 50%, transparent);
+  --nav-folder-11-indent-color: color-mix(in srgb, var(--nav-folder-11-color) 25%, transparent);
+  --nav-folder-12-color: var(--color-d-purple-10);
+  --nav-folder-12-bg-color: color-mix(in srgb, var(--color-d-alpha-purple) 60%, transparent);
+  --nav-folder-12-bg-color-hover: color-mix(in srgb, var(--nav-folder-12-bg-color) 70%, transparent);
+  --nav-folder-12-collapse-color: color-mix(in srgb, var(--nav-folder-12-color) 50%, transparent);
+  --nav-folder-12-indent-color: color-mix(in srgb, var(--nav-folder-12-color) 25%, transparent);
+  --bookmark-folder-1-color: var(--nav-folder-1-color);
+  --bookmark-folder-1-bg-color: var(--nav-folder-1-bg-color);
+  --bookmark-folder-1-bg-color-hover: var(--nav-folder-1-bg-color-hover);
+  --bookmark-folder-1-collapse-color: var(--nav-folder-1-collapse-color);
+  --bookmark-folder-1-indent-color: var(--nav-folder-1-indent-color);
+  --bookmark-folder-2-color: var(--nav-folder-2-color);
+  --bookmark-folder-2-bg-color: var(--nav-folder-2-bg-color);
+  --bookmark-folder-2-bg-color-hover: var(--nav-folder-2-bg-color-hover);
+  --bookmark-folder-2-collapse-color: var(--nav-folder-2-collapse-color);
+  --bookmark-folder-2-indent-color: var(--nav-folder-2-indent-color);
+  --bookmark-folder-3-color: var(--nav-folder-3-color);
+  --bookmark-folder-3-bg-color: var(--nav-folder-3-bg-color);
+  --bookmark-folder-3-bg-color-hover: var(--nav-folder-3-bg-color-hover);
+  --bookmark-folder-3-collapse-color: var(--nav-folder-3-collapse-color);
+  --bookmark-folder-3-indent-color: var(--nav-folder-3-indent-color);
+  --bookmark-folder-4-color: var(--nav-folder-4-color);
+  --bookmark-folder-4-bg-color: var(--nav-folder-4-bg-color);
+  --bookmark-folder-4-bg-color-hover: var(--nav-folder-4-bg-color-hover);
+  --bookmark-folder-4-collapse-color: var(--nav-folder-4-collapse-color);
+  --bookmark-folder-4-indent-color: var(--nav-folder-4-indent-color);
+  --bookmark-folder-5-color: var(--nav-folder-5-color);
+  --bookmark-folder-5-bg-color: var(--nav-folder-5-bg-color);
+  --bookmark-folder-5-bg-color-hover: var(--nav-folder-5-bg-color-hover);
+  --bookmark-folder-5-collapse-color: var(--nav-folder-5-collapse-color);
+  --bookmark-folder-5-indent-color: var(--nav-folder-5-indent-color);
+  --bookmark-folder-6-color: var(--nav-folder-6-color);
+  --bookmark-folder-6-bg-color: var(--nav-folder-6-bg-color);
+  --bookmark-folder-6-bg-color-hover: var(--nav-folder-6-bg-color-hover);
+  --bookmark-folder-6-collapse-color: var(--nav-folder-6-collapse-color);
+  --bookmark-folder-6-indent-color: var(--nav-folder-6-indent-color);
+  --bookmark-folder-7-color: var(--nav-folder-7-color);
+  --bookmark-folder-7-bg-color: var(--nav-folder-7-bg-color);
+  --bookmark-folder-7-bg-color-hover: var(--nav-folder-7-bg-color-hover);
+  --bookmark-folder-7-collapse-color: var(--nav-folder-7-collapse-color);
+  --bookmark-folder-7-indent-color: var(--nav-folder-7-indent-color);
+  --bookmark-folder-8-color: var(--nav-folder-8-color);
+  --bookmark-folder-8-bg-color: var(--nav-folder-8-bg-color);
+  --bookmark-folder-8-bg-color-hover: var(--nav-folder-8-bg-color-hover);
+  --bookmark-folder-8-collapse-color: var(--nav-folder-8-collapse-color);
+  --bookmark-folder-8-indent-color: var(--nav-folder-8-indent-color);
+  --bookmark-folder-9-color: var(--nav-folder-9-color);
+  --bookmark-folder-9-bg-color: var(--nav-folder-9-bg-color);
+  --bookmark-folder-9-bg-color-hover: var(--nav-folder-9-bg-color-hover);
+  --bookmark-folder-9-collapse-color: var(--nav-folder-9-collapse-color);
+  --bookmark-folder-9-indent-color: var(--nav-folder-9-indent-color);
+  --bookmark-folder-10-color: var(--nav-folder-10-color);
+  --bookmark-folder-10-bg-color: var(--nav-folder-10-bg-color);
+  --bookmark-folder-10-bg-color-hover: var(--nav-folder-10-bg-color-hover);
+  --bookmark-folder-10-collapse-color: var(--nav-folder-10-collapse-color);
+  --bookmark-folder-10-indent-color: var(--nav-folder-10-indent-color);
+  --bookmark-folder-11-color: var(--nav-folder-11-color);
+  --bookmark-folder-11-bg-color: var(--nav-folder-11-bg-color);
+  --bookmark-folder-11-bg-color-hover: var(--nav-folder-11-bg-color-hover);
+  --bookmark-folder-11-collapse-color: var(--nav-folder-11-collapse-color);
+  --bookmark-folder-11-indent-color: var(--nav-folder-11-indent-color);
+  --bookmark-folder-12-color: var(--nav-folder-12-color);
+  --bookmark-folder-12-bg-color: var(--nav-folder-12-bg-color);
+  --bookmark-folder-12-bg-color-hover: var(--nav-folder-12-bg-color-hover);
+  --bookmark-folder-12-collapse-color: var(--nav-folder-12-collapse-color);
+  --bookmark-folder-12-indent-color: var(--nav-folder-12-indent-color);
+  --gutter-color: color-mix(in srgb, var(--color-d-gray-60) 40%, var(--color-d-gray-70));
+  --gutter-color-active: var(--color-d-gray-50);
+  --h1-color: var(--color-d-gray-10);
+  --h1-bg-color: transparent;
+  --h1-border-top-color: var(--background-modifier-border);
+  --h1-border-right-color: var(--background-modifier-border);
+  --h1-border-bottom-color: var(--background-modifier-border);
+  --h1-border-left-color: var(--background-modifier-border);
+  --h2-color: var(--color-d-gray-10);
+  --h2-bg-color: transparent;
+  --h2-border-top-color: var(--background-modifier-border);
+  --h2-border-right-color: var(--background-modifier-border);
+  --h2-border-bottom-color: var(--background-modifier-border);
+  --h2-border-left-color: var(--background-modifier-border);
+  --h3-color: var(--color-d-gray-10);
+  --h3-bg-color: transparent;
+  --h3-border-top-color: var(--background-modifier-border);
+  --h3-border-right-color: var(--background-modifier-border);
+  --h3-border-bottom-color: var(--background-modifier-border);
+  --h3-border-left-color: var(--background-modifier-border);
+  --h4-color: var(--color-d-gray-10);
+  --h4-bg-color: transparent;
+  --h4-border-top-color: var(--background-modifier-border);
+  --h4-border-right-color: var(--background-modifier-border);
+  --h4-border-bottom-color: var(--background-modifier-border);
+  --h4-border-left-color: var(--background-modifier-border);
+  --h5-color: var(--color-d-gray-10);
+  --h5-bg-color: transparent;
+  --h5-border-top-color: var(--background-modifier-border);
+  --h5-border-right-color: var(--background-modifier-border);
+  --h5-border-bottom-color: var(--background-modifier-border);
+  --h5-border-left-color: var(--background-modifier-border);
+  --h6-color: var(--color-d-gray-10);
+  --h6-bg-color: transparent;
+  --h6-border-top-color: var(--background-modifier-border);
+  --h6-border-right-color: var(--background-modifier-border);
+  --h6-border-bottom-color: var(--background-modifier-border);
+  --h6-border-left-color: var(--background-modifier-border);
+  --normal-highlight-color: var(--text-normal);
+  --normal-highlight-bg: var(--color-d-alpha-yellow);
+  --bold-highlight-color: var(--text-normal);
+  --bold-highlight-bg: var(--color-d-alpha-red);
+  --italic-highlight-color: var(--text-normal);
+  --italic-highlight-bg: var(--color-d-alpha-blue);
+  --bold-italic-highlight-color: var(--bold-italic-color);
+  --bold-italic-highlight-bg: var(--color-d-alpha-green);
+  --strikethrough-highlight-color: var(--strikethrough-color);
+  --strikethrough-highlight-bg: var(--color-d-alpha-yellow);
+  --inline-code-color: var(--color-d-red-20);
+  --inline-code-bg: var(--color-d-gray-130);
+  --inline-title-color: var(--color-d-gray-10);
+  --inline-query-bg: color-mix(in srgb, var(--background-secondary) 25%, var(--background-primary));
+  --inline-query-shadow: 0px 1px 10px 0px rgba(0, 0, 0, 0.26);
+  --kbd-color: var(--color-d-red-20);
+  --kbd-background: var(--color-d-gray-110);
+  --kbd-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.17),
+                  inset 0px calc(-1 * var(--button-inset-shadow-size)) 0px 0px rgba(0, 0, 0, 0.2);
+  --list-marker-color: var(--color-d-gray-50);
+  --list-marker-color-hover: var(--color-d-gray-30);
+  --list-marker-color-collapsed: var(--color-d-gray-40);
+  --link-ahref-color: var(--color-d-red-20);
+  --link-ahref-decoration-color: color-mix(in srgb, currentColor var(--link-decoration-opacity), transparent);
+  --link-ahref-color-hover: var(--color-d-red-10);
+  --link-ahref-decoration-color-hover: color-mix(in srgb, var(--link-ahref-color-hover) var(--link-decoration-opacity), transparent);
+  --link-unresolved-color: var(--color-d-gray-50);
+  --link-unresolved-decoration-color: color-mix(in srgb, var(--link-unresolved-color) var(--link-decoration-opacity), transparent);
+  --link-unresolved-color-hover: var(--color-d-gray-40);
+  --link-unresolved-decoration-color-hover: color-mix(in srgb, var(--link-unresolved-color-hover) var(--link-decoration-opacity), transparent);
+  --link-color: var(--color-d-yellow-20);
+  --link-decoration-color: color-mix(in srgb, var(--link-color) var(--link-decoration-opacity), transparent);
+  --link-color-hover: var(--color-d-yellow-10);
+  --link-decoration-color-hover: color-mix(in srgb, var(--link-color-hover) var(--link-decoration-opacity), transparent);
+  --link-external-color: var(--color-d-green-20);
+  --link-external-decoration-color: color-mix(in srgb, var(--link-external-color) var(--link-decoration-opacity), transparent);
+  --link-external-color-hover: var(--color-d-green-10);
+  --link-external-decoration-color-hover: color-mix(in srgb, var(--link-external-color-hover) var(--link-decoration-opacity), transparent);
+  --metadata-background: color-mix(in srgb, var(--editor-bg-color) 50%, var(--background-primary-alt));
+  --metadata-tab-background: var(--background-secondary);
+  --metadata-properties-title-color-collapsed: var(--color-d-gray-60);
+  --metadata-properties-title-color-hover: var(--color-d-gray-50);
+  --metadata-properties-title-color: var(--color-d-gray-60);
+  --metadata-input-text-color: var(--color-d-gray-40);
+  --metadata-input-background: transparent;
+  --metadata-input-background-hover: transparent;
+  --metadata-input-background-active: rgba(0, 0, 0, 0.2);
+  --metadata-label-background-active: var(--metadata-input-background-active);
+  --metadata-input-shadow-hover: none;
+  --metadata-input-shadow-active: inset 0px 0px 0px 1px var(--background-modifier-border),
+                                  0px 0px 0px 1px var(--background-modifier-border);
+  --metadata-key-input-color: var(--color-d-gray-50);
+  --metadata-key-input-color-active: var(--color-d-gray-30);
+  --metadata-divider-color: var(--background-modifier-border);
+  --metadata-divider-color-hover: transparent;
+  --metadata-divider-color-focus: transparent;
+  --pill-tag-color-1: var(--color-d-yellow-20);
+  --pill-tag-bg-1: var(--color-d-alpha-yellow);
+  --pill-tag-color-2: var(--color-d-red-20);
+  --pill-tag-bg-2: var(--color-d-alpha-red);
+  --pill-tag-color-3: var(--color-d-blue-20);
+  --pill-tag-bg-3: var(--color-d-alpha-blue);
+  --pill-tag-shadow-hover: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.05);
+  --yaml-base-color: var(--color-d-red-20);
+  --yaml-def-meta-color: var(--color-d-gray-50);
+  --yaml-atom-color: var(--color-d-blue-10);
+  --yaml-keyword-color: var(--color-d-yellow-30);
+  --yaml-number-color: var(--color-d-red-20);
+  --yaml-string-color: var(--color-d-yellow-30);
+  --table-background: var(--color-d-gray-120);
+  --table-header-background: var(--color-d-gray-130);
+  --table-header-background-hover: var(--table-header-background);
+  --table-column-alt-background: var(--color-d-gray-130);
+  --tag-color: var(--color-d-blue-30);
+  --tag-color-hover: var(--color-d-blue-20);
+  --tag-background: rgba(0, 0, 0, 0.3);
+  --tag-background-hover: rgba(0, 0, 0, 0.2);
+  --tag-border-width: 1px;
+  --tag-border-color: rgba(0, 0, 0, 0.25);
+  --tag-border-color-hover: rgba(0, 0, 0, 0.35);
+  --tag-shadow: inset 0px -0.1em 0px 0px rgba(0, 0, 0, 0.2);
+  --tag-shadow-hover: inset 0px -0.1em 0px 0px rgba(0, 0, 0, 0.2),
+                      0px 0px 0px 3px rgba(0, 0, 0, 0.15);
+  --tag-shadow-active: inset 0px -0.1em 0px 0px rgba(0, 0, 0, 0.2);
+  --canvas-background: var(--editor-bg-color);
+  --canvas-color-1: rgb(var(--color-red-rgb));
+  --canvas-color-2: rgb(var(--color-orange-rgb));
+  --canvas-color-3: rgb(var(--color-yellow-rgb));
+  --canvas-color-4: rgb(var(--color-green-rgb));
+  --canvas-color-5: rgb(var(--color-blue-rgb));
+  --canvas-color-6: rgb(var(--color-purple-rgb));
+  --canvas-icon-color: var(--color-d-gray-50);
+  --canvas-icon-color-hover: var(--color-d-gray-30);
+  --canvas-icon-color-disabled: var(--color-d-gray-70);
+  --canvas-menu-bg: color-mix(in srgb, var(--color-d-gray-90) 60%, var(--color-d-gray-100));
+  --canvas-menu-bg-hover: color-mix(in srgb, var(--color-d-gray-90) 10%, var(--color-d-gray-100));
+  --canvas-menu-border: 1px solid var(--background-modifier-border);
+  --canvas-menu-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.14),
+                          0px 1px 4px -2.1px rgba(0, 0, 0, 0.22),
+                          0px 2px 8px -1.2px rgba(0, 0, 0, 0.15);
+  --graph-node: var(--color-d-blue-30);
+  --graph-node-unresolved: var(--color-d-yellow-20);
+  --graph-node-unresolved-opacity: 1;
+  --graph-node-tag: var(--color-d-red-30);
+  --graph-node-attachment: var(--color-d-green-30);
+  --graph-node-focused: var(--color-d-gray-20);
+  --graph-node-highlight-fill: var(--color-d-gray-30);
+  --graph-node-highlight-line: var(--color-d-gray-60);
+  --graph-text: var(--color-d-gray-50);
+  --graph-line: var(--background-modifier-border);
+  --graph-arrow: var(--color-d-gray-50);
+  --search-result-background: var(--background-primary-alt);
+  --search-result-background-hover: color-mix(in srgb, var(--color-d-gray-130) 50%, var(--color-d-gray-140));
+  --search-result-dest-file-color: var(--color-d-gray-50);
+  --search-result-dest-file-bg: var(--color-d-gray-120);
+  --search-result-dest-file-icon-color: var(--color-d-gray-70);
+  --search-result-dest-file-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.3),
+                                      inset 0px -2px 0px 0px rgba(0, 0, 0, 0.25);
+  --search-result-dest-file-bg-hover: var(--color-d-gray-140);
+  --search-result-dest-file-shadow-hover: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.3),
+                                      inset 0px -2px 0px 0px rgba(0, 0, 0, 0.25),
+                                      0px 2px 3px 0px rgba(0, 0, 0, 0.29);
+  --kanban-lane-bg: color-mix(in srgb, var(--background-primary-alt) 50%, var(--background-secondary));
+  --kanban-lane-border: 1px solid color-mix(in srgb, var(--color-d-gray-90) 40%, var(--color-d-gray-100));
+  --kanban-lane-shadow: none;
+  --kanban-title-text-input-color: var(--text-normal);
+  --kanban-title-count-color: var(--color-d-gray-40);
+  --kanban-title-count-bg: var(--color-d-gray-80);
+  --kanban-item-bg: var(--color-d-gray-90);
+  --kanban-item-border: none;
+  --kanban-item-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.4),
+                          inset 0px 1px 0px 0px rgba(255, 255, 255, 0.19),
+                          inset 0px -1px 0px 1px rgba(0, 0, 0, 0.06),
+                          0px 2px 2px 0px rgba(0, 0, 0, 0.13);
+  --kanban-drag-item-border: none;
+  --kanban-drag-item-shadow: 0px 8.3px 22.8px -9px rgba(0, 0, 0, 0.49),
+                              0px 6.2px 10.1px -4.2px rgba(0, 0, 0, 0.52),
+                              0px 2.1px 6.8px -3.2px rgba(0, 0, 0, 0.59);
+  --kanban-new-item-color: var(--text-faint);
+  --kanban-new-item-color-hover: var(--text-muted);
+  --kanban-new-item-bg: transparent;
+  --kanban-new-item-bg-hover: var(--color-d-gray-100);
+  --kanban-new-item-shadow: none;
+  --kanban-new-item-shadow-hover: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.22),
+                                  0px 2px 4px 0px rgba(0, 0, 0, 0.14);
+  --style-settings-container-bg: color-mix(in srgb, var(--background-primary-alt) 50%, transparent);
+  --pcr-btn-shadow: inset 0px 0px 0px 1.5px rgba(255, 255, 255, 0.2);
+  --color-d-gray-10: hsla(55, 100%, 100%, 1);
+  --color-d-gray-20: hsla(44, 0%, 82%, 1);
+  --color-d-gray-30: hsla(200, 1%, 78%, 1);
+  --color-d-gray-40: hsla(200, 2%, 71%, 1);
+  --color-d-gray-50: hsla(210, 1%, 60%, 1);
+  --color-d-gray-60: hsla(206, 4%, 39%, 1);
+  --color-d-gray-70: hsla(206, 4%, 32%, 1);
+  --color-d-gray-80: hsla(206, 5%, 28%, 1);
+  --color-d-gray-90: hsla(200, 5%, 23%, 1);
+  --color-d-gray-100: hsla(206, 7%, 19%, 1);
+  --color-d-gray-110: hsla(200, 5%, 23%, 1);
+  --color-d-gray-120: hsla(206, 7%, 19%, 1);
+  --color-d-gray-130: hsla(210, 7%, 16%, 1);
+  --color-d-gray-140: hsla(204, 7%, 15%, 1);
+  --color-d-alpha-gray: hsla(210, 1%, 60%, 0.2);
+  --color-d-red-10: hsla(1, 100%, 74%, 1);
+  --color-d-red-20: hsla(0, 98%, 70%, 1);
+  --color-d-red-30: hsla(360, 82%, 65%, 1);
+  --color-d-red-40: hsla(358, 65%, 56%, 1);
+  --color-d-alpha-red: hsla(0, 98%, 70%, 0.2);
+  --color-d-orange-10: hsla(26, 82%, 73%, 1);
+  --color-d-orange-20: hsla(26, 64%, 66%, 1);
+  --color-d-orange-30: hsla(26, 55%, 61%, 1);
+  --color-d-orange-40: hsla(26, 44%, 52%, 1);
+  --color-d-alpha-orange: hsla(26, 64%, 66%, 0.2);
+  --color-d-yellow-10: hsla(39, 54%, 73%, 1);
+  --color-d-yellow-20: hsla(39, 45%, 68%, 1);
+  --color-d-yellow-30: hsla(39, 38%, 63%, 1);
+  --color-d-yellow-40: hsla(39, 29%, 53%, 1);
+  --color-d-alpha-yellow: hsla(39, 45%, 68%, 0.2);
+  --color-d-green-10: hsla(126, 71%, 80%, 1);
+  --color-d-green-20: hsla(127, 45%, 68%, 1);
+  --color-d-green-30: hsla(127, 31%, 54%, 1);
+  --color-d-green-40: hsla(128, 29%, 49%, 1);
+  --color-d-alpha-green: hsla(127, 45%, 68%, 0.2);
+  --color-d-blue-10: hsla(205, 87%, 64%, 1);
+  --color-d-blue-20: hsla(205, 76%, 58%, 1);
+  --color-d-blue-30: hsla(204, 68%, 47%, 1);
+  --color-d-blue-40: hsla(202, 100%, 33%, 1);
+  --color-d-alpha-blue: hsla(205, 76%, 58%, 0.2);
+  --color-d-purple-10: hsla(265, 96%, 87%, 1);
+  --color-d-purple-20: hsla(265, 42%, 72%, 1);
+  --color-d-purple-30: hsla(265, 33%, 65%, 1);
+  --color-d-purple-40: hsla(265, 30%, 62%, 1);
+  --color-d-alpha-purple: hsla(265, 42%, 72%, 0.2);
+  --alternating-color-1: hsla(360, 82%, 65%, 1);
+  --alternating-color-1-hover-active: hsla(358, 65%, 56%, 1);
+  --alternating-color-2: hsla(39, 38%, 63%, 1);
+  --alternating-color-2-hover-active: hsla(39, 29%, 53%, 1);
+  --alternating-color-3: hsla(204, 68%, 47%, 1);
+  --alternating-color-3-hover-active: hsla(202, 100%, 33%, 1);
+  --color-gray-rgb: 152, 153, 154;
+  --color-gray: hsla(210, 1%, 60%, 1);
+  --color-red-rgb: 253, 106, 105;
+  --color-red: hsla(0, 98%, 70%, 1);
+  --color-orange-rgb: 224, 160, 112;
+  --color-orange: hsla(26, 64%, 66%, 1);
+  --color-yellow-rgb: 210, 184, 137;
+  --color-yellow: hsla(39, 45%, 68%, 1);
+  --color-green-rgb: 137, 210, 145;
+  --color-green: hsla(127, 45%, 68%, 1);
+  --color-cyan-rgb: 124, 196, 196;
+  --color-cyan: hsla(180, 38%, 63%, 1);
+  --color-blue-rgb: 68, 162, 229;
+  --color-blue: hsla(205, 76%, 58%, 1);
+  --color-purple-rgb: 179, 154, 214;
+  --color-purple: hsla(265, 42%, 72%, 1);
+  --color-pink-rgb: 217, 143, 176;
+  --color-pink: hsla(333, 49%, 71%, 1);
+  --nav-item-background-selected: hsla(205, 58%, 32%, 0.5);
+  --nav-item-background-selected-hover: hsla(205, 58%, 32%, 0.4);
+  --callout-rgb-general: rgb(140, 177, 177);
+  --callout-rgb-note: rgb(192, 158, 133);
+  --callout-rgb-summary: rgb(210, 184, 137);
+  --callout-rgb-abstract: rgb(68, 162, 229);
+  --callout-rgb-tldr: rgb(217, 143, 176);
+  --callout-rgb-info: rgb(68, 162, 229);
+  --callout-rgb-todo: rgb(68, 162, 229);
+  --callout-rgb-tip: rgb(124, 196, 196);
+  --callout-rgb-hint: rgb(124, 196, 196);
+  --callout-rgb-important: rgb(253, 106, 105);
+  --callout-rgb-success: rgb(137, 210, 145);
+  --callout-rgb-check: rgb(137, 210, 145);
+  --callout-rgb-done: rgb(137, 210, 145);
+  --callout-rgb-question: rgb(68, 162, 229);
+  --callout-rgb-help: rgb(224, 160, 112);
+  --callout-rgb-faq: rgb(68, 162, 229);
+  --callout-rgb-warning: rgb(224, 160, 112);
+  --callout-rgb-caution: rgb(224, 160, 112);
+  --callout-rgb-attention: rgb(224, 160, 112);
+  --callout-rgb-fail: rgb(253, 106, 105);
+  --callout-rgb-missing: rgb(253, 106, 105);
+  --callout-rgb-danger: rgb(253, 106, 105);
+  --callout-rgb-error: rgb(253, 106, 105);
+  --callout-rgb-bug: rgb(179, 154, 214);
+  --callout-rgb-example: rgb(212, 132, 129);
+  --callout-rgb-quote: rgb(146, 184, 150);
+  --callout-rgb-cite: rgb(184, 170, 146);
+  --inprogress-chbx-color: hsla(39, 45%, 68%, 1);
+  --resched-chbx-color: hsla(180, 38%, 63%, 1);
+  --sched-chbx-color: hsla(210, 1%, 60%, 1);
+  --important-chbx-color: hsla(26, 64%, 66%, 1);
+  --cancelled-chbx-color: hsla(210, 1%, 60%, 1);
+  --question-chbx-color: hsla(265, 42%, 72%, 1);
+  --star-chbx-color: hsla(39, 45%, 68%, 1);
+  --note-chbx-color: hsla(0, 98%, 70%, 1);
+  --location-chbx-color: hsla(0, 98%, 70%, 1);
+  --info-chbx-color: hsla(180, 38%, 63%, 1);
+  --amount-chbx-color: hsla(127, 45%, 68%, 1);
+  --quote-chbx-color: hsla(205, 76%, 58%, 1);
+  --idea-chbx-color: hsla(26, 64%, 66%, 1);
+  --pro-chbx-color: hsla(127, 45%, 68%, 1);
+  --con-chbx-color: hsla(0, 98%, 70%, 1);
+  --bookmark-chbx-color: hsla(26, 64%, 66%, 1);
+  --fire-chbx-color: hsla(26, 64%, 66%, 1);
+  --clock-chbx-color: hsla(205, 76%, 58%, 1);
+  --down-chbx-color: hsla(0, 98%, 70%, 1);
+  --up-chbx-color: hsla(127, 45%, 68%, 1);
+  --key-chbx-color: hsla(39, 45%, 68%, 1);
+  --law-chbx-color: hsla(265, 42%, 72%, 1);
+  --language-chbx-color: hsla(205, 76%, 58%, 1);
+  --telephone-chbx-color: hsla(180, 38%, 63%, 1);
+  --win-chbx-color: hsla(39, 45%, 68%, 1);
+  --inprogress-chbx-color-hover: hsla(39, 45%, 73%, 1);
+  --background-modifier-error: hsla(359, 68%, 58%, 1);
+  --background-modifier-error-hover: hsla(360, 82%, 65%, 1);
+  --accent-h: 359;
+  --accent-s: 68%;
+  --accent-l: 58%;
+  --nav-folder-color: var(--nav-item-color);
+  --nav-folder-bg-color-hover: var(--nav-item-background-hover);
+  --nav-folder-collapse-color: var(--nav-collapse-icon-color);
+  --bases-table-header-background: var(--table-header-background);
+  --bases-table-header-background-hover: color-mix(in srgb, var(--table-header-background), var(--text-normal) 6%);
+  --bases-table-summary-background: var(--table-header-background);
+  --bases-table-summary-background-hover: var(--bases-table-header-background-hover);
+  --bases-table-row-background-hover: color-mix(in srgb, var(--table-header-background) 50%, var(--table-background));
+  --bases-cards-background: var(--kanban-item-bg);
+  --bases-cards-cover-background: var(--table-header-background);
+  --bases-kanban-column-background: var(--kanban-lane-bg);
+  --bases-kanban-card-background: var(--kanban-item-bg);
+  --bases-kanban-cover-background: var(--table-header-background);
+  --titlebar-background: var(--color-d-gray-120);
+  background-color: var(--color-d-gray-120);
+  color: var(--text-normal);
+}
+
+body.theme-light.palette-bear.is-mobile :is(.is-left-sidedock-open > .workspace-ribbon:is(.mod-left, .mod-primary), .workspace-split.mod-left-split, .workspace-drawer.mod-left) {
+  --color-base-00: var(--color-d-gray-140);
+  --color-base-10: var(--color-d-gray-100);
+  --color-base-20: var(--color-d-gray-90);
+  --tag-background: rgba(0, 0, 0, 0.3);
+  --search-result-background: var(--background-primary-alt);
+  --background-modifier-form-field: var(--color-d-gray-130);
+  --background-modifier-cover: rgba(10, 10, 10, 0.4);
+  --background-modifier-hover: rgba(0, 0, 0, 0.3);
+  --settings-home-background: var(--background-primary);
+  --mobile-sidebar-background: var(--background-secondary);
+  --nav-item-color: var(--text-muted);
+  --mobile-sidebar-left-shadow: 5px 0px 14px -0.6px rgba(0, 0, 0, 0.29),
+                                  10px 0px 20px -4.9px rgba(0, 0, 0, 0.22);
+  --mobile-sidebar-right-shadow: -5px 0px 14px -0.6px rgba(0, 0, 0, 0.29),
+                                  -10px 0px 20px -4.9px rgba(0, 0, 0, 0.22);
+  --mobile-sidebar-tablet-shadow: 0px 2px 6px -0.3px rgba(0, 0, 0, 0.2),
+                                  0px 5px 14px -0.6px rgba(0, 0, 0, 0.19),
+                                  0px 10px 20px -4.9px rgba(0, 0, 0, 0.12);
+  --mobile-toolbar-bg: color-mix(in srgb, var(--editor-bg-color) 50%, var(--background-primary-alt));
+  --navbar-shadow: 0px 4px 20px 0px rgba(0, 0, 0, 0.4),
+                      0px 1px 4px 0px rgba(0, 0, 0, 0.3);
+  --pull-down-action-shadow: inset 0px 0px 0px 1px rgba(255, 255, 255, 0.09),
+                              0px 2px 9px -2.1px rgba(0, 0, 0, 0.4),
+                              0px 3px 17px -4.3px rgba(0, 0, 0, 0.3),
+                              0px 7px 30px -5.5px rgba(0, 0, 0, 0.2);
+}
+
+body.theme-light.palette-bear.is-tablet :is(.is-left-sidedock-open > .workspace-ribbon:is(.mod-left, .mod-primary), .workspace-split.mod-left-split, .workspace-drawer.mod-left) {
+  --titlebar-background: var(--background-secondary);
+  --titlebar-background-focused: var(--background-secondary);
+  --interactive-normal: var(--color-d-gray-120);
+  --interactive-hover: color-mix(in hsl, var(--color-d-gray-100) 50%, var(--interactive-normal));
+  --modal-background: var(--background-primary);
+}
+
+body.theme-light.palette-bear :is(.is-left-sidedock-open > .workspace-ribbon:is(.mod-left, .mod-primary), .workspace-split.mod-left-split, .workspace-drawer.mod-left) #calendar-container {
+  --color-dot: var(--color-d-blue-20);
+  --color-arrow: var(--color-d-gray-60);
+  --color-arrow-hover: var(--color-d-gray-40);
+  --color-arrow-active: var(--color-d-gray-30);
+  --color-button: var(--color-l-gray-30);
+  --pmr-cal-month-color: var(--color-d-gray-30);
+  --pmr-cal-year-color: var(--color-d-gray-50);
+  --color-text-heading: var(--color-d-gray-50);
+  --color-text-day: var(--color-d-gray-40);
+  --color-text-today: var(--color-d-gray-20);
+  --color-text-weeknum: var(--color-d-gray-60);
+  --pmr-cal-day-shadow: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.25);
+  --pmr-cal-day-shadow-hover: inset 0px 0px 0px 1px rgba(0, 0, 0, 0.25),
+                              0px 0px 4px 0px rgba(0, 0, 0, 0.2);
+  --pmr-cal-day-color-active: var(--color-d-gray-50);
+  --pmr-cal-day-dot-opacity-active: 0.5;
+  --pmr-cal-day-background-active: var(--color-d-gray-140);
+  --pmr-cal-active-day-color: var(--color-d-gray-10);
+  --pmr-cal-active-day-background: rgba(0, 0, 0, 0.15);
+  --pmr-cal-active-day-shadow: var(--nav-file-shadow-active);
 }
 
 /*────────── Use Palette Accent ──────────*/
@@ -4622,7 +6174,7 @@ body.theme-light.palette-accent.palette-everforest {
 body.theme-light.palette-accent.palette-rosepine {
   --accent-h: 268 !important;
   --accent-s: 21% !important;
-  --accent-l: 54% !important;
+  --accent-l: 53% !important;
   --text-on-accent: var(--color-l-gray-10) !important;
 }
 
@@ -4639,6 +6191,22 @@ body.theme-light.palette-accent.palette-ios {
   --accent-h: 211 !important;
   --accent-s: 100% !important;
   --accent-l: 50% !important;
+  --text-on-accent: var(--color-l-gray-10) !important;
+}
+
+/* Keep, light */
+body.theme-light.palette-accent.palette-keep {
+  --accent-h: 41 !important;
+  --accent-s: 100% !important;
+  --accent-l: 33% !important;
+  --text-on-accent: var(--color-l-gray-10) !important;
+}
+
+/* Bear, light */
+body.theme-light.palette-accent.palette-bear {
+  --accent-h: 359 !important;
+  --accent-s: 68% !important;
+  --accent-l: 58% !important;
   --text-on-accent: var(--color-l-gray-10) !important;
 }
 
@@ -4667,7 +6235,7 @@ body.theme-dark.palette-accent {
 }
 
 /* Everforest, dark */
-body.theme-dark.palette-accent.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.palette-everforest:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.palette-accent.dark-palette-everforest {
   --accent-h: 83 !important;
   --accent-s: 34% !important;
@@ -4676,16 +6244,16 @@ body.theme-dark.palette-accent.dark-palette-everforest {
 }
 
 /* Rosé Pine, dark */
-body.theme-dark.palette-accent.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.palette-rosepine:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.palette-accent.dark-palette-rosepine {
   --accent-h: 267 !important;
   --accent-s: 57% !important;
-  --accent-l: 56% !important;
+  --accent-l: 57% !important;
   --text-on-accent: var(--color-d-gray-10) !important;
 }
 
 /* Flexoki, dark */
-body.theme-dark.palette-accent.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.palette-flexoki:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.palette-accent.dark-palette-flexoki {
   --accent-h: 329 !important;
   --accent-s: 54% !important;
@@ -4694,7 +6262,7 @@ body.theme-dark.palette-accent.dark-palette-flexoki {
 }
 
 /* iOS, dark */
-body.theme-dark.palette-accent.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.palette-ios:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.palette-accent.dark-palette-ios {
   --accent-h: 210 !important;
   --accent-s: 100% !important;
@@ -4702,8 +6270,26 @@ body.theme-dark.palette-accent.dark-palette-ios {
   --text-on-accent: var(--color-d-gray-10) !important;
 }
 
+/* Keep, dark */
+body.theme-dark.palette-accent.palette-keep:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-keep {
+  --accent-h: 41 !important;
+  --accent-s: 100% !important;
+  --accent-l: 32% !important;
+  --text-on-accent: var(--color-d-gray-10) !important;
+}
+
+/* Bear, dark */
+body.theme-dark.palette-accent.palette-bear:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.dark-palette-bear {
+  --accent-h: 359 !important;
+  --accent-s: 68% !important;
+  --accent-l: 55% !important;
+  --text-on-accent: var(--color-d-gray-10) !important;
+}
+
 /* Kanagawa · Sakura, dark */
-body.theme-dark.palette-accent.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.palette-kanagawa-sakura:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.palette-accent.dark-palette-kanagawa-sakura {
   --accent-h: 341 !important;
   --accent-s: 48% !important;
@@ -4712,7 +6298,7 @@ body.theme-dark.palette-accent.dark-palette-kanagawa-sakura {
 }
 
 /* Kanagawa · Crystal, dark */
-body.theme-dark.palette-accent.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
+body.theme-dark.palette-accent.palette-kanagawa-crystal:not(.dark-palette-classic):not(.dark-palette-everforest):not(.dark-palette-rosepine):not(.dark-palette-flexoki):not(.dark-palette-ios):not(.dark-palette-keep):not(.dark-palette-bear):not(.dark-palette-kanagawa-sakura):not(.dark-palette-kanagawa-crystal),
 body.theme-dark.palette-accent.dark-palette-kanagawa-crystal {
   --accent-h: 220 !important;
   --accent-s: 54% !important;

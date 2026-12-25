@@ -38,6 +38,8 @@
 > - Light mode: Kanagawa · Sakura's paper is a pale blossom pink, Kanagawa · Crystal's a soft grey-blue, instead of the shared yellow
 > - Dark mode follows suit: Everforest a deep green, Rosé Pine a warm dark brown with warm text, Kanagawa · Sakura a deep plum with pinkish text, Kanagawa · Crystal a soft slate blue; borders, inactive tabs and icons keep that tint instead of fading to grey
 > - **Dark Mode Palette** option (under Color Palette): pick a different palette for dark mode, e.g. Flexoki by day and Kanagawa · Crystal at night. Defaults to the same palette as light mode
+> - New palettes: **Keep** (white page with pale yellow sidebars, dark sticky-note gold, yellow accent) and **Bear** (white page beside a dark graphite left sidebar, graphite in dark mode, red accent), after Google Keep and Bear
+> - Darker, more distinct dark modes: Everforest forest green, Rosé Pine its own "main" night purple (was brown), Kanagawa · Sakura wine, Kanagawa · Crystal navy. More colour in the light modes of Rosé Pine, Sakura and especially Crystal
 
 ![Primary for Obsidian Overview](https://github.com/primary-theme/obsidian/blob/main/assets/obsidian-overview-header.png)
 <h1 align="center">Primary for <a href="https://obsidian.md">Obsidian</a></h1>

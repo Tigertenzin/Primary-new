@@ -31,10 +31,9 @@ const OUT = path.join(ROOT, 'src/scss/10_foundations/palettes/_palettes.scss');
 /*  Kanagawa (rebelot/kanagawa.nvim): Lotus for light, Wave for dark. Shared
     by the two Kanagawa entries, which differ in their accent, tab colours
     and light paper: instead of Lotus's yellow paper (#f2ecbc), Sakura gets
-    a pale blossom pink and Crystal a pale blue-white, each tinted towards
-    its accent (Crystal kept soft, with a lower tint). Dark mode follows the
-    same idea: Sakura a deep plum with pinkish text, Crystal a soft slate
-    blue instead of Wave's sumiInk; s0 is a lighter version of the same paper. fg0 in Wave is a
+    a pale blossom pink and Crystal a pale blue, each tinted towards its
+    accent. Dark mode follows the same idea: Sakura a deep wine with pinkish
+    text, Crystal a navy instead of Wave's sumiInk; s0 is a lighter version of the same paper. fg0 in Wave is a
     slightly brighter fujiWhite. */
 const KANAGAWA = {
     light: { s0: '#fefcf0', bg: '#faf6df', fg: '#545464', fg0: '#43436c', tint: 0.7,
@@ -62,6 +61,8 @@ const kanagawa = (label, light, dark, tabs, paper, night) => ({
                build-up of colour with depth
       greys    (optional) extra fixed grey steps, { step: colour }
     Per palette:
+      sidebar  (optional) a dark left sidebar in light mode: overrides to the
+               palette's dark colours, used only there
       tabs     the three colours active tabs rotate through (Primary Classic:
                yellow, red, blue), picked from the palette's signature
                colours, accent first                                       */
@@ -74,7 +75,7 @@ export const PALETTES = {
                  red: '#f85552', orange: '#f57d26', yellow: '#dfa000', green: '#8da101',
                  cyan: '#35a77c', blue: '#3a94c5', purple: '#df69ba', pink: '#df69ba',
                  accent: '#8da101' },
-        dark:  { s0: '#141c14', bg: '#222c22', tint: 0.7, fg: '#d3c6aa', fg0: '#e7dcc4',
+        dark:  { s0: '#08140b', bg: '#0f2114', tint: 0.7, fg: '#d3c6aa', fg0: '#e7dcc4',
                  red: '#e67e80', orange: '#e69875', yellow: '#dbbc7f', green: '#a7c080',
                  cyan: '#83c092', blue: '#7fbbb3', purple: '#d699b6', pink: '#d699b6',
                  accent: '#a7c080' },
@@ -85,13 +86,15 @@ export const PALETTES = {
         // its orange is a pink-rose; warnings use gold, as Rosé Pine itself does
         warning: 'yellow',
         // Rosé Pine has no green: pine (teal) stands in for it, foam for blue
-        // Paper: peach in light mode, a warm dark brown in dark (instead of
-        // Rosé Pine's purple base), with warm text to match
-        light: { s0: '#fffaf6', bg: '#fdf0e7', fg: '#575279', fg0: '#464261', tint: 0.7,
+        // Paper: peach in light mode, Rosé Pine "main" (its darkest variant)
+        // in dark, with that variant's own greys: base for the page, _nc for
+        // the sidebars, overlay to subtle for borders, icons and faint text
+        light: { s0: '#fff8f1', bg: '#fdece0', fg: '#575279', fg0: '#464261', tint: 0.7,
                  red: '#b4637a', orange: '#d7827e', yellow: '#ea9d34', green: '#286983',
                  cyan: '#56949f', blue: '#56949f', purple: '#907aa9', pink: '#d7827e',
                  accent: '#907aa9' },
-        dark:  { s0: '#201711', bg: '#32261f', fg: '#e5d4c8', fg0: '#f5e8e0', tint: 0.7,
+        dark:  { s0: '#110f18', bg: '#191724', fg: '#e0def4', fg0: '#f0effa',
+                 greys: { 120: '#16141f', 90: '#1f1d2e', 80: '#26233a', 70: '#403d52', 60: '#524f67', 50: '#6e6a86', 40: '#908caa' },
                  red: '#eb6f92', orange: '#ebbcba', yellow: '#f6c177', green: '#31748f',
                  cyan: '#9ccfd8', blue: '#9ccfd8', purple: '#c4a7e7', pink: '#ebbcba',
                  accent: '#c4a7e7' },
@@ -128,12 +131,48 @@ export const PALETTES = {
                  cyan: '#40c8e0', blue: '#0a84ff', purple: '#bf5af2', pink: '#ff375f',
                  accent: '#0a84ff' },
     },
+    keep: {
+        label: 'Keep',
+        tabs: ['yellow', 'green', 'blue'],
+        // Google Keep: a white page with Google's near-black text and pale
+        // yellow sidebars (light), a very dark sticky-note gold (dark).
+        // Accent: Keep's yellow, darkened so the button text reads.
+        light: { s0: '#ffffff', bg: '#ffffff', fg: '#202124', fg0: '#121316',
+                 greys: { 30: '#fffbef', 40: '#fef7e0', 60: '#ece5cf', 70: '#c9c3b1', 80: '#9b978b', 100: '#5f6368' },
+                 red: '#ea4335', orange: '#fa7b17', yellow: '#fbbc04', green: '#34a853',
+                 cyan: '#129eaf', blue: '#4285f4', purple: '#a142f4', pink: '#f538a0',
+                 accent: '#c98a00' },
+        dark:  { s0: '#171102', bg: '#261d05', fg: '#e8e3d0', fg0: '#fbf7e6', tint: 0.7,
+                 red: '#f28b82', orange: '#fcad70', yellow: '#fbbc04', green: '#81c995',
+                 cyan: '#78d9ec', blue: '#8ab4f8', purple: '#c58af9', pink: '#ff8bcb',
+                 accent: '#c98a00' },
+    },
+    bear: {
+        label: 'Bear',
+        tabs: ['red', 'yellow', 'blue'],
+        // Bear's Red Graphite (light) and Dark Graphite (dark, with Red
+        // Graphite's accent). As in Bear, the dark sidebars are lighter than
+        // the page, so steps 110-130 are pinned above the background. In
+        // light mode the left sidebar is dark graphite, also as in Bear.
+        sidebar: { bg: '#2e3235', s0: '#232628', fg: '#d1d1d1', fg0: '#ffffff',
+                   greys: { 130: '#25282b', 120: '#2e3235', 110: '#383c3e', 90: '#383c3e', 80: '#44484b', 70: '#4d5154', 60: '#606467', 50: '#98999a', 40: '#b4b6b7' } },
+        light: { s0: '#ffffff', bg: '#ffffff', fg: '#444444', fg0: '#2b2b2d',
+                 greys: { 30: '#f8f8f8', 40: '#f3f5f7', 50: '#e4e5e6', 60: '#d9d9d9' },
+                 red: '#dd4c4f', orange: '#d9772b', yellow: '#a2920e', green: '#3ca414',
+                 cyan: '#2f9a9a', blue: '#3b82c4', purple: '#8a63b8', pink: '#c9528a',
+                 accent: '#dd4c4f' },
+        dark:  { s0: '#17181a', bg: '#1d1e1f', fg: '#dfe0e0', fg0: '#f4f4f4',
+                 greys: { 130: '#252627', 120: '#2c2d2f', 110: '#252627', 90: '#333436', 80: '#3a3c3e', 70: '#454647', 60: '#535354', 50: '#7b7c7c', 40: '#a2a3a4' },
+                 red: '#dd4c4f', orange: '#e0a070', yellow: '#d2b889', green: '#89d291',
+                 cyan: '#7cc4c4', blue: '#44a2e5', purple: '#b39ad6', pink: '#d98fb0',
+                 accent: '#dd4c4f' },
+    },
     'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue'],
-                                    { s0: '#fff8fa', bg: '#fbeef2' },
-                                    { s0: '#21161a', bg: '#332429', fg: '#e6d1d8', fg0: '#f6e6ec', tint: 0.7 }),
+                                    { s0: '#fff7f9', bg: '#fceaf0' },
+                                    { s0: '#170b10', bg: '#251219', fg: '#e6d1d8', fg0: '#f6e6ec', tint: 0.7 }),
     'kanagawa-crystal': kanagawa('Kanagawa · Crystal', '#4d699b', '#7e9cd8', ['blue', 'pink', 'yellow'],
-                                    { s0: '#fafbfd', bg: '#f1f3f7', tint: 0.5 },
-                                    { s0: '#161a20', bg: '#242931', tint: 0.5 }),
+                                    { s0: '#f6faff', bg: '#e8f0fa', tint: 0.7 },
+                                    { s0: '#071120', bg: '#0b1a2e', tint: 0.7 }),
 };
 
 /*────────── colour maths ──────────*/
@@ -353,6 +392,57 @@ for (const [name, p] of Object.entries(PALETTES)) {
         scss += `\n/* ${p.label}, ${key} */\n${sel(key, name)} {\n`;
         scss += Object.entries(vars).map(([k, v]) => `    ${k}: ${v};`).join('\n') + '\n}\n';
     }
+}
+/*  Dark left sidebar in light mode (pal.sidebar): Primary Classic's whole
+    dark-mode block is repeated on the left sidebar and ribbon, since the
+    variables on <body> have already been worked out from the light greys.
+    BODY_VARS are the ones other scss files set on <body> (file explorer,
+    Bases). The ribbon only goes dark while the sidebar is open; it is
+    .mod-primary instead of .mod-left since Obsidian 1.16. */
+const BODY_VARS = {
+    '--nav-folder-color': 'var(--nav-item-color)',
+    '--nav-folder-bg-color-hover': 'var(--nav-item-background-hover)',
+    '--nav-folder-collapse-color': 'var(--nav-collapse-icon-color)',
+    '--bases-table-header-background': 'var(--table-header-background)',
+    '--bases-table-header-background-hover': 'color-mix(in srgb, var(--table-header-background), var(--text-normal) 6%)',
+    '--bases-table-summary-background': 'var(--table-header-background)',
+    '--bases-table-summary-background-hover': 'var(--bases-table-header-background-hover)',
+    '--bases-table-row-background-hover': 'color-mix(in srgb, var(--table-header-background) 50%, var(--table-background))',
+    '--bases-cards-background': 'var(--kanban-item-bg)',
+    '--bases-cards-cover-background': 'var(--table-header-background)',
+    '--bases-kanban-column-background': 'var(--kanban-lane-bg)',
+    '--bases-kanban-card-background': 'var(--kanban-item-bg)',
+    '--bases-kanban-cover-background': 'var(--table-header-background)',
+};
+function darkBlock() {
+    const css = CLASSIC.slice(CLASSIC.indexOf('.theme-dark {') + '.theme-dark {'.length)
+        .replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '').replace(/;\s*\/\/.*$/gm, ';');
+    // Split into the block's own declarations and its nested rules
+    const nested = {};
+    let own = '', buf = '', name = '', depth = 0;
+    for (const c of css) {
+        if (c === '{') {
+            if (depth++ === 0) { const i = Math.max(buf.lastIndexOf(';'), -1) + 1; own += buf.slice(0, i); name = buf.slice(i).trim(); buf = ''; continue; }
+        } else if (c === '}') {
+            if (depth-- === 0) { own += buf; break; }
+            if (depth === 0) { nested[name] = buf; buf = ''; continue; }
+        }
+        buf += c;
+    }
+    const tidy = t => t.split('\n').filter(l => l.trim()).join('\n');
+    return { own: tidy(own), nested: Object.fromEntries(Object.entries(nested).map(([k, v]) => [k, tidy(v)])) };
+}
+for (const [name, p] of Object.entries(PALETTES)) {
+    if (!p.sidebar) continue;
+    const { own, nested } = darkBlock();
+    const vars = build({ ...p.dark, ...p.sidebar }, 'd', p);
+    const decl = o => Object.entries(o).map(([k, v]) => `    ${k}: ${v};`).join('\n');
+    const at = ':is(.is-left-sidedock-open > .workspace-ribbon:is(.mod-left, .mod-primary), .workspace-split.mod-left-split, .workspace-drawer.mod-left)';
+    const body = `body.theme-light.palette-${name}`;
+    scss += `\n/* ${p.label}, light: dark left sidebar */\n${body} ${at} {\n${own}\n${decl({ ...vars, ...BODY_VARS })}\n`;
+    scss += `    --titlebar-background: var(--color-d-gray-120);\n    background-color: var(--color-d-gray-120);\n    color: var(--text-normal);\n}\n`;
+    for (const [k, v] of Object.entries(nested).filter(([k]) => k !== '&.theme-dark'))
+        scss += k.startsWith('&') ? `${body}${k.slice(1)} ${at} {\n${v}\n}\n` : `${body} ${at} ${k} {\n${v}\n}\n`;
 }
 /*  "Use Palette Accent" (body class palette-accent): Obsidian applies its
     Appearance → Accent color as inline styles on <body>, which beat any
