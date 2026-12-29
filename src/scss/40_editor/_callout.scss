@@ -249,3 +249,31 @@ body {
         --callout-color: var(--callout-rgb-cite);
     }
 }
+
+// Ink palette: callouts are outlined boxes on the page. Shades of grey can't
+// tell a warning from a tip the way colours do, so only the serious types get
+// a solid title bar (after Frontlight E Ink Reader). The plain titles come
+// from --callout-color-opacity in tools/palettes.mjs.
+body:is(.theme-light.palette-ink, .theme-dark.dark-palette-ink, .theme-dark.palette-ink:is(.dark-palette-same, :not([class*="dark-palette-"])))
+.callout:is([data-callout="warning"], [data-callout="caution"], [data-callout="attention"], [data-callout="danger"], [data-callout="error"], [data-callout="bug"], [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) > .callout-title {
+    color: var(--background-primary);
+    background-color: var(--text-normal);
+    box-shadow: none;
+
+    .callout-icon,
+    .callout-fold {
+        color: inherit;
+        filter: none;
+
+        .svg-icon {
+            color: inherit;
+        }
+    }
+
+    // Links, bold, tags etc. would be ink on ink
+    .callout-title-inner,
+    .callout-title-inner :not(code) {
+        color: inherit;
+        text-decoration-color: currentColor;
+    }
+}

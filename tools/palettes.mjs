@@ -69,6 +69,8 @@ const kanagawa = (label, light, dark, tabs, paper, night) => ({
       tabs     the three colours active tabs rotate through (Primary Classic:
                yellow, red, blue), picked from the palette's signature
                colours, accent first
+      neutral  (optional) no colour at all: rounding leaves white as
+               hsl(55, 100%, 100%), whose hue shows up again in color-mix()
       emphasis (optional) the colours of bold and italic text; without it
                they take the second and third tab colour, as in Primary
                Classic (yellow leads, bold is red, italic is blue)
@@ -77,7 +79,9 @@ const kanagawa = (label, light, dark, tabs, paper, night) => ({
                take the first tab colour, the palette's lead
     Per mode:
       highlight (optional, light mode) highlighter yellow, where the
-               palette's own yellow is too dull for one                */
+               palette's own yellow is too dull for one
+      onAccent (optional) text colour on buttons, where the accent is too
+               light for the usual near-white                         */
 export const PALETTES = {
     everforest: {
         label: 'Everforest',
@@ -203,6 +207,70 @@ export const PALETTES = {
                  cyan: '#7cc4c4', blue: '#44a2e5', purple: '#b39ad6', pink: '#d98fb0',
                  accent: '#dd4c4f' },
     },
+    ink: {
+        label: 'Ink',
+        neutral: true,
+        tabs: ['red', 'red', 'red'],          // black in light mode, near-white in dark
+        emphasis: ['red', 'blue'],
+        // Black, white and greys only, for e-ink screens (after the White
+        // light of DavidHurtadoAI/frontlight-e-ink-reader). Every shade is one
+        // of the 16 greys (#000, #111 … #fff) an e-ink panel shows without
+        // dithering. The "colours" are shades of ink; the open file is an
+        // inverted row, since a faint tint would vanish on e-ink.
+        // As in Frontlight, everything is one sheet of paper: sidebars, frame,
+        // cards, tables and inputs share the page colour and thin lines divide
+        // them. Only code and hovered/selected items get a faint tint.
+        vars: {
+            light: { '--tag-background': 'transparent', '--tag-border-color': '#999999', '--setting-items-border-width': '1px',
+                     '--setting-items-border-color': '#999999', '--text-input-border-color': '#999999',
+                     '--text-input-bg-active': '#ffffff', '--kanban-item-bg': '#ffffff',
+                     '--kanban-item-shadow': 'inset 0 0 0 1px #999999', '--kanban-lane-border': '1px solid #999999',
+                     '--callout-color-opacity': '0%', '--callout-border-opacity': '1',
+                     '--callout-content-background': '#ffffff', '--embed-background': '#ffffff',
+                     '--blockquote-background-color': 'transparent', '--code-background': '#eeeeee',
+                     '--inline-code-bg': '#eeeeee', '--kbd-background': '#eeeeee', '--background-modifier-hover': '#eeeeee',
+                     '--nav-item-background-hover': '#eeeeee', '--menu-item-bg-hover': '#eeeeee',
+                     '--breadcrumb-bg-hover': '#eeeeee', '--search-result-background-hover': '#eeeeee',
+                     '--search-result-dest-file-bg-hover': '#eeeeee', '--menu-item-bg-active': '#dddddd',
+                     '--prompt-suggestion-background-selected': '#dddddd', '--progress-background': '#cccccc',
+                     '--slider-track-background': '#cccccc',
+                     '--background-modifier-border': '#999999',
+                     '--nav-item-background-active': '#111111', '--nav-item-color-active': '#ffffff',
+                     '--nav-item-background-selected': '#555555', '--nav-item-background-selected-hover': '#444444' },
+            dark: { '--tag-background': 'transparent', '--tag-border-color': '#555555', '--setting-items-border-width': '1px',
+                     '--setting-items-border-color': '#555555', '--text-input-border-color': '#555555',
+                     '--text-input-bg-active': '#111111', '--kanban-item-bg': '#111111',
+                     '--kanban-item-shadow': 'inset 0 0 0 1px #555555', '--kanban-lane-border': '1px solid #555555',
+                     '--callout-color-opacity': '0%', '--callout-border-opacity': '1',
+                     '--callout-content-background': '#111111', '--embed-background': '#111111',
+                     '--blockquote-background-color': 'transparent', '--code-background': '#222222',
+                     '--inline-code-bg': '#222222', '--kbd-background': '#222222', '--background-modifier-hover': '#222222',
+                     '--nav-item-background-hover': '#222222', '--menu-item-bg-hover': '#222222',
+                     '--breadcrumb-bg-hover': '#222222', '--search-result-background-hover': '#222222',
+                     '--search-result-dest-file-bg-hover': '#222222', '--menu-item-bg-active': '#333333',
+                     '--prompt-suggestion-background-selected': '#333333', '--progress-background': '#444444',
+                     '--slider-track-background': '#444444',
+                     '--interactive-normal': '#222222', '--interactive-hover': '#333333',
+                     '--background-modifier-border': '#555555',
+                    '--nav-item-background-active': '#eeeeee', '--nav-item-color-active': '#000000',
+                    '--nav-item-background-selected': '#555555', '--nav-item-background-selected-hover': '#666666',
+                    // light ticks, icons and switches carry black marks
+                    '--toggle-bg-enabled': '#dddddd', '--toggle-thumb-color': '#000000',
+                    '--checkbox-color': '#dddddd', '--checkbox-color-hover': '#ffffff', '--checkbox-marker-color': '#000000',
+                    ...Object.fromEntries(['important', 'question', 'star', 'info', 'amount', 'quote'].map(k => [`--${k}-chbx-icon-color`, '#000000'])) },
+        },
+        light: { s0: '#ffffff', bg: '#ffffff', fg: '#111111', fg0: '#000000',
+                 greys: { 30: '#ffffff', 40: '#ffffff', 50: '#dddddd', 60: '#cccccc', 70: '#777777', 80: '#666666', 90: '#555555', 100: '#555555', 110: '#333333', 120: '#222222' },
+                 red: '#111111', orange: '#333333', yellow: '#555555', green: '#444444',
+                 cyan: '#666666', blue: '#333333', purple: '#555555', pink: '#222222',
+                 highlight: '#999999',
+                 accent: '#111111' },
+        dark:  { s0: '#000000', bg: '#111111', fg: '#eeeeee', fg0: '#ffffff',
+                 greys: { 130: '#111111', 120: '#111111', 110: '#111111', 90: '#222222', 80: '#333333', 70: '#444444', 60: '#777777', 50: '#888888', 40: '#aaaaaa', 30: '#cccccc' },
+                 red: '#eeeeee', orange: '#cccccc', yellow: '#aaaaaa', green: '#bbbbbb',
+                 cyan: '#999999', blue: '#cccccc', purple: '#aaaaaa', pink: '#dddddd',
+                 accent: '#dddddd', onAccent: '#000000' },
+    },
     'kanagawa-sakura':  kanagawa('Kanagawa · Sakura', '#b35b79', '#d27e99', ['pink', 'yellow', 'blue'],
                                     { s0: '#fff7f9', bg: '#fceaf0' },
                                     { s0: '#170b10', bg: '#251219', fg: '#e6d1d8', fg0: '#f6e6ec', tint: 0.7 }),
@@ -291,7 +359,8 @@ function hsl2rgb([h, s, l]) {
     const k = n => (n + h / 30) % 12, a = s * Math.min(l, 1 - l);
     return [0, 8, 4].map(n => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1)));
 }
-const hsla = (rgb, a = 1) => { const [h, s, l] = rgb2hsl(rgb); return `hsla(${h.toFixed(0)}, ${s.toFixed(0)}%, ${l.toFixed(0)}%, ${a})`; };
+let digits = 0;                               // lightness decimals; neutral palettes need 1 to hit their exact greys
+const hsla = (rgb, a = 1) => { const [h, s, l] = rgb2hsl(rgb); return `hsla(${h.toFixed(0)}, ${s.toFixed(0)}%, ${l.toFixed(digits)}%, ${a})`; };
 const rgbFn = rgb => `rgb(${rgb.map(c => Math.round(c * 255)).join(', ')})`;
 const triplet = rgb => rgb.map(c => Math.round(c * 255)).join(', ');
 const lum = rgb => { const [r, g, b] = rgb.map(lin); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
@@ -316,6 +385,7 @@ const MAIN_STEP = { l: 30, d: 20 };
 const HUES = ['red', 'orange', 'yellow', 'green', 'blue', 'purple'];
 
 function build(pal, mode, opts = {}) {
+    digits = opts.neutral ? 1 : 0;
     const A = Object.fromEntries(Object.entries(pal).filter(([, v]) => typeof v === 'string').map(([k, v]) => [k, rgb2lab(hex2rgb(v))]));
     const out = {};
     const gl = CLASSIC_L[mode].gray;
@@ -355,7 +425,8 @@ function build(pal, mode, opts = {}) {
         out[`--color-${mode}-gray-${s}`] = hsla(grey[s]);
     }
     const bg = grey[mode === 'l' ? 20 : 100];
-    const onAccent = grey[mode === 'l' ? 10 : 10];
+    const onAccent = pal.onAccent ? hex2rgb(pal.onAccent) : grey[10];
+    if (pal.onAccent) out['--text-on-accent'] = pal.onAccent;
     out[`--color-${mode}-alpha-gray`] = hsla(grey[mode === 'l' ? 70 : 50], mode === 'l' ? 0.15 : 0.2);
 
     // Colour scales
@@ -438,6 +509,8 @@ function build(pal, mode, opts = {}) {
     out['--accent-h'] = h.toFixed(0);
     out['--accent-s'] = s.toFixed(0) + '%';
     out['--accent-l'] = l.toFixed(0) + '%';
+
+    if (opts.neutral) for (const k in out) out[k] = out[k].replace(/^hsla\(\d+, \d+%/, 'hsla(0, 0%');
 
     return out;
 }
@@ -632,14 +705,15 @@ const classicAccent = mode => {
     return { '--accent-h': get('h'), '--accent-s': get('s'), '--accent-l': get('l') };
 };
 const important = (sel, vars, mode) =>
-    `${sel} {\n` + Object.entries({ ...vars, '--text-on-accent': `var(--color-${mode}-gray-10)` })
+    `${sel} {\n` + Object.entries({ ...vars, '--text-on-accent': vars['--text-on-accent'] || `var(--color-${mode}-gray-10)` })
         .map(([k, v]) => `    ${k}: ${v} !important;`).join('\n') + '\n}\n';
 scss += `\n/*────────── Use Palette Accent ──────────*/\n`;
 for (const [mode, key] of [['l', 'light'], ['d', 'dark']]) {
     scss += `\n/* Primary Classic, ${key} */\n` + important(`body.theme-${key}.palette-accent`, classicAccent(mode), mode);
     for (const [name, p] of Object.entries(PALETTES)) {
         const v = build(p[key], mode, p);
-        const acc = { '--accent-h': v['--accent-h'], '--accent-s': v['--accent-s'], '--accent-l': v['--accent-l'] };
+        const acc = { '--accent-h': v['--accent-h'], '--accent-s': v['--accent-s'], '--accent-l': v['--accent-l'],
+                      ...(p[key].onAccent && { '--text-on-accent': p[key].onAccent }) };
         scss += `\n/* ${p.label}, ${key} */\n` + important(sel(key, name, '.palette-accent'), acc, mode);
     }
 }

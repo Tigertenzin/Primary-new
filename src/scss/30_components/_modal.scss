@@ -78,6 +78,16 @@
     }
 }
 
+// Ink palette: Obsidian's grey icon is hard to see on the black (dark mode:
+// near-white) selected row, so it takes the row's text colour.
+:is(.palette-ink, .dark-palette-ink) .vertical-tab-nav-item.is-active .vertical-tab-nav-item-icon {
+    color: inherit;
+
+    .svg-icon {
+        color: inherit;
+    }
+}
+
 // Mobile
 .is-mobile {
     &.theme-dark .vertical-tab-content {

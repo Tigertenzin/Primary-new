@@ -60,6 +60,9 @@ settings:
                 label: Bear
                 value: palette-bear
             -
+                label: Ink
+                value: palette-ink
+            -
                 label: Kanagawa · Sakura
                 value: palette-kanagawa-sakura
             -
@@ -97,6 +100,9 @@ settings:
             -
                 label: Bear
                 value: dark-palette-bear
+            -
+                label: Ink
+                value: dark-palette-ink
             -
                 label: Kanagawa · Sakura
                 value: dark-palette-kanagawa-sakura
